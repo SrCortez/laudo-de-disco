@@ -1,0 +1,196 @@
+<UserControl x:Class="LaudoDisco.App.Views.PainelDoDisco"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:app="clr-namespace:LaudoDisco.App"
+             xmlns:views="clr-namespace:LaudoDisco.App.Views"
+             xmlns:vm="clr-namespace:LaudoDisco.App.ViewModels"
+             xmlns:superficie="clr-namespace:LaudoDisco.Core.Superficie;assembly=LaudoDisco.Core">
+    <!-- O contexto e a janela (JanelaPrincipalViewModel): o disco vem de DiscoEscolhido; os comandos sao da janela. -->
+    <UserControl.Resources>
+        <!-- O "?" de um numero ou de um achado: o nome que o leitor de tela fala e o titulo do item como dica. -->
+        <Style x:Key="BotaoDeAjuda" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+            <Setter Property="Padding" Value="8,0" />
+            <Setter Property="MinWidth" Value="28" />
+            <Setter Property="VerticalAlignment" Value="Top" />
+            <Setter Property="Command" Value="{Binding DataContext.MostrarAjudaCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" />
+            <Setter Property="CommandParameter" Value="{Binding Explicacao}" />
+        </Style>
+
+        <DataTemplate x:Key="LinhaDoAchado" DataType="{x:Type vm:AchadoViewModel}">
+            <Grid Margin="0,0,0,8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <Border Style="{StaticResource SeloDoNivel}" VerticalAlignment="Top" Margin="0,1,8,0">
+                    <TextBlock Text="{Binding TextoDoNivel}" />
+                </Border>
+                <TextBlock Grid.Column="1" Text="{Binding Motivo}" TextWrapping="Wrap" VerticalAlignment="Top" Margin="0,0,8,0" />
+                <Button Grid.Column="2" Content="?" Style="{StaticResource BotaoDeAjuda}"
+                        AutomationProperties.Name="{x:Static app:Strings.Painel_OQueEIsto}"
+                        AutomationProperties.HelpText="{Binding Explicacao.Titulo}" />
+            </Grid>
+        </DataTemplate>
+
+        <!-- Uma parte da legenda do mapa: a amostra da cor e o texto com o numero (o estado nunca depende so da cor). -->
+        <DataTemplate DataType="{x:Type vm:ParteDaLegenda}">
+            <StackPanel Orientation="Horizontal" Margin="0,0,16,0">
+                <Border Width="10" Height="10" BorderThickness="1" BorderBrush="{DynamicResource BrushBorder}" Margin="0,0,4,0"
+                        VerticalAlignment="Center">
+                    <Border.Style>
+                        <Style TargetType="Border">
+                            <Setter Property="Background" Value="{DynamicResource BrushMapaNaoLido}" />
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding Estado}" Value="{x:Static superficie:EstadoDoBloco.Bom}">
+                                    <Setter Property="Background" Value="{DynamicResource BrushMapaBom}" />
+                                </DataTrigger>
+                                <DataTrigger Binding="{Binding Estado}" Value="{x:Static superficie:EstadoDoBloco.Lento}">
+                                    <Setter Property="Background" Value="{DynamicResource BrushMapaLento}" />
+                                </DataTrigger>
+                                <DataTrigger Binding="{Binding Estado}" Value="{x:Static superficie:EstadoDoBloco.ComErro}">
+                                    <Setter Property="Background" Value="{DynamicResource BrushMapaComErro}" />
+                                </DataTrigger>
+                                <DataTrigger Binding="{Binding Estado}" Value="{x:Static superficie:EstadoDoBloco.SemResposta}">
+                                    <Setter Property="Background" Value="{DynamicResource BrushMapaSemResposta}" />
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </Border.Style>
+                </Border>
+                <TextBlock Text="{Binding Texto}" />
+            </StackPanel>
+        </DataTemplate>
+    </UserControl.Resources>
+
+    <DockPanel>
+        <!-- Rodape: sempre a vista, fora da rolagem. -->
+        <Border DockPanel.Dock="Bottom" BorderBrush="{DynamicResource BrushBorder}" BorderThickness="0,1,0,0" Padding="0,8,0,0" Margin="0,8,0,0">
+            <DockPanel>
+                <StackPanel DockPanel.Dock="Left" Orientation="Horizontal">
+                    <Button x:Name="BotaoAvaliar" Content="{x:Static app:Strings.Painel_Avaliar}" Command="{Binding AvaliarCommand}"
+                            ToolTip="{x:Static app:Strings.Painel_AvaliarTip}" views:DisabledReason.Text="{Binding AvaliarDisabledReason}"
+                            Margin="0,0,8,0" />
+                    <Button x:Name="BotaoVerItens" Content="{x:Static app:Strings.Painel_VerItens}" Command="{Binding MostrarItensCommand}"
+                            views:DisabledReason.Text="{Binding MostrarItensDisabledReason}" Margin="0,0,8,0" />
+                    <Button x:Name="BotaoSalvar" Content="{x:Static app:Strings.Painel_Salvar}" Command="{Binding SalvarCommand}"
+                            ToolTip="{x:Static app:Strings.Painel_SalvarTip}" views:DisabledReason.Text="{Binding SalvarDisabledReason}" />
+                </StackPanel>
+                <TextBlock Text="{Binding DiscoEscolhido.Rodape}" Style="{StaticResource Muted}" TextAlignment="Right"
+                           TextWrapping="Wrap" VerticalAlignment="Center" Margin="8,0,0,0" />
+            </DockPanel>
+        </Border>
+
+        <!-- Avaliacao rodando em outro disco: o painel deste diz que ela continua (os botoes desligados nao bastam). -->
+        <Border x:Name="AvisoDeOutroDisco" DockPanel.Dock="Top" Style="{StaticResource InfoBanner}" Margin="0,0,8,8"
+                Visibility="{Binding TemAvisoDeAvaliacaoEmOutroDisco, Converter={StaticResource VerdadeiroParaVisivel}}">
+            <TextBlock Text="{Binding AvisoDeAvaliacaoEmOutroDisco, NotifyOnTargetUpdated=True}" TextWrapping="Wrap"
+                       Binding.TargetUpdated="OnSpoken" AutomationProperties.LiveSetting="Polite" />
+        </Border>
+
+        <!-- O painel inteiro rola, nunca para o lado; dentro dele nada rola. -->
+        <ScrollViewer x:Name="Rolagem" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Focusable="False">
+            <Grid DataContext="{Binding DiscoEscolhido}" Margin="0,0,8,0">
+                <!-- Aparelho que nao e disco: so o nome e o motivo inteiro, com o que fazer. -->
+                <StackPanel x:Name="ParteDoAparelho"
+                            Visibility="{Binding EhDisco, Converter={StaticResource FalsoParaVisivel}, FallbackValue=Collapsed}">
+                    <TextBlock Text="{Binding Modelo}" Style="{StaticResource PageTitle}" TextWrapping="Wrap" AutomationProperties.HeadingLevel="Level2" />
+                    <TextBlock Text="{Binding MotivoCompleto}" TextWrapping="Wrap" Margin="0,8,0,0" />
+                </StackPanel>
+
+                <StackPanel x:Name="ParteDoDisco"
+                            Visibility="{Binding EhDisco, Converter={StaticResource VerdadeiroParaVisivel}, FallbackValue=Collapsed}">
+                    <TextBlock Text="{Binding Modelo}" Style="{StaticResource PageTitle}" TextWrapping="Wrap" AutomationProperties.HeadingLevel="Level2" />
+                    <TextBlock Text="{Binding Subtitulo}" Style="{StaticResource Muted}" />
+
+                    <Border x:Name="FaixaDoVeredito" Style="{StaticResource FaixaDoVeredito}" Margin="0,12,0,0">
+                        <StackPanel>
+                            <TextBlock Text="{Binding TextoDoVeredito, NotifyOnTargetUpdated=True}" FontSize="{StaticResource FontSizeTitle}"
+                                       FontWeight="SemiBold" TextWrapping="Wrap"
+                                       Binding.TargetUpdated="OnSpoken" AutomationProperties.LiveSetting="Polite" />
+                            <TextBlock Text="{x:Static app:Strings.Painel_MotivoPrincipal}" FontWeight="SemiBold" Margin="0,4,0,0"
+                                       Visibility="{Binding TemMotivoPrincipal, Converter={StaticResource VerdadeiroParaVisivel}}" />
+                            <TextBlock Text="{Binding MotivoPrincipal}" TextWrapping="Wrap" Margin="0,2,0,0" />
+                        </StackPanel>
+                    </Border>
+
+                    <!-- A avaliacao em andamento, so no disco que esta sendo avaliado (os outros podem ser olhados). -->
+                    <views:PainelDaAvaliacao x:Name="PainelDaAvaliacao" Margin="0,12,0,0"
+                                             DataContext="{Binding DataContext.Avaliacao, RelativeSource={RelativeSource AncestorType=views:PainelDoDisco}}"
+                                             Visibility="{Binding DataContext.MostrarAvaliacao, RelativeSource={RelativeSource AncestorType=views:PainelDoDisco}, Converter={StaticResource VerdadeiroParaVisivel}}" />
+
+                    <!-- Os quatro numeros, cada um com o seu "?". -->
+                    <ItemsControl x:Name="Numeros" ItemsSource="{Binding Numeros}" Margin="0,12,0,0" Focusable="False"
+                                  AutomationProperties.Name="{x:Static app:Strings.Painel_Numeros}">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <UniformGrid Rows="1" />
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate DataType="{x:Type vm:NumeroViewModel}">
+                                <Border Style="{StaticResource Card}" Padding="{StaticResource SpaceM}" Margin="0,0,8,0">
+                                    <!-- O "?" divide a linha so com o rotulo; o valor usa a largura toda do cartao. -->
+                                    <StackPanel>
+                                        <DockPanel>
+                                            <Button DockPanel.Dock="Right" Content="?" Style="{StaticResource BotaoDeAjuda}"
+                                                    AutomationProperties.Name="{x:Static app:Strings.Painel_OQueEIsto}"
+                                                    AutomationProperties.HelpText="{Binding Explicacao.Titulo}" />
+                                            <TextBlock Text="{Binding Rotulo}" Style="{StaticResource Muted}" TextWrapping="Wrap" VerticalAlignment="Center" />
+                                        </DockPanel>
+                                        <TextBlock Text="{Binding Valor}" FontSize="{StaticResource FontSizeTitle}" FontWeight="SemiBold" TextWrapping="Wrap" />
+                                    </StackPanel>
+                                </Border>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+
+                    <!-- As tres perguntas, sempre as tres. -->
+                    <TextBlock Text="{x:Static app:Strings.Painel_TemDefeito}" Style="{StaticResource SectionTitle}" Margin="0,16,0,8"
+                               AutomationProperties.HeadingLevel="Level3" />
+                    <ItemsControl ItemsSource="{Binding Defeito}" ItemTemplate="{StaticResource LinhaDoAchado}" Focusable="False" />
+                    <TextBlock Text="{x:Static app:Strings.Painel_NadaAApontar}" Style="{StaticResource Muted}"
+                               Visibility="{Binding Defeito, Converter={StaticResource VaziaParaVisivel}}" />
+
+                    <TextBlock Text="{x:Static app:Strings.Painel_QuantoUsado}" Style="{StaticResource SectionTitle}" Margin="0,16,0,8"
+                               AutomationProperties.HeadingLevel="Level3" />
+                    <ItemsControl ItemsSource="{Binding Uso}" ItemTemplate="{StaticResource LinhaDoAchado}" Focusable="False" />
+                    <TextBlock Text="{x:Static app:Strings.Painel_NadaAApontar}" Style="{StaticResource Muted}"
+                               Visibility="{Binding Uso, Converter={StaticResource VaziaParaVisivel}}" />
+
+                    <TextBlock Text="{x:Static app:Strings.Painel_Maltratado}" Style="{StaticResource SectionTitle}" Margin="0,16,0,8"
+                               AutomationProperties.HeadingLevel="Level3" />
+                    <ItemsControl ItemsSource="{Binding Trato}" ItemTemplate="{StaticResource LinhaDoAchado}" Focusable="False" />
+                    <TextBlock Text="{x:Static app:Strings.Painel_NadaAApontar}" Style="{StaticResource Muted}"
+                               Visibility="{Binding Trato, Converter={StaticResource VaziaParaVisivel}}" />
+
+                    <!-- O teste de superficie, depois da avaliacao: a data, o mapa e a legenda com os numeros. -->
+                    <StackPanel x:Name="GrupoDaSuperficie" Visibility="{Binding TemSuperficie, Converter={StaticResource VerdadeiroParaVisivel}}">
+                        <TextBlock Text="{x:Static app:Strings.Superficie_Titulo}" Style="{StaticResource SectionTitle}" Margin="0,16,0,8"
+                                   AutomationProperties.HeadingLevel="Level3" />
+                        <TextBlock Text="{Binding TextoDaSuperficie}" TextWrapping="Wrap" Margin="0,0,0,4" />
+                        <TextBlock Text="{x:Static app:Strings.Avaliacao_TituloDoMapa}" Style="{StaticResource Muted}" Margin="0,4,0,4" />
+                        <views:MapaDoDisco Estados="{Binding MapaDaSuperficie}" AutomationProperties.Name="{Binding LegendaDaSuperficie}" />
+                        <ItemsControl ItemsSource="{Binding PartesDaLegendaDaSuperficie}" Focusable="False" Margin="0,4,0,0">
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <WrapPanel />
+                                </ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <!-- "A leitura" so quando a leitura em si tem o que dizer. -->
+                    <StackPanel Visibility="{Binding Leitura, Converter={StaticResource ComItensParaVisivel}}">
+                        <TextBlock Text="{x:Static app:Strings.Painel_ALeitura}" Style="{StaticResource SectionTitle}" Margin="0,16,0,8"
+                                   AutomationProperties.HeadingLevel="Level3" />
+                        <ItemsControl ItemsSource="{Binding Leitura}" ItemTemplate="{StaticResource LinhaDoAchado}" Focusable="False" />
+                    </StackPanel>
+
+                    <TextBlock Text="{Binding NaoAvaliados}" Style="{StaticResource Muted}" Margin="0,16,0,0"
+                               Visibility="{Binding NaoAvaliados, Converter={StaticResource NuloParaRecolhido}}" />
+                </StackPanel>
+            </Grid>
+        </ScrollViewer>
+    </DockPanel>
+</UserControl>

@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <!-- Chaves de autoteste do mecanismo (TextoTestes). -->
+  <data name="Teste_Simples" xml:space="preserve"><value>Disco {0}</value></data>
+  <data name="Teste_ComInclusao" xml:space="preserve"><value>A. {@Teste_Simples}</value></data>
+  <!-- Julgamento, laudo em texto, nomes dos itens, explicacao do "?" e conselho de cabo (Task 4). -->
+  <data name="ConselhoDeCabo_ConfiraOCabo" xml:space="preserve"><value>Se o disco estiver num adaptador USB, use a opção "Remover com segurança" do Windows, confira o cabo USB e o adaptador, troque de porta e leia de novo. Se o disco for interno, desligue o computador e tire-o da tomada antes de mexer no cabo; se nunca fez isso, peça ajuda a quem entende.</value></data>
+  <data name="Julgador_AvisoCriticoReserva" xml:space="preserve"><value>O disco avisa que a reserva de blocos está abaixo do limite.</value></data>
+  <data name="Julgador_AvisoCriticoConfiabilidade" xml:space="preserve"><value>O disco avisa que a confiabilidade está comprometida.</value></data>
+  <data name="Julgador_AvisoCriticoSomenteLeitura" xml:space="preserve"><value>O disco entrou em modo somente leitura.</value></data>
+  <data name="Julgador_AvisoCriticoProtecaoNaQueda" xml:space="preserve"><value>O disco avisa que a proteção de dados na queda de energia falhou.</value></data>
+  <data name="Julgador_PecaDeNovo" xml:space="preserve"><value>Peça o relatório de novo: no CrystalDiskInfo, Editar &gt; Copiar, e cole tudo num arquivo de texto.</value></data>
+  <data name="Julgador_RelatorioSemValores" xml:space="preserve"><value>O relatório não traz os valores SMART deste disco, ou veio cortado. {@Julgador_PecaDeNovo}</value></data>
+  <data name="Julgador_RelatorioSemLimites" xml:space="preserve"><value>O relatório não traz os limites do fabricante deste disco, ou veio cortado. {@Julgador_PecaDeNovo}</value></data>
+  <data name="Julgador_PedidoDeReconectar" xml:space="preserve"><value>Feche o que estiver usando o disco, use a opção "Remover com segurança" do Windows, desconecte o cabo USB do adaptador, conecte de novo e leia outra vez.</value></data>
+  <data name="Julgador_ConselhoDeQuemParou" xml:space="preserve"><value>Isso não prova defeito do disco: a causa pode ser o adaptador ou o cabo. {@ConselhoDeCabo_ConfiraOCabo} Depois, faça a avaliação de novo.</value></data>
+  <data name="Julgador_ComparacaoAntesEDepois" xml:space="preserve"><value>Comparação antes e depois</value></data>
+  <data name="Julgador_LeituraIncoerente" xml:space="preserve"><value>A leitura veio incoerente: {0} {@Julgador_PedidoDeReconectar}</value></data>
+  <data name="Julgador_DiscoTrocado" xml:space="preserve"><value>O disco lido depois do teste não é o mesmo lido antes: o modelo, o número de série ou o tamanho mudou. Por isso o teste não foi julgado. {@Julgador_PedidoDeReconectar}</value></data>
+  <data name="Julgador_ParouNaSuperficie" xml:space="preserve"><value>Não deu para testar a superfície: o disco parou de responder com {0}% lido, e o resto ficou sem teste.</value></data>
+  <data name="Julgador_ParouAntesDaLeituraFinal" xml:space="preserve"><value>O disco parou de responder antes da leitura final da avaliação, e por isso não deu para comparar antes e depois.</value></data>
+  <data name="Julgador_ParouAntesDaLeituraFinalComSuperficie" xml:space="preserve"><value>O disco parou de responder antes da leitura final da avaliação, com {0}% da superfície lida, e por isso não deu para comparar antes e depois.</value></data>
+  <data name="Julgador_DefeitosQueAumentaram" xml:space="preserve"><value>Defeitos que aumentaram durante o teste: {0}.</value></data>
+  <data name="Julgador_VariacaoDeItem" xml:space="preserve"><value>{0}, de {1} para {2}</value></data>
+  <data name="Julgador_ErrosDeCaboSubindo" xml:space="preserve"><value>Erros de comunicação aumentando agora: de {0} para {1}. Costuma ser o cabo ou o adaptador. {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Julgador_AutotesteFalhou" xml:space="preserve"><value>O autoteste do próprio disco terminou com falha.</value></data>
+  <data name="Julgador_SemRealocados" xml:space="preserve"><value>O disco não informou os setores realocados.</value></data>
+  <data name="Julgador_SemPendentes" xml:space="preserve"><value>O disco não informou os setores pendentes.</value></data>
+  <data name="Julgador_SemLimites" xml:space="preserve"><value>Não foi possível ler os limites do fabricante.</value></data>
+  <data name="Julgador_RelatorioSemAutodiagnostico" xml:space="preserve"><value>O relatório não traz o autodiagnóstico geral do disco.</value></data>
+  <data name="Julgador_SemAutodiagnosticoPorEsteCaminho" xml:space="preserve"><value>O disco não informou o autodiagnóstico geral por este caminho (comum em adaptador USB). Para uma avaliação completa, o disco precisa ser ligado direto na placa-mãe, com o computador desligado e fora da tomada. Se nunca fez isso, peça ajuda a quem entende.</value></data>
+  <data name="Julgador_VaiFalhar" xml:space="preserve"><value>O próprio disco avisa que vai falhar.</value></data>
+  <data name="Julgador_DesgasteNaoMedido" xml:space="preserve"><value>Este programa ainda não mede o desgaste deste SSD.</value></data>
+  <data name="Julgador_ErrosDeCabo" xml:space="preserve"><value>Erros de comunicação registrados: {0}. Costuma ser cabo ou adaptador, e o contador nunca zera.</value></data>
+  <data name="Julgador_ItemNoLimite" xml:space="preserve"><value>O item {0} está em {1}, e o limite do fabricante é {2}.</value></data>
+  <data name="Julgador_TemperaturaNoLimite" xml:space="preserve"><value>O disco estava quente demais na hora da leitura: o item {0} está em {1}, e o limite do fabricante é {2}. Espere o disco esfriar e leia de novo.</value></data>
+  <data name="Julgador_VidaUtilAcabou" xml:space="preserve"><value>A vida útil prevista pelo fabricante acabou. Isso não quer dizer que o disco parou, mas ele passou do que era esperado.</value></data>
+  <data name="Julgador_ItemJaEsteveNoLimite" xml:space="preserve"><value>O item {0} já esteve em {1}, abaixo do limite {2} do fabricante, e voltou.</value></data>
+  <data name="Julgador_SemRegistroDeSaude" xml:space="preserve"><value>Não foi possível ler o registro de saúde do disco.</value></data>
+  <data name="Julgador_AvisoCriticoDesconhecido" xml:space="preserve"><value>O disco sinaliza um aviso crítico que este programa não conhece (código {0}). Trate com cautela.</value></data>
+  <data name="Julgador_AvisoDeTemperatura" xml:space="preserve"><value>O disco avisa que está fora da faixa de temperatura.</value></data>
+  <data name="Julgador_Reserva" xml:space="preserve"><value>Reserva de blocos em {0}%, abaixo do limite de {1}% do fabricante.</value></data>
+  <data name="Julgador_ErrosDeMidia" xml:space="preserve"><value>Erros de mídia (NVMe): {0}.</value></data>
+  <data name="Julgador_Contador" xml:space="preserve"><value>{0}: {1}.</value></data>
+  <data name="Julgador_PassaANaoUsarAcimaDe" xml:space="preserve"><value>Passa a 'não usar' acima de {0}.</value></data>
+  <data name="Julgador_PassaANaoUsarAPartirDe" xml:space="preserve"><value>Passa a 'não usar' a partir de {0}.</value></data>
+  <data name="Julgador_NaoUsarValeAcimaDe" xml:space="preserve"><value>'Não usar' vale acima de {0}.</value></data>
+  <data name="Julgador_NaoUsarValeAPartirDe" xml:space="preserve"><value>'Não usar' vale a partir de {0}.</value></data>
+  <data name="TextoDoLaudo_NaoAvaliado" xml:space="preserve"><value>Não avaliado: {0}</value></data>
+  <data name="TextoDoLaudo_Rodape" xml:space="preserve"><value>Regras versão {0}. Nenhum programa garante que um disco não vai falhar.</value></data>
+  <data name="TextoDoLaudo_TipoSsdSata" xml:space="preserve"><value>SSD SATA</value></data>
+  <data name="TextoDoLaudo_TipoNvme" xml:space="preserve"><value>SSD NVMe</value></data>
+  <data name="TextoDoLaudo_TipoHd25" xml:space="preserve"><value>HD de 2,5"</value></data>
+  <data name="TextoDoLaudo_TipoHd35" xml:space="preserve"><value>HD de 3,5"</value></data>
+  <data name="TextoDoLaudo_TipoHd" xml:space="preserve"><value>HD</value></data>
+  <data name="TextoDoLaudo_PodeUsar" xml:space="preserve"><value>PODE USAR</value></data>
+  <data name="TextoDoLaudo_PodeUsarSuperficieParcial" xml:space="preserve"><value>PODE USAR (só {0}% da superfície testada)</value></data>
+  <data name="TextoDoLaudo_PodeUsarSemSuperficie" xml:space="preserve"><value>PODE USAR (superfície não testada)</value></data>
+  <data name="TextoDoLaudo_UsarComRessalvas" xml:space="preserve"><value>USAR COM RESSALVAS</value></data>
+  <data name="TextoDoLaudo_NaoUsar" xml:space="preserve"><value>NÃO USAR para guardar dados nem vender</value></data>
+  <data name="TextoDoLaudo_SemDados" xml:space="preserve"><value>SEM DADOS SUFICIENTES para avaliar</value></data>
+  <data name="TextoDoLaudo_PerguntaDefeito" xml:space="preserve"><value>Tem defeito?</value></data>
+  <data name="TextoDoLaudo_PerguntaUso" xml:space="preserve"><value>Quanto já foi usado?</value></data>
+  <data name="TextoDoLaudo_PerguntaTrato" xml:space="preserve"><value>Foi maltratado?</value></data>
+  <data name="TextoDoLaudo_PerguntaLeitura" xml:space="preserve"><value>A leitura</value></data>
+  <data name="TextoDoLaudo_PrefixoNaoUsar" xml:space="preserve"><value>NÃO USAR:</value></data>
+  <data name="TextoDoLaudo_PrefixoFaltou" xml:space="preserve"><value>Faltou:</value></data>
+  <data name="TextoDoLaudo_PrefixoRessalva" xml:space="preserve"><value>Ressalva:</value></data>
+  <data name="TextoDoLaudo_PrefixoParaSaber" xml:space="preserve"><value>Para saber:</value></data>
+  <data name="Item_01" xml:space="preserve"><value>Taxa de erros de leitura</value></data>
+  <data name="Item_02" xml:space="preserve"><value>Desempenho de transferência</value></data>
+  <data name="Item_03" xml:space="preserve"><value>Tempo para o motor atingir a rotação</value></data>
+  <data name="Item_04" xml:space="preserve"><value>Vezes que o motor ligou e desligou</value></data>
+  <data name="Item_05" xml:space="preserve"><value>Setores realocados</value></data>
+  <data name="Item_07" xml:space="preserve"><value>Taxa de erros de posicionamento</value></data>
+  <data name="Item_08" xml:space="preserve"><value>Desempenho de posicionamento</value></data>
+  <data name="Item_09" xml:space="preserve"><value>Horas ligado</value></data>
+  <data name="Item_0A" xml:space="preserve"><value>Novas tentativas de partida do motor</value></data>
+  <data name="Item_0B" xml:space="preserve"><value>Novas tentativas de calibração</value></data>
+  <data name="Item_0C" xml:space="preserve"><value>Vezes ligado</value></data>
+  <data name="Item_B8" xml:space="preserve"><value>Erros ponta a ponta</value></data>
+  <data name="Item_BB" xml:space="preserve"><value>Erros incorrigíveis registrados</value></data>
+  <data name="Item_BC" xml:space="preserve"><value>Tempos esgotados de comando</value></data>
+  <data name="Item_BD" xml:space="preserve"><value>Voos altos da cabeça de gravação</value></data>
+  <data name="Item_BE" xml:space="preserve"><value>Temperatura do fluxo de ar</value></data>
+  <data name="Item_BF" xml:space="preserve"><value>Pancadas registradas</value></data>
+  <data name="Item_C0" xml:space="preserve"><value>Desligamentos repentinos</value></data>
+  <data name="Item_C1" xml:space="preserve"><value>Ciclos de estacionamento da cabeça</value></data>
+  <data name="Item_C2" xml:space="preserve"><value>Temperatura</value></data>
+  <data name="Item_C4" xml:space="preserve"><value>Eventos de realocação</value></data>
+  <data name="Item_C5" xml:space="preserve"><value>Setores pendentes</value></data>
+  <data name="Item_C6" xml:space="preserve"><value>Setores incorrigíveis</value></data>
+  <data name="Item_C7" xml:space="preserve"><value>Erros de comunicação (CRC)</value></data>
+  <data name="Item_C8" xml:space="preserve"><value>Taxa de erros de gravação</value></data>
+  <data name="Item_DF" xml:space="preserve"><value>Novas tentativas de estacionamento</value></data>
+  <data name="Item_F0" xml:space="preserve"><value>Horas com a cabeça em operação</value></data>
+  <data name="Item_F1" xml:space="preserve"><value>Total gravado</value></data>
+  <data name="Item_F2" xml:space="preserve"><value>Total lido</value></data>
+  <data name="Item_FE" xml:space="preserve"><value>Quedas detectadas</value></data>
+  <data name="Item_Desconhecido" xml:space="preserve"><value>Item do fabricante</value></data>
+  <data name="Explicacao_NaoInformado" xml:space="preserve"><value>Este disco não informa este dado, ou o programa não sabe lê-lo neste modelo.</value></data>
+  <data name="Explicacao_NesteDisco" xml:space="preserve"><value>Neste disco: {0}.</value></data>
+  <data name="Explicacao_NivelNaoUsar" xml:space="preserve"><value>Por isso o programa recomenda não usar este disco para guardar dados nem vender.</value></data>
+  <data name="Explicacao_NivelRessalva" xml:space="preserve"><value>O programa não recomenda descartar o disco por causa disso, mas este ponto pede atenção e cópia dos arquivos importantes.</value></data>
+  <data name="Explicacao_NivelInformativo" xml:space="preserve"><value>Isto não muda a avaliação; fica só para você saber.</value></data>
+  <data name="Explicacao_NivelSemDados" xml:space="preserve"><value>Sem este dado o programa não consegue avaliar o disco.</value></data>
+  <data name="Numero_HorasLigado" xml:space="preserve"><value>Horas ligado</value></data>
+  <data name="Numero_VezesLigado" xml:space="preserve"><value>Vezes ligado</value></data>
+  <data name="Numero_TemperaturaAtual" xml:space="preserve"><value>Temperatura agora</value></data>
+  <data name="Numero_TemperaturaMaxima" xml:space="preserve"><value>Maior temperatura já registrada</value></data>
+  <data name="Numero_VidaUsada" xml:space="preserve"><value>Vida usada</value></data>
+  <!-- Erros de leitura, motivos de incoerencia, situacao do aparelho e arquivo ilegivel (Task 6). Os que vao para o
+       arquivo de leitura se gravam como codigo + lacunas neutras (desenho 6.4). -->
+  <data name="Avisos_FecheOutrosProgramas" xml:space="preserve"><value>Feche outros programas que leem discos (CrystalDiskInfo, LibreHardwareMonitor) e leia de novo.</value></data>
+  <data name="Avisos_RespostaIncompleta" xml:space="preserve"><value>O disco não respondeu por inteiro. {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_FormatoDesconhecido" xml:space="preserve"><value>O Windows devolveu a resposta do disco num formato que o programa não conhece. Leia de novo; se repetir, anote o modelo do disco.</value></data>
+  <data name="Avisos_DadosAMenos" xml:space="preserve"><value>O disco devolveu menos dados que o esperado ({0} de {1} bytes). {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_RespostaGrandeDemais" xml:space="preserve"><value>O Windows informou {0} bytes devolvidos num espaço de {1}, e a resposta foi descartada. Leia de novo; se repetir, anote esse aviso.</value></data>
+  <data name="Avisos_AtaRecusou" xml:space="preserve"><value>O disco recusou o pedido de leitura (estado 0x{0}, erro 0x{1}). Confira na configuração da BIOS do computador se o SMART está ligado e leia de novo.</value></data>
+  <data name="Avisos_AdaptadorRecusou" xml:space="preserve"><value>Esse adaptador USB não deixa ler o SMART (estado 0x{0}). Use a opção "Remover com segurança" do Windows e tente outro adaptador, ou ligue o disco direto na placa-mãe com o computador desligado e fora da tomada (se nunca fez isso, peça ajuda a quem entende).</value></data>
+  <!-- Codigos do Windows: uma chave por grupo, {0} e o codigo. As variantes NaoAbriu ({1} = numero do disco) e
+       PedidoFalhou poem a frase de abertura na frente; repetem a primeira frase do grupo porque a inclusao e de um nivel so. -->
+  <data name="Avisos_Codigo_AcessoNegado" xml:space="preserve"><value>O Windows negou o acesso ao disco (código {0}). Feche o programa e abra de novo como administrador.</value></data>
+  <data name="Avisos_Codigo_Desconectado" xml:space="preserve"><value>O disco foi desconectado durante a leitura (código {0}). Use a opção "Remover com segurança" do Windows, tire o cabo USB, conecte de novo e leia outra vez.</value></data>
+  <data name="Avisos_Codigo_AdaptadorNaoDeixa" xml:space="preserve"><value>Esse adaptador não deixa ler o SMART (código {0}). Se ele for USB, use a opção "Remover com segurança" do Windows e tente outro adaptador, ou ligue o disco direto na placa-mãe com o computador desligado e fora da tomada (se nunca fez isso, peça ajuda a quem entende).</value></data>
+  <data name="Avisos_Codigo_Recusou" xml:space="preserve"><value>O disco recusou o pedido (código {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo} Se ainda repetir, ligue o disco direto na placa-mãe com o computador desligado e fora da tomada (se nunca fez isso, peça ajuda a quem entende).</value></data>
+  <data name="Avisos_Codigo_SemRespostaATempo" xml:space="preserve"><value>O disco não respondeu a tempo (código {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_Codigo_Ocupado" xml:space="preserve"><value>O disco está ocupado com outro pedido (código {0}). {@Avisos_FecheOutrosProgramas}</value></data>
+  <data name="Avisos_Codigo_Comunicacao" xml:space="preserve"><value>Houve erro de comunicação com o disco (código {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_Codigo_Outro" xml:space="preserve"><value>O Windows devolveu o código {0}. Leia de novo; se repetir, anote esse código.</value></data>
+  <data name="Avisos_NaoAbriu_AcessoNegado" xml:space="preserve"><value>Não foi possível abrir o disco {1}. {@Avisos_Codigo_AcessoNegado}</value></data>
+  <data name="Avisos_NaoAbriu_Desconectado" xml:space="preserve"><value>Não foi possível abrir o disco {1}. {@Avisos_Codigo_Desconectado}</value></data>
+  <data name="Avisos_NaoAbriu_AdaptadorNaoDeixa" xml:space="preserve"><value>Não foi possível abrir o disco {1}. {@Avisos_Codigo_AdaptadorNaoDeixa}</value></data>
+  <data name="Avisos_NaoAbriu_Recusou" xml:space="preserve"><value>Não foi possível abrir o disco {1}. O disco recusou o pedido (código {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo} Se ainda repetir, ligue o disco direto na placa-mãe com o computador desligado e fora da tomada (se nunca fez isso, peça ajuda a quem entende).</value></data>
+  <data name="Avisos_NaoAbriu_SemRespostaATempo" xml:space="preserve"><value>Não foi possível abrir o disco {1}. O disco não respondeu a tempo (código {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_NaoAbriu_Ocupado" xml:space="preserve"><value>Não foi possível abrir o disco {1}. O disco está ocupado com outro pedido (código {0}). {@Avisos_FecheOutrosProgramas}</value></data>
+  <data name="Avisos_NaoAbriu_Comunicacao" xml:space="preserve"><value>Não foi possível abrir o disco {1}. Houve erro de comunicação com o disco (código {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_NaoAbriu_Outro" xml:space="preserve"><value>Não foi possível abrir o disco {1}. {@Avisos_Codigo_Outro}</value></data>
+  <data name="Avisos_PedidoFalhou_AcessoNegado" xml:space="preserve"><value>O pedido ao disco falhou. {@Avisos_Codigo_AcessoNegado}</value></data>
+  <data name="Avisos_PedidoFalhou_Desconectado" xml:space="preserve"><value>O pedido ao disco falhou. {@Avisos_Codigo_Desconectado}</value></data>
+  <data name="Avisos_PedidoFalhou_AdaptadorNaoDeixa" xml:space="preserve"><value>O pedido ao disco falhou. {@Avisos_Codigo_AdaptadorNaoDeixa}</value></data>
+  <data name="Avisos_PedidoFalhou_Recusou" xml:space="preserve"><value>O pedido ao disco falhou. O disco recusou o pedido (código {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo} Se ainda repetir, ligue o disco direto na placa-mãe com o computador desligado e fora da tomada (se nunca fez isso, peça ajuda a quem entende).</value></data>
+  <data name="Avisos_PedidoFalhou_SemRespostaATempo" xml:space="preserve"><value>O pedido ao disco falhou. O disco não respondeu a tempo (código {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_PedidoFalhou_Ocupado" xml:space="preserve"><value>O pedido ao disco falhou. O disco está ocupado com outro pedido (código {0}). {@Avisos_FecheOutrosProgramas}</value></data>
+  <data name="Avisos_PedidoFalhou_Comunicacao" xml:space="preserve"><value>O pedido ao disco falhou. Houve erro de comunicação com o disco (código {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_PedidoFalhou_Outro" xml:space="preserve"><value>O pedido ao disco falhou. {@Avisos_Codigo_Outro}</value></data>
+  <data name="Fabrica_CanalDesconhecido" xml:space="preserve"><value>O programa tentou um canal que não conhece ({0}). Atualize o programa e leia de novo.</value></data>
+  <data name="Superficie_NaoAbriu" xml:space="preserve"><value>Não foi possível abrir o disco {0} para o teste de superfície.</value></data>
+  <data name="Superficie_SemTamanho" xml:space="preserve"><value>O Windows não informou o tamanho do disco {0}. Confira se ele ainda está conectado e tente de novo.</value></data>
+  <data name="Superficie_ForaDoDisco" xml:space="preserve"><value>O programa pediu um trecho fora do disco ({0} + {1} bytes). Rode o teste de novo; se repetir, anote esse aviso.</value></data>
+  <data name="Superficie_Fechado" xml:space="preserve"><value>O disco foi fechado ou desconectado durante a leitura do trecho em {0} MB. Se o disco estiver num adaptador USB, use a opção "Remover com segurança" do Windows, conecte o disco de novo e rode o teste outra vez. Se o disco for interno, desligue o computador e tire-o da tomada antes de mexer no cabo; se nunca fez isso, peça ajuda a quem entende.</value></data>
+  <data name="Superficie_ParouDeResponder" xml:space="preserve"><value>O disco parou de responder na leitura do trecho em {0} MB.</value></data>
+  <data name="Superficie_NaoConseguiuLer" xml:space="preserve"><value>O disco não conseguiu ler o trecho em {0} MB.</value></data>
+  <data name="Leitor_EstadoGeralSemResposta" xml:space="preserve"><value>O disco não informou o autodiagnóstico geral por este caminho. Isso é comum em adaptadores USB; os outros dados continuam valendo.</value></data>
+  <data name="Leitor_NaoConferiu" xml:space="preserve"><value>Não foi possível conferir a leitura ({0}). Leia de novo; se repetir, guarde a captura para análise.</value></data>
+  <data name="Leitor_BlocoDeTamanhoErrado" xml:space="preserve"><value>O disco devolveu um bloco de {0} bytes em vez de {1}. {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Leitor_ErroInesperado" xml:space="preserve"><value>Erro inesperado ao ler este disco ({0}).</value></data>
+  <data name="Aparelho_NaoEhDisco" xml:space="preserve"><value>Este aparelho recusou os comandos de disco: parece pendrive ou cartão de memória. Se for um HD ou SSD num adaptador USB, esse adaptador não deixa ler a saúde do disco. Nesse caso, use a opção "Remover com segurança" do Windows e tente outro adaptador, ou ligue o disco direto na placa-mãe com o computador desligado e fora da tomada; se nunca fez isso, peça ajuda a quem entende.</value></data>
+  <data name="Aparelho_SemMidia" xml:space="preserve"><value>Este aparelho está sem disco reconhecido: é um leitor de cartão vazio, ou um adaptador cujo disco foi trocado sem tirar o cabo USB. Se for o adaptador, use a opção "Remover com segurança" do Windows, desconecte o cabo USB, conecte de novo e leia outra vez. Se continuar assim, o disco não está sendo reconhecido.</value></data>
+  <data name="Aparelho_SemIdentidade" xml:space="preserve"><value>Não foi possível ler a identidade do disco.</value></data>
+  <data name="Coerencia_ValoresNaoLidos" xml:space="preserve"><value>Bloco de valores não lido.</value></data>
+  <data name="Coerencia_LimitesNaoLidos" xml:space="preserve"><value>Bloco de limites não lido.</value></data>
+  <data name="Coerencia_ValoresTamanhoInesperado" xml:space="preserve"><value>Bloco de valores com tamanho inesperado.</value></data>
+  <data name="Coerencia_LimitesTamanhoInesperado" xml:space="preserve"><value>Bloco de limites com tamanho inesperado.</value></data>
+  <data name="Coerencia_ValoresVazio" xml:space="preserve"><value>Bloco de valores vazio.</value></data>
+  <data name="Coerencia_LimitesVazio" xml:space="preserve"><value>Bloco de limites vazio.</value></data>
+  <data name="Coerencia_ValoresSomaErrada" xml:space="preserve"><value>Bloco de valores com soma de verificação errada.</value></data>
+  <data name="Coerencia_LimitesSomaErrada" xml:space="preserve"><value>Bloco de limites com soma de verificação errada.</value></data>
+  <data name="Coerencia_ItemRepetido" xml:space="preserve"><value>Item repetido na leitura: {0}.</value></data>
+  <data name="Coerencia_LimiteRepetido" xml:space="preserve"><value>Limite repetido na leitura: {0}.</value></data>
+  <data name="Coerencia_IdentidadeSomaErrada" xml:space="preserve"><value>Identidade com soma de verificação errada.</value></data>
+  <data name="Coerencia_IdentidadeTamanhoInesperado" xml:space="preserve"><value>Identidade com tamanho inesperado.</value></data>
+  <data name="Coerencia_ItensSemLimite" xml:space="preserve"><value>Itens sem limite: {0}.</value></data>
+  <data name="Coerencia_LimitesSemItem" xml:space="preserve"><value>Limites sem item: {0}.</value></data>
+  <data name="Coerencia_CapacidadeDifere" xml:space="preserve"><value>Capacidade informada pelo disco difere da que o Windows vê.</value></data>
+  <data name="Coerencia_ModeloNaoBate" xml:space="preserve"><value>Modelo informado pelo disco não bate com o nome que o Windows guarda.</value></data>
+  <data name="Captura_ArquivoVazio" xml:space="preserve"><value>O arquivo de leitura está incompleto: o arquivo está vazio.</value></data>
+  <data name="Captura_SemListaDeDiscos" xml:space="preserve"><value>O arquivo de leitura está incompleto: falta a lista de discos.</value></data>
+  <data name="Captura_DiscoVazio" xml:space="preserve"><value>O arquivo de leitura está incompleto: o disco {0} está vazio.</value></data>
+  <data name="Captura_DiscoSemCampo" xml:space="preserve"><value>O arquivo de leitura está incompleto: o disco {0} não traz o campo {1}.</value></data>
+  <data name="Captura_MotivoVazio" xml:space="preserve"><value>O arquivo de leitura está incompleto: o disco {0} tem um motivo de coerência vazio.</value></data>
+  <data name="Captura_ErroVazio" xml:space="preserve"><value>O arquivo de leitura está incompleto: o disco {0} tem um erro vazio.</value></data>
+  <data name="Captura_BlocoNaoHex" xml:space="preserve"><value>O arquivo de leitura está incompleto: o bloco {0} do disco {1} não é hexadecimal válido.</value></data>
+  <data name="Captura_AvaliacaoSemCampo" xml:space="preserve"><value>O arquivo de leitura está incompleto: a avaliação do disco {0} não traz o campo {1}.</value></data>
+  <data name="Captura_VariacaoSemChave" xml:space="preserve"><value>O arquivo de leitura está incompleto: a avaliação do disco {0} tem uma variação sem chave.</value></data>
+  <data name="Captura_SemMapa" xml:space="preserve"><value>O arquivo de leitura está incompleto: a avaliação do disco {0} não traz o mapa da superfície.</value></data>
+  <data name="Captura_MapaNaoEhTexto" xml:space="preserve"><value>O mapa da superfície tem de ser um texto de dígitos.</value></data>
+  <data name="Captura_MapaComCaractere" xml:space="preserve"><value>O mapa da superfície tem o caractere "{0}", que não é um estado de trecho.</value></data>
+  <data name="Captura_SemNomeLivre" xml:space="preserve"><value>Não há nome livre para a leitura em {0}.</value></data>
+  <data name="Relatorio_NaoEhRelatorio" xml:space="preserve"><value>Este arquivo não é um relatório do CrystalDiskInfo. No programa, use Editar &gt; Copiar e cole num arquivo de texto.</value></data>
+  <data name="Relatorio_GrandeDemais" xml:space="preserve"><value>Este arquivo é grande demais para ser um relatório do CrystalDiskInfo.</value></data>
+  <data name="Relatorio_SemGrade" xml:space="preserve"><value>O relatório não traz a grade {0} deste disco, ou veio cortado.</value></data>
+</root>

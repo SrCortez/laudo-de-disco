@@ -1,0 +1,77 @@
+<UserControl x:Class="LaudoDisco.App.Views.PainelDaAvaliacao"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:app="clr-namespace:LaudoDisco.App"
+             xmlns:views="clr-namespace:LaudoDisco.App.Views"
+             xmlns:vm="clr-namespace:LaudoDisco.App.ViewModels">
+    <!-- O contexto e a avaliacao em andamento (AvaliacaoViewModel). A legenda usa o modelo de ParteDaLegenda do painel do disco. -->
+    <Border Style="{StaticResource Card}" Padding="{StaticResource SpaceM}">
+        <StackPanel>
+            <TextBlock Text="{x:Static app:Strings.Avaliacao_Titulo}" Style="{StaticResource SectionTitle}" Margin="0,0,0,4"
+                       AutomationProperties.HeadingLevel="Level3" />
+            <TextBlock x:Name="AvisoDeDeixarRodar" Text="{x:Static app:Strings.Avaliacao_DeixeRodar}" Style="{StaticResource Muted}"
+                       TextWrapping="Wrap" Margin="0,0,0,8" />
+
+            <!-- Os quatro passos: nome a esquerda, situacao a direita. -->
+            <ItemsControl x:Name="Passos" ItemsSource="{Binding Passos}" Focusable="False">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate DataType="{x:Type vm:PassoDaAvaliacaoViewModel}">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" SharedSizeGroup="NomeDoPasso" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="{Binding Nome}" Margin="0,0,16,0" />
+                            <TextBlock Grid.Column="1" Text="{Binding TextoDaSituacao}" TextWrapping="Wrap">
+                                <TextBlock.Style>
+                                    <Style TargetType="TextBlock">
+                                        <Setter Property="Foreground" Value="{DynamicResource BrushText}" />
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding Situacao}" Value="{x:Static vm:SituacaoDoPasso.Aguardando}">
+                                                <Setter Property="Foreground" Value="{DynamicResource BrushTextMuted}" />
+                                            </DataTrigger>
+                                            <DataTrigger Binding="{Binding Situacao}" Value="{x:Static vm:SituacaoDoPasso.EmAndamento}">
+                                                <Setter Property="FontWeight" Value="SemiBold" />
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </TextBlock.Style>
+                            </TextBlock>
+                        </Grid>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <StackPanel Grid.IsSharedSizeScope="True" />
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+            </ItemsControl>
+
+            <ProgressBar Value="{Binding Percentual, Mode=OneWay}" Maximum="100" Height="6" Margin="0,8,0,0"
+                         AutomationProperties.Name="{x:Static app:Strings.Avaliacao_Progresso}" />
+            <DockPanel Margin="0,4,0,0">
+                <TextBlock DockPanel.Dock="Right" Text="{Binding TextoDaVelocidade}" Style="{StaticResource Muted}" Margin="16,0,0,0"
+                           Visibility="{Binding TextoDaVelocidade, Converter={StaticResource NuloParaRecolhido}}" />
+                <TextBlock x:Name="Temperatura" Text="{Binding TextoDaTemperatura, NotifyOnTargetUpdated=True}" TextWrapping="Wrap"
+                           Binding.TargetUpdated="OnSpoken" AutomationProperties.LiveSetting="Polite" />
+            </DockPanel>
+
+            <TextBlock Text="{x:Static app:Strings.Avaliacao_TituloDoMapa}" Style="{StaticResource Muted}" Margin="0,8,0,4" />
+            <views:MapaDoDisco x:Name="MapaDaAvaliacao" Estados="{Binding Mapa}" AutomationProperties.Name="{Binding Legenda}" />
+            <ItemsControl x:Name="LegendaDaAvaliacao" ItemsSource="{Binding PartesDaLegenda}" Focusable="False" Margin="0,4,0,0">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel />
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+            </ItemsControl>
+
+            <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
+                <Button x:Name="BotaoPausar" Content="{Binding TextoDePausarOuContinuar}" Command="{Binding PausarOuContinuarCommand}"
+                        views:DisabledReason.Text="{Binding PausarOuContinuarDisabledReason}" Margin="0,0,8,0" />
+                <Button x:Name="BotaoCancelar" Content="{x:Static app:Strings.Avaliacao_Cancelar}" Command="{Binding CancelarCommand}"
+                        views:DisabledReason.Text="{Binding CancelarDisabledReason}" />
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</UserControl>

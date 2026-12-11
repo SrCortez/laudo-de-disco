@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <!-- Textos da sonda em ingles: as mesmas chaves e lacunas do Mensagens.resx. -->
+  <!-- Uso: {0} e a quebra de linha do sistema. Os nomes de comando e de opcao sao os do idioma do texto. -->
+  <data name="Uso" xml:space="preserve"><value>Usage: sonda read [--output &lt;folder&gt;] [--no-serial] [--judge]{0}       sonda judge &lt;sonda reading file or CrystalDiskInfo report&gt;{0}       sonda strip-serial &lt;input.json&gt; &lt;output.json&gt;{0}       sonda check &lt;drive number&gt; [--surface-only] [--until &lt;percent&gt;] [--output &lt;folder&gt;] [--no-serial]{0}       sonda &lt;command&gt; ... --lang pt|en   (sets the language for this run; without it, the saved language or the Windows language is used){0}Open Terminal as administrator first; if you open sonda with a double-click, the window closes by itself at the end.</value></data>
+  <data name="Uso_Julgar" xml:space="preserve"><value>Usage: sonda judge &lt;sonda reading file or CrystalDiskInfo report&gt;</value></data>
+  <data name="Uso_SemSerie" xml:space="preserve"><value>Usage: sonda strip-serial &lt;input.json&gt; &lt;output.json&gt;</value></data>
+  <data name="Uso_Avaliar" xml:space="preserve"><value>Usage: sonda check &lt;drive number&gt; [--surface-only] [--until &lt;percent&gt;] [--output &lt;folder&gt;] [--no-serial]</value></data>
+  <data name="Idioma_Invalido" xml:space="preserve"><value>{0} must be followed by pt or en. {1}</value></data>
+  <!-- Comum aos comandos. -->
+  <data name="PrecisaDeAdministrador" xml:space="preserve"><value>sonda must be run as administrator. Right-click Terminal, choose "Run as administrator" and run the command again.</value></data>
+  <data name="ErroInesperado" xml:space="preserve"><value>sonda stopped because of an unexpected error. Run it again; if it happens again, write down what you did and this code: {0}.</value></data>
+  <data name="NaoGravouNaPasta" xml:space="preserve"><value>Could not save to {0} ({1}). Choose another folder with --output.</value></data>
+  <data name="NaoListouOsDiscos" xml:space="preserve"><value>Could not list the drives ({0}). Close other programs that read drives and try again.</value></data>
+  <data name="FaltouAPasta" xml:space="preserve"><value>The folder is missing after {0}. {1}</value></data>
+  <data name="PastaQueEDispositivo" xml:space="preserve"><value>The output folder cannot be a device. Choose an ordinary folder, for example in Documents, with --output.</value></data>
+  <data name="OpcaoDesconhecida" xml:space="preserve"><value>Unknown option: {0}. {1}</value></data>
+  <data name="EntradaQueEDispositivo" xml:space="preserve"><value>The input file cannot be a device. Choose a sonda reading file.</value></data>
+  <data name="NaoELeituraDaSonda" xml:space="preserve"><value>The file is not a valid sonda reading.</value></data>
+  <data name="LeituraCorrompida" xml:space="preserve"><value>The reading file is damaged or incomplete. Read the drives again.</value></data>
+  <data name="FalhaDeArquivo" xml:space="preserve"><value>Could not read or save the file ({0}). Check that it exists and that you have permission.</value></data>
+  <!-- sonda ler -->
+  <data name="Ler_SeraGravada" xml:space="preserve"><value>The reading will be saved to {0}</value></data>
+  <data name="Ler_RegrasIlegiveis" xml:space="preserve"><value>Could not load the judging rules ({0}). The reading continues, without a verdict.</value></data>
+  <data name="Ler_Lendo" xml:space="preserve"><value>Reading drive [{0}] {1}</value></data>
+  <data name="Ler_AvisoDaRegravacao" xml:space="preserve"><value>Warning: could not update the reading file ({0}). The reading continues.</value></data>
+  <data name="Ler_NenhumDisco" xml:space="preserve"><value>No drives found. Check that the drive is connected and try again.</value></data>
+  <data name="Ler_NenhumDiscoComUmCodigo" xml:space="preserve"><value>No drives found (Windows code: {0}). Check that the drive is connected and try again.</value></data>
+  <data name="Ler_NenhumDiscoComCodigos" xml:space="preserve"><value>No drives found (Windows codes: {0}). Check that the drive is connected and try again.</value></data>
+  <data name="Ler_Gravada" xml:space="preserve"><value>Reading saved to {0}</value></data>
+  <!-- Resumo de cada disco no "ler". -->
+  <data name="Resumo_NaoEhDisco" xml:space="preserve"><value>{0} -  {1}  {2}</value></data>
+  <data name="Resumo_Ata" xml:space="preserve"><value>{0} {1}  {2}{3}  {4}  SMART status: {5}  {6}</value></data>
+  <data name="Resumo_SemAtributos" xml:space="preserve"><value>no SMART attributes</value></data>
+  <data name="Resumo_UmItem" xml:space="preserve"><value>{0} item</value></data>
+  <data name="Resumo_Itens" xml:space="preserve"><value>{0} items</value></data>
+  <data name="Resumo_AtributosIlegiveis" xml:space="preserve"><value>unreadable SMART attributes</value></data>
+  <data name="Resumo_Coerente" xml:space="preserve"><value>consistent</value></data>
+  <data name="Resumo_Incoerente" xml:space="preserve"><value>INCONSISTENT</value></data>
+  <data name="Resumo_Nvme" xml:space="preserve"><value>{0} {1}  {2}{3}  {4}</value></data>
+  <data name="Resumo_SemDadosDeSaude" xml:space="preserve"><value>no health data</value></data>
+  <data name="Resumo_VidaUsada" xml:space="preserve"><value>life used {0}%  {1} °C</value></data>
+  <data name="Resumo_NaoRespondeu" xml:space="preserve"><value>the drive did not respond. {0}</value></data>
+  <data name="Resumo_NaoLido" xml:space="preserve"><value>{0} -  {1}  could not read: {2}</value></data>
+  <data name="Estado_Bom" xml:space="preserve"><value>Good</value></data>
+  <data name="Estado_VaiFalhar" xml:space="preserve"><value>WILL FAIL</value></data>
+  <data name="Estado_Desconhecido" xml:space="preserve"><value>unknown</value></data>
+  <data name="Barramento_Outro" xml:space="preserve"><value>Other</value></data>
+  <!-- sonda sem-serie -->
+  <data name="SemSerie_SaidaQueEDispositivo" xml:space="preserve"><value>The output file cannot be a device. Choose an ordinary file.</value></data>
+  <data name="SemSerie_JaExiste" xml:space="preserve"><value>The file {0} already exists. Choose another name.</value></data>
+  <data name="SemSerie_ConfiraOArquivo" xml:space="preserve"><value>{0} Check that it is a sonda reading file.</value></data>
+  <data name="SemSerie_Gravada" xml:space="preserve"><value>Reading without serial numbers saved to {0}</value></data>
+  <!-- sonda julgar (e o laudo de cada disco no "ler" com julgamento) -->
+  <data name="Julgar_NaoEncontrei" xml:space="preserve"><value>Could not find the file {0}. Check the name and try again.</value></data>
+  <data name="Julgar_GrandeDemais" xml:space="preserve"><value>This file is too large to be a sonda reading or a report.</value></data>
+  <data name="Julgar_NaoConseguiLer" xml:space="preserve"><value>Could not read {0} as a sonda reading or as a CrystalDiskInfo report. {1}</value></data>
+  <data name="Julgar_RelatorioSemDisco" xml:space="preserve"><value>This CrystalDiskInfo report has no drives in it. Create the report again with the drives connected.</value></data>
+  <data name="Julgar_LeituraSemDisco" xml:space="preserve"><value>This reading file has no drives in it.</value></data>
+  <data name="Julgar_RegrasIlegiveis" xml:space="preserve"><value>Could not load the judging rules ({0}). Reinstall the program.</value></data>
+  <data name="Julgar_NenhumDiscoParaAvaliar" xml:space="preserve"><value>No drive to assess in this file.</value></data>
+  <data name="Julgar_LeituraDe" xml:space="preserve"><value>Reading taken on {0}{1}</value></data>
+  <data name="Julgar_LeituraSemData" xml:space="preserve"><value>Reading with no date{0}</value></data>
+  <data name="Laudo_NaoLido" xml:space="preserve"><value>{0} · could not read this drive: {1}</value></data>
+  <data name="Laudo_FalhaAoJulgar" xml:space="preserve"><value>Could not assess this drive ({0}). Its reading stays in the file.</value></data>
+  <data name="Laudo_IdentificacaoIlegivel" xml:space="preserve"><value>the identification came back unreadable</value></data>
+  <data name="Laudo_RelatorioSemSaude" xml:space="preserve"><value>the report does not include the health data for this drive, or it was cut off</value></data>
+  <data name="Laudo_RelatorioSemIdentificacao" xml:space="preserve"><value>the report does not include the identification of this drive, or it was cut off</value></data>
+  <data name="Laudo_SemResposta" xml:space="preserve"><value>no response</value></data>
+  <data name="Laudo_DiscoSemNome" xml:space="preserve"><value>Unnamed drive</value></data>
+  <!-- sonda avaliar -->
+  <data name="Avaliar_FaltouONumero" xml:space="preserve"><value>The drive number is missing. {0}</value></data>
+  <data name="Avaliar_ComoVerONumero" xml:space="preserve"><value>Run "sonda read" to see the number of each drive.</value></data>
+  <data name="Avaliar_NumeroInvalido" xml:space="preserve"><value>The drive number is not valid: {0}. {1}</value></data>
+  <data name="Avaliar_PercentualInvalido" xml:space="preserve"><value>{0} must be followed by a percentage from 1 to 99. {1}</value></data>
+  <data name="Avaliar_NaoEncontrei" xml:space="preserve"><value>Could not find drive {0}. Run "sonda read" to see the number of each drive and try again.</value></data>
+  <data name="Avaliar_Avaliando" xml:space="preserve"><value>Checking drive [{0}] {1}</value></data>
+  <data name="Avaliar_AvaliandoComTamanho" xml:space="preserve"><value>Checking drive [{0}] {1}  {2}</value></data>
+  <data name="Avaliar_SemAutoteste" xml:space="preserve"><value>The drive's own self-test is skipped, as requested with --surface-only.</value></data>
+  <data name="Avaliar_ComAutoteste" xml:space="preserve"><value>First the drive runs its own short self-test (a few minutes); then it is read from start to finish.</value></data>
+  <data name="Avaliar_NadaEGravado" xml:space="preserve"><value>Nothing is written to the drive. Ctrl+C stops the check and shows what has been done so far.</value></data>
+  <data name="Avaliar_SeraGravada" xml:space="preserve"><value>The check will be saved to {0}</value></data>
+  <data name="Avaliar_DiscoTrocado" xml:space="preserve"><value>The drive read after the test is not the same one read before, so this check does not count. Keep the drive connected from start to finish and run it again.</value></data>
+  <data name="Avaliar_SemLeituraDeDepois" xml:space="preserve"><value>The drive stopped responding before the final reading, so it could not be compared with the reading from before. The cause may be the adapter or the cable, not the drive itself. {0} Then run the check again.</value></data>
+  <data name="Avaliar_Gravada" xml:space="preserve"><value>Check saved to {0}</value></data>
+  <data name="Avaliar_NaoAbriuParaOTeste" xml:space="preserve"><value>Could not open drive {0} for the test ({1}). Close other programs that read drives and try again.</value></data>
+  <data name="SemSuperficie_TamanhoInvalido" xml:space="preserve"><value>Surface scan: not done, because drive {0} reported a size that cannot be tested. Check that it is still connected and run the check again.</value></data>
+  <data name="SemSuperficie_ErroDoPrograma" xml:space="preserve"><value>The check finished without the surface scan because of an error in the program itself ({0}). The rest of the check is valid. Run the check again; if it happens again, keep this text for analysis.</value></data>
+  <data name="SemSuperficie_NaoAbriu" xml:space="preserve"><value>Surface scan: not done. {0}</value></data>
+  <data name="SemSuperficie_Interrompida" xml:space="preserve"><value>Surface scan: not done, because the check was stopped before it. Run it again to read the whole drive.</value></data>
+  <data name="SemSuperficie_NaoComecou" xml:space="preserve"><value>Surface scan: not done, because the program could not start reading the drive. Check that it is still connected and run the check again.</value></data>
+  <data name="Recusa_DiscoSumiu" xml:space="preserve"><value>Drive {0} no longer shows up. Check that it is connected and run "sonda read" to see the number of each drive.</value></data>
+  <data name="Recusa_DiscoMudou" xml:space="preserve"><value>Number {0} now belongs to another drive (the numbers change whenever a drive is added or removed). Run "sonda read" to see the right number and try again.</value></data>
+  <data name="Recusa_NaoEhDisco" xml:space="preserve"><value>Number {0} is not a drive that can be checked: it looks like a USB flash drive, a memory card or an adapter with no drive in it. Run "sonda read" and choose the number of a drive.</value></data>
+  <data name="Recusa_LeituraIncoerente" xml:space="preserve"><value>The reading of drive {0} was not complete or consistent, so the check did not start. {1}</value></data>
+  <data name="Autoteste_Pulado" xml:space="preserve"><value>Drive self-test: skipped, as requested with --surface-only.</value></data>
+  <data name="Autoteste_NaoSuportado" xml:space="preserve"><value>Drive self-test: this drive has no self-test, or does not accept it this way.</value></data>
+  <data name="Autoteste_Passou" xml:space="preserve"><value>Drive self-test: passed.</value></data>
+  <data name="Autoteste_Falhou" xml:space="preserve"><value>Drive self-test: FAILED. The drive itself found a fault.</value></data>
+  <data name="Autoteste_Interrompido" xml:space="preserve"><value>Drive self-test: stopped before the end. Run the check again to get the result.</value></data>
+  <data name="Autoteste_NaoTerminou" xml:space="preserve"><value>Drive self-test: did not finish (the drive refused the test or did not give the result in time). Run the check again; if it happens again, the verdict goes ahead without the self-test.</value></data>
+  <data name="Avaliar_LaudoNaoEhDisco" xml:space="preserve"><value>What was read after the test is not a drive, so there is no verdict. Check that the drive is connected and run the check again.</value></data>
+  <data name="Avaliar_LaudoFalhou" xml:space="preserve"><value>Could not give the verdict ({0}). The check stays in the file; run it again and, if it happens again, keep the file for analysis.</value></data>
+  <!-- Resumo do teste de superficie. -->
+  <data name="Superficie_LidaPorInteiro" xml:space="preserve"><value>Surface scan: the whole drive was read.</value></data>
+  <data name="Superficie_PulouTrechos" xml:space="preserve"><value>The scan reached the end, but skipped sections that failed ({0} not read): the surface was not read in full.</value></data>
+  <data name="Superficie_ParadoNoLimite" xml:space="preserve"><value>Scan stopped at {0}, as requested with --until {1}: the surface was not read in full.</value></data>
+  <data name="Superficie_Interrompido" xml:space="preserve"><value>Scan stopped at {0}: the surface was not read in full. Run it again to read the whole drive.</value></data>
+  <data name="Superficie_FalhasDemais" xml:space="preserve"><value>The scan stopped at {0} because there were too many sections the drive could not read. {1}</value></data>
+  <data name="Superficie_ParouDeResponder" xml:space="preserve"><value>The scan stopped at {0} because the drive stopped responding. {1}</value></data>
+  <data name="Superficie_Blocos" xml:space="preserve"><value>Slow blocks: {0} · with errors: {1} · no response: {2}</value></data>
+  <data name="Superficie_Lido" xml:space="preserve"><value>Read: {0} of {1} in {2}; average speed {3:0.0} MB/s.</value></data>
+  <data name="Superficie_NenhumBloco" xml:space="preserve"><value>Time per block: no block read.</value></data>
+  <data name="Superficie_TempoDeUmBloco" xml:space="preserve"><value>Time per block: median {0}, worst {1} ({2} block); first read (the drive may have been idle) {3}.</value></data>
+  <data name="Superficie_TempoDosBlocos" xml:space="preserve"><value>Time per block: median {0}, worst {1} ({2} blocks); first read (the drive may have been idle) {3}.</value></data>
+  <data name="Superficie_Temperatura" xml:space="preserve"><value>Temperature: the highest during the scan was {0} °C.</value></data>
+  <data name="Superficie_TemperaturaComPausa" xml:space="preserve"><value>Temperature: the highest during the scan was {0} °C. The scan paused for {1} to let the drive cool down.</value></data>
+  <data name="Superficie_SemTemperatura" xml:space="preserve"><value>Temperature: could not read the temperature during the scan; it ran without pausing for heat. Keep an eye on whether the drive gets too hot.</value></data>
+  <data name="Superficie_ParouDepoisDoCtrlC" xml:space="preserve"><value>The scan stopped {0:0.0} s after Ctrl+C.</value></data>
+  <!-- Andamento da avaliacao na tela. -->
+  <data name="Passo_LeituraDeAntes" xml:space="preserve"><value>Checking that the drive is still the same one...</value></data>
+  <data name="Passo_Autoteste" xml:space="preserve"><value>The drive's own self-test (the drive tests itself, without writing anything)...</value></data>
+  <data name="Passo_Superficie" xml:space="preserve"><value>Surface scan (read-only): the drive is read from start to finish...</value></data>
+  <data name="Passo_LeituraDeDepois" xml:space="preserve"><value>Reading the drive again to compare with the reading from before...</value></data>
+  <data name="Andamento_Autoteste" xml:space="preserve"><value>Drive self-test: {0}%</value></data>
+  <data name="Andamento_LidoDoTotal" xml:space="preserve"><value>{0} of {1}</value></data>
+  <data name="Andamento_Faltam" xml:space="preserve"><value>{0} left</value></data>
+  <data name="Andamento_Blocos" xml:space="preserve"><value>slow {0} · with errors {1} · no response {2}</value></data>
+  <data name="Andamento_Pausado" xml:space="preserve"><value>paused to let the drive cool down</value></data>
+</root>

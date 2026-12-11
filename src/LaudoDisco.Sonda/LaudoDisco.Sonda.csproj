@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <AssemblyName>sonda</AssemblyName>
+    <RootNamespace>LaudoDisco.Sonda</RootNamespace>
+    <!-- Referencia LaudoDisco.Leitura, que e so x64. -->
+    <PlatformTarget>x64</PlatformTarget>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- O mesmo icone da janela: os dois ficam lado a lado na pasta do pacote. -->
+    <ApplicationIcon>..\LaudoDisco.App\Assets\laudodisco.ico</ApplicationIcon>
+    <!-- Mensagens.resx e em portugues; Mensagens.en.resx vira o assembly satelite en\sonda.resources.dll. -->
+    <NeutralLanguage>pt-BR</NeutralLanguage>
+  </PropertyGroup>
+  <!-- A classe ChavesDaSonda e gerada na compilacao a partir do Mensagens.resx; so se usa com nameof (ver MensagemDaSonda).
+       O ResourceManager gerado procura o recurso "LaudoDisco.Sonda.ChavesDaSonda" (nome da classe), por isso o nome do
+       recurso embutido e ChavesDaSonda, e nao Mensagens; o satelite do ingles segue o mesmo nome. -->
+  <ItemGroup>
+    <EmbeddedResource Update="Mensagens.resx" StronglyTypedLanguage="CSharp" StronglyTypedClassName="ChavesDaSonda"
+                      StronglyTypedNamespace="LaudoDisco.Sonda" StronglyTypedFileName="$(IntermediateOutputPath)ChavesDaSonda.Designer.cs"
+                      ManifestResourceName="LaudoDisco.Sonda.ChavesDaSonda" />
+    <EmbeddedResource Update="Mensagens.en.resx" ManifestResourceName="LaudoDisco.Sonda.ChavesDaSonda.en" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\LaudoDisco.Core\LaudoDisco.Core.csproj" />
+    <ProjectReference Include="..\LaudoDisco.Leitura\LaudoDisco.Leitura.csproj" />
+  </ItemGroup>
+</Project>

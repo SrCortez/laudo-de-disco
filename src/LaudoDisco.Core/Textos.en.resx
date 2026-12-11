@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <!-- Chaves de autoteste do mecanismo (TextoTestes). -->
+  <data name="Teste_Simples" xml:space="preserve"><value>Drive {0}</value></data>
+  <data name="Teste_ComInclusao" xml:space="preserve"><value>B. {@Teste_Simples}</value></data>
+  <!-- Julgamento, laudo em texto, nomes dos itens, explicacao do "?" e conselho de cabo (Task 4). -->
+  <data name="ConselhoDeCabo_ConfiraOCabo" xml:space="preserve"><value>If the drive is in a USB adapter, use "Safely Remove Hardware" in Windows, check the USB cable and the adapter, try another USB port and read again. If the drive is internal, turn off the computer and unplug it from the wall before touching the cable; if you have never done this, ask someone experienced for help.</value></data>
+  <data name="Julgador_AvisoCriticoReserva" xml:space="preserve"><value>The drive reports that its available spare is below the limit.</value></data>
+  <data name="Julgador_AvisoCriticoConfiabilidade" xml:space="preserve"><value>The drive reports that its reliability is compromised.</value></data>
+  <data name="Julgador_AvisoCriticoSomenteLeitura" xml:space="preserve"><value>The drive has switched to read-only mode.</value></data>
+  <data name="Julgador_AvisoCriticoProtecaoNaQueda" xml:space="preserve"><value>The drive reports that its protection of data during a power loss has failed.</value></data>
+  <data name="Julgador_PecaDeNovo" xml:space="preserve"><value>Ask for the report again: in CrystalDiskInfo, Edit &gt; Copy, and paste everything into a text file.</value></data>
+  <data name="Julgador_RelatorioSemValores" xml:space="preserve"><value>The report does not include the SMART values for this drive, or it was cut off. {@Julgador_PecaDeNovo}</value></data>
+  <data name="Julgador_RelatorioSemLimites" xml:space="preserve"><value>The report does not include the manufacturer's limits for this drive, or it was cut off. {@Julgador_PecaDeNovo}</value></data>
+  <data name="Julgador_PedidoDeReconectar" xml:space="preserve"><value>Close anything that is using the drive, use "Safely Remove Hardware" in Windows, unplug the USB cable from the adapter, plug it back in and read again.</value></data>
+  <data name="Julgador_ConselhoDeQuemParou" xml:space="preserve"><value>This does not prove the drive is faulty: the cause may be the adapter or the cable. {@ConselhoDeCabo_ConfiraOCabo} Then run the check again.</value></data>
+  <data name="Julgador_ComparacaoAntesEDepois" xml:space="preserve"><value>Before-and-after comparison</value></data>
+  <data name="Julgador_LeituraIncoerente" xml:space="preserve"><value>The reading was inconsistent: {0} {@Julgador_PedidoDeReconectar}</value></data>
+  <data name="Julgador_DiscoTrocado" xml:space="preserve"><value>The drive read after the test is not the same one read before: the model, the serial number or the size changed. That is why the test was not assessed. {@Julgador_PedidoDeReconectar}</value></data>
+  <data name="Julgador_ParouNaSuperficie" xml:space="preserve"><value>The read-only surface scan could not be done: the drive stopped responding with {0}% read, and the rest was not scanned.</value></data>
+  <data name="Julgador_ParouAntesDaLeituraFinal" xml:space="preserve"><value>The drive stopped responding before the final reading of the check, so the before-and-after comparison could not be made.</value></data>
+  <data name="Julgador_ParouAntesDaLeituraFinalComSuperficie" xml:space="preserve"><value>The drive stopped responding before the final reading of the check, with {0}% of the surface read, so the before-and-after comparison could not be made.</value></data>
+  <data name="Julgador_DefeitosQueAumentaram" xml:space="preserve"><value>Defects that went up during the test: {0}.</value></data>
+  <data name="Julgador_VariacaoDeItem" xml:space="preserve"><value>{0}, from {1} to {2}</value></data>
+  <data name="Julgador_ErrosDeCaboSubindo" xml:space="preserve"><value>Connection errors are going up right now: from {0} to {1}. This is usually the cable or the adapter. {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Julgador_AutotesteFalhou" xml:space="preserve"><value>The drive's own self-test ended in failure.</value></data>
+  <data name="Julgador_SemRealocados" xml:space="preserve"><value>The drive did not report its reallocated sectors.</value></data>
+  <data name="Julgador_SemPendentes" xml:space="preserve"><value>The drive did not report its pending sectors.</value></data>
+  <data name="Julgador_SemLimites" xml:space="preserve"><value>The manufacturer's limits could not be read.</value></data>
+  <data name="Julgador_RelatorioSemAutodiagnostico" xml:space="preserve"><value>The report does not include the drive's own overall health check.</value></data>
+  <data name="Julgador_SemAutodiagnosticoPorEsteCaminho" xml:space="preserve"><value>The drive did not report its own overall health check through this connection (common with USB adapters). To assess the drive fully, it needs to be connected directly to the motherboard, with the computer turned off and unplugged from the wall. If you have never done this, ask someone experienced for help.</value></data>
+  <data name="Julgador_VaiFalhar" xml:space="preserve"><value>The drive itself warns that it is going to fail.</value></data>
+  <data name="Julgador_DesgasteNaoMedido" xml:space="preserve"><value>This program cannot measure the wear of this SSD yet.</value></data>
+  <data name="Julgador_ErrosDeCabo" xml:space="preserve"><value>Connection errors recorded: {0}. This is usually the cable or the adapter, and the counter never resets.</value></data>
+  <data name="Julgador_ItemNoLimite" xml:space="preserve"><value>Item {0} is at {1}, and the manufacturer's limit is {2}.</value></data>
+  <data name="Julgador_TemperaturaNoLimite" xml:space="preserve"><value>The drive was too hot at the moment of the reading: item {0} is at {1}, and the manufacturer's limit is {2}. Wait for the drive to cool down and read again.</value></data>
+  <data name="Julgador_VidaUtilAcabou" xml:space="preserve"><value>The life expected by the manufacturer is over. That does not mean the drive has stopped, but it has gone past what was expected.</value></data>
+  <data name="Julgador_ItemJaEsteveNoLimite" xml:space="preserve"><value>Item {0} was once at {1}, below the manufacturer's limit of {2}, and then came back up.</value></data>
+  <data name="Julgador_SemRegistroDeSaude" xml:space="preserve"><value>The drive's health log could not be read.</value></data>
+  <data name="Julgador_AvisoCriticoDesconhecido" xml:space="preserve"><value>The drive signals a critical warning that this program does not recognize (code {0}). Treat it with caution.</value></data>
+  <data name="Julgador_AvisoDeTemperatura" xml:space="preserve"><value>The drive reports that it is outside its temperature range.</value></data>
+  <data name="Julgador_Reserva" xml:space="preserve"><value>Available spare at {0}%, below the manufacturer's limit of {1}%.</value></data>
+  <data name="Julgador_ErrosDeMidia" xml:space="preserve"><value>Media errors (NVMe): {0}.</value></data>
+  <data name="Julgador_Contador" xml:space="preserve"><value>{0}: {1}.</value></data>
+  <data name="Julgador_PassaANaoUsarAcimaDe" xml:space="preserve"><value>Above {0}, this becomes "Do not use".</value></data>
+  <data name="Julgador_PassaANaoUsarAPartirDe" xml:space="preserve"><value>From {0} up, this becomes "Do not use".</value></data>
+  <data name="Julgador_NaoUsarValeAcimaDe" xml:space="preserve"><value>"Do not use" applies above {0}.</value></data>
+  <data name="Julgador_NaoUsarValeAPartirDe" xml:space="preserve"><value>"Do not use" applies from {0} up.</value></data>
+  <data name="TextoDoLaudo_NaoAvaliado" xml:space="preserve"><value>Not assessed: {0}</value></data>
+  <data name="TextoDoLaudo_Rodape" xml:space="preserve"><value>Rules version {0}. No program can guarantee that a drive will not fail.</value></data>
+  <data name="TextoDoLaudo_TipoSsdSata" xml:space="preserve"><value>SATA SSD</value></data>
+  <data name="TextoDoLaudo_TipoNvme" xml:space="preserve"><value>NVMe SSD</value></data>
+  <data name="TextoDoLaudo_TipoHd25" xml:space="preserve"><value>2.5" hard drive</value></data>
+  <data name="TextoDoLaudo_TipoHd35" xml:space="preserve"><value>3.5" hard drive</value></data>
+  <data name="TextoDoLaudo_TipoHd" xml:space="preserve"><value>Hard drive</value></data>
+  <data name="TextoDoLaudo_PodeUsar" xml:space="preserve"><value>OK TO USE</value></data>
+  <data name="TextoDoLaudo_PodeUsarSuperficieParcial" xml:space="preserve"><value>OK TO USE (only {0}% of the surface tested)</value></data>
+  <data name="TextoDoLaudo_PodeUsarSemSuperficie" xml:space="preserve"><value>OK TO USE (surface not tested)</value></data>
+  <data name="TextoDoLaudo_UsarComRessalvas" xml:space="preserve"><value>USE WITH CAUTION</value></data>
+  <data name="TextoDoLaudo_NaoUsar" xml:space="preserve"><value>DO NOT USE: not for storing data or for resale</value></data>
+  <data name="TextoDoLaudo_SemDados" xml:space="preserve"><value>NOT ENOUGH DATA to assess this drive</value></data>
+  <data name="TextoDoLaudo_PerguntaDefeito" xml:space="preserve"><value>Is it faulty?</value></data>
+  <data name="TextoDoLaudo_PerguntaUso" xml:space="preserve"><value>How much has it been used?</value></data>
+  <data name="TextoDoLaudo_PerguntaTrato" xml:space="preserve"><value>Has it been mishandled?</value></data>
+  <data name="TextoDoLaudo_PerguntaLeitura" xml:space="preserve"><value>The reading</value></data>
+  <data name="TextoDoLaudo_PrefixoNaoUsar" xml:space="preserve"><value>DO NOT USE:</value></data>
+  <data name="TextoDoLaudo_PrefixoFaltou" xml:space="preserve"><value>Missing:</value></data>
+  <data name="TextoDoLaudo_PrefixoRessalva" xml:space="preserve"><value>Caution:</value></data>
+  <data name="TextoDoLaudo_PrefixoParaSaber" xml:space="preserve"><value>Good to know:</value></data>
+  <data name="Item_01" xml:space="preserve"><value>Read error rate</value></data>
+  <data name="Item_02" xml:space="preserve"><value>Throughput performance</value></data>
+  <data name="Item_03" xml:space="preserve"><value>Spin-up time</value></data>
+  <data name="Item_04" xml:space="preserve"><value>Motor start/stop count</value></data>
+  <data name="Item_05" xml:space="preserve"><value>Reallocated sectors</value></data>
+  <data name="Item_07" xml:space="preserve"><value>Seek error rate</value></data>
+  <data name="Item_08" xml:space="preserve"><value>Seek performance</value></data>
+  <data name="Item_09" xml:space="preserve"><value>Power-on hours</value></data>
+  <data name="Item_0A" xml:space="preserve"><value>Spin-up retries</value></data>
+  <data name="Item_0B" xml:space="preserve"><value>Calibration retries</value></data>
+  <data name="Item_0C" xml:space="preserve"><value>Power cycles</value></data>
+  <data name="Item_B8" xml:space="preserve"><value>End-to-end errors</value></data>
+  <data name="Item_BB" xml:space="preserve"><value>Reported uncorrectable errors</value></data>
+  <data name="Item_BC" xml:space="preserve"><value>Command timeouts</value></data>
+  <data name="Item_BD" xml:space="preserve"><value>High fly writes</value></data>
+  <data name="Item_BE" xml:space="preserve"><value>Airflow temperature</value></data>
+  <data name="Item_BF" xml:space="preserve"><value>Shocks recorded</value></data>
+  <data name="Item_C0" xml:space="preserve"><value>Sudden power-offs</value></data>
+  <data name="Item_C1" xml:space="preserve"><value>Head parking cycles (load cycles)</value></data>
+  <data name="Item_C2" xml:space="preserve"><value>Temperature</value></data>
+  <data name="Item_C4" xml:space="preserve"><value>Reallocation events</value></data>
+  <data name="Item_C5" xml:space="preserve"><value>Pending sectors</value></data>
+  <data name="Item_C6" xml:space="preserve"><value>Uncorrectable sectors</value></data>
+  <data name="Item_C7" xml:space="preserve"><value>Connection errors (CRC)</value></data>
+  <data name="Item_C8" xml:space="preserve"><value>Write error rate</value></data>
+  <data name="Item_DF" xml:space="preserve"><value>Head parking retries</value></data>
+  <data name="Item_F0" xml:space="preserve"><value>Head flying hours</value></data>
+  <data name="Item_F1" xml:space="preserve"><value>Total written</value></data>
+  <data name="Item_F2" xml:space="preserve"><value>Total read</value></data>
+  <data name="Item_FE" xml:space="preserve"><value>Drops detected</value></data>
+  <data name="Item_Desconhecido" xml:space="preserve"><value>Vendor-specific item</value></data>
+  <data name="Explicacao_NaoInformado" xml:space="preserve"><value>This drive does not report this value, or the program cannot read it on this model.</value></data>
+  <data name="Explicacao_NesteDisco" xml:space="preserve"><value>On this drive: {0}.</value></data>
+  <data name="Explicacao_NivelNaoUsar" xml:space="preserve"><value>That is why the program recommends not using this drive for storing data or for resale.</value></data>
+  <data name="Explicacao_NivelRessalva" xml:space="preserve"><value>The program does not recommend throwing the drive away because of this, but this point needs attention, and you should keep a copy of your important files.</value></data>
+  <data name="Explicacao_NivelInformativo" xml:space="preserve"><value>This does not change the verdict; it is only for your information.</value></data>
+  <data name="Explicacao_NivelSemDados" xml:space="preserve"><value>Without this value, the program cannot assess the drive.</value></data>
+  <data name="Numero_HorasLigado" xml:space="preserve"><value>Power-on hours</value></data>
+  <data name="Numero_VezesLigado" xml:space="preserve"><value>Power cycles</value></data>
+  <data name="Numero_TemperaturaAtual" xml:space="preserve"><value>Current temperature</value></data>
+  <data name="Numero_TemperaturaMaxima" xml:space="preserve"><value>Highest temperature ever recorded</value></data>
+  <data name="Numero_VidaUsada" xml:space="preserve"><value>Life used</value></data>
+  <!-- Reading errors, inconsistency reasons, device situation and unreadable file (Task 6). -->
+  <data name="Avisos_FecheOutrosProgramas" xml:space="preserve"><value>Close other programs that read drives (CrystalDiskInfo, LibreHardwareMonitor) and read again.</value></data>
+  <data name="Avisos_RespostaIncompleta" xml:space="preserve"><value>The drive did not send its full answer. {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_FormatoDesconhecido" xml:space="preserve"><value>Windows returned the drive's answer in a format this program does not know. Read again; if it happens again, write down the drive model.</value></data>
+  <data name="Avisos_DadosAMenos" xml:space="preserve"><value>The drive returned less data than expected ({0} of {1} bytes). {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_RespostaGrandeDemais" xml:space="preserve"><value>Windows reported {0} bytes returned in a space of {1}, so the answer was discarded. Read again; if it happens again, write down this message.</value></data>
+  <data name="Avisos_AtaRecusou" xml:space="preserve"><value>The drive refused the read request (status 0x{0}, error 0x{1}). Check in the computer's BIOS settings that SMART is turned on, and read again.</value></data>
+  <data name="Avisos_AdaptadorRecusou" xml:space="preserve"><value>This USB adapter does not allow reading SMART (status 0x{0}). Use "Safely Remove Hardware" in Windows and try another adapter, or connect the drive directly to the motherboard with the computer turned off and unplugged from the wall (if you have never done this, ask someone experienced for help).</value></data>
+  <data name="Avisos_Codigo_AcessoNegado" xml:space="preserve"><value>Windows denied access to the drive (code {0}). Close the program and open it again as administrator.</value></data>
+  <data name="Avisos_Codigo_Desconectado" xml:space="preserve"><value>The connection to the drive was lost during the reading (code {0}). Use "Safely Remove Hardware" in Windows, unplug the USB cable, plug it back in and read again.</value></data>
+  <data name="Avisos_Codigo_AdaptadorNaoDeixa" xml:space="preserve"><value>This adapter does not allow reading SMART (code {0}). If it is a USB adapter, use "Safely Remove Hardware" in Windows and try another adapter, or connect the drive directly to the motherboard with the computer turned off and unplugged from the wall (if you have never done this, ask someone experienced for help).</value></data>
+  <data name="Avisos_Codigo_Recusou" xml:space="preserve"><value>The drive refused the request (code {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo} If it still happens, connect the drive directly to the motherboard with the computer turned off and unplugged from the wall (if you have never done this, ask someone experienced for help).</value></data>
+  <data name="Avisos_Codigo_SemRespostaATempo" xml:space="preserve"><value>The drive did not respond in time (code {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_Codigo_Ocupado" xml:space="preserve"><value>The drive is busy with another request (code {0}). {@Avisos_FecheOutrosProgramas}</value></data>
+  <data name="Avisos_Codigo_Comunicacao" xml:space="preserve"><value>There was a communication error with the drive (code {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_Codigo_Outro" xml:space="preserve"><value>Windows returned code {0}. Read again; if it happens again, write down this code.</value></data>
+  <data name="Avisos_NaoAbriu_AcessoNegado" xml:space="preserve"><value>Could not open drive {1}. {@Avisos_Codigo_AcessoNegado}</value></data>
+  <data name="Avisos_NaoAbriu_Desconectado" xml:space="preserve"><value>Could not open drive {1}. {@Avisos_Codigo_Desconectado}</value></data>
+  <data name="Avisos_NaoAbriu_AdaptadorNaoDeixa" xml:space="preserve"><value>Could not open drive {1}. {@Avisos_Codigo_AdaptadorNaoDeixa}</value></data>
+  <data name="Avisos_NaoAbriu_Recusou" xml:space="preserve"><value>Could not open drive {1}. The drive refused the request (code {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo} If it still happens, connect the drive directly to the motherboard with the computer turned off and unplugged from the wall (if you have never done this, ask someone experienced for help).</value></data>
+  <data name="Avisos_NaoAbriu_SemRespostaATempo" xml:space="preserve"><value>Could not open drive {1}. The drive did not respond in time (code {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_NaoAbriu_Ocupado" xml:space="preserve"><value>Could not open drive {1}. The drive is busy with another request (code {0}). {@Avisos_FecheOutrosProgramas}</value></data>
+  <data name="Avisos_NaoAbriu_Comunicacao" xml:space="preserve"><value>Could not open drive {1}. There was a communication error with the drive (code {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_NaoAbriu_Outro" xml:space="preserve"><value>Could not open drive {1}. {@Avisos_Codigo_Outro}</value></data>
+  <data name="Avisos_PedidoFalhou_AcessoNegado" xml:space="preserve"><value>The request to the drive failed. {@Avisos_Codigo_AcessoNegado}</value></data>
+  <data name="Avisos_PedidoFalhou_Desconectado" xml:space="preserve"><value>The request to the drive failed. {@Avisos_Codigo_Desconectado}</value></data>
+  <data name="Avisos_PedidoFalhou_AdaptadorNaoDeixa" xml:space="preserve"><value>The request to the drive failed. {@Avisos_Codigo_AdaptadorNaoDeixa}</value></data>
+  <data name="Avisos_PedidoFalhou_Recusou" xml:space="preserve"><value>The request to the drive failed. The drive refused the request (code {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo} If it still happens, connect the drive directly to the motherboard with the computer turned off and unplugged from the wall (if you have never done this, ask someone experienced for help).</value></data>
+  <data name="Avisos_PedidoFalhou_SemRespostaATempo" xml:space="preserve"><value>The request to the drive failed. The drive did not respond in time (code {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_PedidoFalhou_Ocupado" xml:space="preserve"><value>The request to the drive failed. The drive is busy with another request (code {0}). {@Avisos_FecheOutrosProgramas}</value></data>
+  <data name="Avisos_PedidoFalhou_Comunicacao" xml:space="preserve"><value>The request to the drive failed. There was a communication error with the drive (code {0}). {@Avisos_FecheOutrosProgramas} {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Avisos_PedidoFalhou_Outro" xml:space="preserve"><value>The request to the drive failed. {@Avisos_Codigo_Outro}</value></data>
+  <data name="Fabrica_CanalDesconhecido" xml:space="preserve"><value>The program tried a way of talking to the drive that it does not know ({0}). Update the program and read again.</value></data>
+  <data name="Superficie_NaoAbriu" xml:space="preserve"><value>Could not open drive {0} for the read-only surface scan.</value></data>
+  <data name="Superficie_SemTamanho" xml:space="preserve"><value>Windows did not report the size of drive {0}. Make sure it is still connected and try again.</value></data>
+  <data name="Superficie_ForaDoDisco" xml:space="preserve"><value>The program asked for a section outside the drive ({0} + {1} bytes). Run the scan again; if it happens again, write down this message.</value></data>
+  <data name="Superficie_Fechado" xml:space="preserve"><value>The drive was closed or its connection was lost while reading the section at {0} MB. If the drive is in a USB adapter, use "Safely Remove Hardware" in Windows, connect the drive again and run the scan once more. If the drive is internal, turn off the computer and unplug it from the wall before touching the cable; if you have never done this, ask someone experienced for help.</value></data>
+  <data name="Superficie_ParouDeResponder" xml:space="preserve"><value>The drive stopped responding while reading the section at {0} MB.</value></data>
+  <data name="Superficie_NaoConseguiuLer" xml:space="preserve"><value>The drive could not read the section at {0} MB.</value></data>
+  <data name="Leitor_EstadoGeralSemResposta" xml:space="preserve"><value>The drive did not report its own overall health check through this connection. This is common with USB adapters; the other data is still valid.</value></data>
+  <data name="Leitor_NaoConferiu" xml:space="preserve"><value>Could not check the reading ({0}). Read again; if it happens again, keep the reading file for analysis.</value></data>
+  <data name="Leitor_BlocoDeTamanhoErrado" xml:space="preserve"><value>The drive returned a block of {0} bytes instead of {1}. {@ConselhoDeCabo_ConfiraOCabo}</value></data>
+  <data name="Leitor_ErroInesperado" xml:space="preserve"><value>Unexpected error while reading this drive ({0}).</value></data>
+  <data name="Aparelho_NaoEhDisco" xml:space="preserve"><value>This hardware refused the drive commands: it looks like a USB flash drive or a memory card. If it is a hard drive or SSD in a USB adapter, that adapter does not allow reading the drive's health. In that case, use "Safely Remove Hardware" in Windows and try another adapter, or connect the drive directly to the motherboard with the computer turned off and unplugged from the wall; if you have never done this, ask someone experienced for help.</value></data>
+  <data name="Aparelho_SemMidia" xml:space="preserve"><value>No drive is recognized here: it is an empty card reader, or an adapter whose drive was swapped while its USB cable stayed connected. If it is the adapter, use "Safely Remove Hardware" in Windows, unplug the USB cable, plug it back in and read again. If it stays like this, the drive is not being recognized.</value></data>
+  <data name="Aparelho_SemIdentidade" xml:space="preserve"><value>Could not read the drive's identity.</value></data>
+  <data name="Coerencia_ValoresNaoLidos" xml:space="preserve"><value>The values block was not read.</value></data>
+  <data name="Coerencia_LimitesNaoLidos" xml:space="preserve"><value>The limits block was not read.</value></data>
+  <data name="Coerencia_ValoresTamanhoInesperado" xml:space="preserve"><value>The values block has an unexpected size.</value></data>
+  <data name="Coerencia_LimitesTamanhoInesperado" xml:space="preserve"><value>The limits block has an unexpected size.</value></data>
+  <data name="Coerencia_ValoresVazio" xml:space="preserve"><value>The values block is empty.</value></data>
+  <data name="Coerencia_LimitesVazio" xml:space="preserve"><value>The limits block is empty.</value></data>
+  <data name="Coerencia_ValoresSomaErrada" xml:space="preserve"><value>The values block has a wrong checksum.</value></data>
+  <data name="Coerencia_LimitesSomaErrada" xml:space="preserve"><value>The limits block has a wrong checksum.</value></data>
+  <data name="Coerencia_ItemRepetido" xml:space="preserve"><value>Item repeated in the reading: {0}.</value></data>
+  <data name="Coerencia_LimiteRepetido" xml:space="preserve"><value>Limit repeated in the reading: {0}.</value></data>
+  <data name="Coerencia_IdentidadeSomaErrada" xml:space="preserve"><value>The identity block has a wrong checksum.</value></data>
+  <data name="Coerencia_IdentidadeTamanhoInesperado" xml:space="preserve"><value>The identity block has an unexpected size.</value></data>
+  <data name="Coerencia_ItensSemLimite" xml:space="preserve"><value>Items without a limit: {0}.</value></data>
+  <data name="Coerencia_LimitesSemItem" xml:space="preserve"><value>Limits without an item: {0}.</value></data>
+  <data name="Coerencia_CapacidadeDifere" xml:space="preserve"><value>The capacity reported by the drive differs from the one Windows sees.</value></data>
+  <data name="Coerencia_ModeloNaoBate" xml:space="preserve"><value>The model reported by the drive does not match the name Windows has stored.</value></data>
+  <data name="Captura_ArquivoVazio" xml:space="preserve"><value>The reading file is incomplete: the file is empty.</value></data>
+  <data name="Captura_SemListaDeDiscos" xml:space="preserve"><value>The reading file is incomplete: the list of drives is missing.</value></data>
+  <data name="Captura_DiscoVazio" xml:space="preserve"><value>The reading file is incomplete: drive {0} is empty.</value></data>
+  <data name="Captura_DiscoSemCampo" xml:space="preserve"><value>The reading file is incomplete: drive {0} does not have the field {1}.</value></data>
+  <data name="Captura_MotivoVazio" xml:space="preserve"><value>The reading file is incomplete: drive {0} has an empty inconsistency reason.</value></data>
+  <data name="Captura_ErroVazio" xml:space="preserve"><value>The reading file is incomplete: drive {0} has an empty error.</value></data>
+  <data name="Captura_BlocoNaoHex" xml:space="preserve"><value>The reading file is incomplete: the {0} block of drive {1} is not valid hexadecimal.</value></data>
+  <data name="Captura_AvaliacaoSemCampo" xml:space="preserve"><value>The reading file is incomplete: the full check of drive {0} does not have the field {1}.</value></data>
+  <data name="Captura_VariacaoSemChave" xml:space="preserve"><value>The reading file is incomplete: the full check of drive {0} has a change without a key.</value></data>
+  <data name="Captura_SemMapa" xml:space="preserve"><value>The reading file is incomplete: the full check of drive {0} does not have the surface map.</value></data>
+  <data name="Captura_MapaNaoEhTexto" xml:space="preserve"><value>The surface map must be a string of digits.</value></data>
+  <data name="Captura_MapaComCaractere" xml:space="preserve"><value>The surface map has the character "{0}", which is not a section state.</value></data>
+  <data name="Captura_SemNomeLivre" xml:space="preserve"><value>No unused file name is left for the reading in {0}.</value></data>
+  <data name="Relatorio_NaoEhRelatorio" xml:space="preserve"><value>This file is not a CrystalDiskInfo report. In CrystalDiskInfo, use Edit &gt; Copy and paste it into a text file.</value></data>
+  <data name="Relatorio_GrandeDemais" xml:space="preserve"><value>This file is too large to be a CrystalDiskInfo report.</value></data>
+  <data name="Relatorio_SemGrade" xml:space="preserve"><value>The report does not include the {0} grid for this drive, or it was cut off.</value></data>
+</root>

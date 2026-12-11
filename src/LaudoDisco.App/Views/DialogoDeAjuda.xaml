@@ -1,0 +1,27 @@
+<Window x:Class="LaudoDisco.App.Views.DialogoDeAjuda"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:app="clr-namespace:LaudoDisco.App"
+        xmlns:views="clr-namespace:LaudoDisco.App.Views"
+        Title="{Binding Titulo}" Width="520" MinWidth="360" MaxWidth="520" MinHeight="240" SizeToContent="Height"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False" ResizeMode="NoResize" views:WorkAreaFit.Mode="Contain"
+        FontFamily="Segoe UI" FontSize="{StaticResource FontSizeBody}" Foreground="{DynamicResource BrushText}"
+        Background="{DynamicResource BrushBackground}" FocusManager.FocusedElement="{Binding ElementName=BotaoFechar}">
+    <!-- O "?": o que e, por que importa e o que o valor deste disco quer dizer. Contexto: a Explicacao. -->
+    <DockPanel Margin="{StaticResource SpaceL}">
+        <Button x:Name="BotaoFechar" DockPanel.Dock="Bottom" Content="{x:Static app:Strings.Dialogo_Fechar}" Style="{StaticResource PrimaryButton}"
+                HorizontalAlignment="Right" Margin="0,16,0,0" IsDefault="True" IsCancel="True" Click="AoFechar" />
+        <!-- Texto longo rola aqui (com o teclado tambem); e a unica rolagem do dialogo. -->
+        <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Focusable="True">
+            <StackPanel Margin="0,0,8,0">
+                <TextBlock Text="{Binding Titulo}" Style="{StaticResource SectionTitle}" TextWrapping="Wrap" AutomationProperties.HeadingLevel="Level1" />
+                <TextBlock Text="{x:Static app:Strings.Ajuda_OQueE}" FontWeight="SemiBold" AutomationProperties.HeadingLevel="Level2" />
+                <TextBlock Text="{Binding OQueE}" TextWrapping="Wrap" Margin="0,0,0,12" />
+                <TextBlock Text="{x:Static app:Strings.Ajuda_PorQueImporta}" FontWeight="SemiBold" AutomationProperties.HeadingLevel="Level2" />
+                <TextBlock Text="{Binding PorQueImporta}" TextWrapping="Wrap" Margin="0,0,0,12" />
+                <TextBlock Text="{x:Static app:Strings.Ajuda_NesteDisco}" FontWeight="SemiBold" AutomationProperties.HeadingLevel="Level2" />
+                <TextBlock Text="{Binding NesteDisco}" TextWrapping="Wrap" />
+            </StackPanel>
+        </ScrollViewer>
+    </DockPanel>
+</Window>

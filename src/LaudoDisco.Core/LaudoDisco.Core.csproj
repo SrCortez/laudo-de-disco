@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- Textos.resx e em portugues; Textos.en.resx vira o assembly satelite em/en. -->
+    <NeutralLanguage>pt-BR</NeutralLanguage>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Julgamento/regras.json" LogicalName="LaudoDisco.Core.Julgamento.regras.json" />
+    <EmbeddedResource Include="Ajuda/ajuda.json" LogicalName="LaudoDisco.Core.Ajuda.ajuda.json" />
+    <EmbeddedResource Include="Ajuda/ajuda.en.json" LogicalName="LaudoDisco.Core.Ajuda.ajuda.en.json" WithCulture="false" />
+  </ItemGroup>
+  <!-- A classe Chaves e gerada na compilacao a partir do Textos.resx; so se usa com nameof (ver Texto).
+       O ResourceManager gerado procura o recurso "LaudoDisco.Core.Chaves" (nome da classe), por isso o nome do recurso
+       embutido e Chaves, e nao Textos; o satelite do ingles segue o mesmo nome. -->
+  <ItemGroup>
+    <EmbeddedResource Update="Textos.resx" StronglyTypedLanguage="CSharp" StronglyTypedClassName="Chaves"
+                      StronglyTypedNamespace="LaudoDisco.Core" StronglyTypedFileName="$(IntermediateOutputPath)Chaves.Designer.cs"
+                      PublicClass="true" ManifestResourceName="LaudoDisco.Core.Chaves" />
+    <EmbeddedResource Update="Textos.en.resx" ManifestResourceName="LaudoDisco.Core.Chaves.en" />
+  </ItemGroup>
+</Project>

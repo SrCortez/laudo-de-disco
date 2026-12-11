@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <!-- Referencia LaudoDisco.App, que e so x64. -->
+    <PlatformTarget>x64</PlatformTarget>
+    <UseWPF>true</UseWPF>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <Using Include="System.IO" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Estilos para os testes com controles de verdade: nunca criam a classe App, que se inicia sozinha. -->
+    <EmbeddedResource Include="..\..\src\LaudoDisco.App\App.xaml" LogicalName="App.xaml" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Dados e apoio dos testes do Core, por link (sem copia): capturas reais sem serie, relatorios e blocos .hex. -->
+    <Compile Include="..\LaudoDisco.Core.Tests\Dados\CapturaDeTeste.cs" Link="Dados\CapturaDeTeste.cs" />
+    <Compile Include="..\LaudoDisco.Core.Tests\Dados\LeitorHex.cs" Link="Dados\LeitorHex.cs" />
+    <Compile Include="..\LaudoDisco.Core.Tests\CanalFalso.cs" Link="Fakes\CanalFalso.cs" />
+    <None Include="..\LaudoDisco.Core.Tests\Dados\capturas\*.json" Link="Dados\capturas\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\LaudoDisco.Core.Tests\Dados\relatorios\*.txt" Link="Dados\relatorios\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\LaudoDisco.Core.Tests\Dados\*.hex" Link="Dados\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\LaudoDisco.App\LaudoDisco.App.csproj" />
+  </ItemGroup>
+</Project>

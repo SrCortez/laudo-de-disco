@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\LaudoDisco.Core\LaudoDisco.Core.csproj" />
+    <ProjectReference Include="..\LaudoDisco.Leitura\LaudoDisco.Leitura.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <!-- LaudoDisco.Leitura e so x64. -->
+    <PlatformTarget>x64</PlatformTarget>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>LaudoDisco</AssemblyName>
+    <RootNamespace>LaudoDisco.App</RootNamespace>
+    <AssemblyTitle>Laudo de Disco</AssemblyTitle>
+    <Product>Laudo de Disco</Product>
+    <NeutralLanguage>pt-BR</NeutralLanguage>
+    <!-- DPI por monitor (PerMonitorV2) e pedido de administrador: ver app.manifest. -->
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- Gerado por tools/IconMaker a partir de Assets/IconDrawing.xaml. As janelas sem Icon proprio usam o do executavel. -->
+    <ApplicationIcon>Assets\laudodisco.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <!-- O WPF tira os usings implicitos de System.IO (conflito com System.Windows.Shapes.Path); o App nunca importa Shapes. -->
+  <ItemGroup>
+    <Using Include="System.IO" />
+  </ItemGroup>
+
+  <!-- Textos em pt-BR; a classe Strings e gerada na compilacao (sem arquivo designer para manter). -->
+  <ItemGroup>
+    <EmbeddedResource Update="Strings.resx" StronglyTypedLanguage="CSharp" StronglyTypedClassName="Strings"
+                      StronglyTypedNamespace="LaudoDisco.App" StronglyTypedFileName="$(IntermediateOutputPath)Strings.Designer.cs"
+                      PublicClass="true" />
+  </ItemGroup>
+
+  <!-- O WPF compila um assembly temporario para o XAML antes do passo normal de recursos: gerar o Strings primeiro. -->
+  <Target Name="GenerateStringsBeforeXaml" BeforeTargets="MarkupCompilePass1" DependsOnTargets="PrepareResourceNames;ResGen" />
+  <ItemGroup Condition="'$(_TargetAssemblyProjectName)' != ''">
+    <Compile Include="$(IntermediateOutputPath)Strings.Designer.cs" />
+  </ItemGroup>
+
+</Project>

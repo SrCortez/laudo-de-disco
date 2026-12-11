@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="App_Title" xml:space="preserve"><value>Drive Verdict</value></data>
+  <data name="Error_DoUnknown" xml:space="preserve"><value>Try again. If it happens again, use Copy details in the error window and ask the person who gave you the program for help.</value></data>
+  <data name="Error_DoDiskFull" xml:space="preserve"><value>The drive ran out of space. Free up some space and try again.</value></data>
+  <data name="Error_DoInUse" xml:space="preserve"><value>Close the program that is using the file and try again.</value></data>
+  <data name="Error_DoDeviceGone" xml:space="preserve"><value>Windows lost contact with the drive or the USB flash drive. If it is connected by USB, use "Safely Remove Hardware" in Windows, check the cable and try again. If it is an internal drive, turn off the computer and unplug it from the wall before touching the cable; if you have never done this, ask someone experienced for help.</value></data>
+  <data name="Error_DoFileGone" xml:space="preserve"><value>Could not find the file. Check that it is still in the folder and try again.</value></data>
+  <data name="Error_DoNoPermission" xml:space="preserve"><value>Windows did not allow using this file or this folder. Choose another file or another folder and try again.</value></data>
+  <data name="Error_DoPathTooLong" xml:space="preserve"><value>The file path is too long for Windows. Use a folder with a shorter name and try again.</value></data>
+  <data name="Leitura_Procurando" xml:space="preserve"><value>Looking for drives…</value></data>
+  <data name="Leitura_Lendo" xml:space="preserve"><value>Reading {0}…</value></data>
+  <data name="Leitura_LendoSemNome" xml:space="preserve"><value>Reading drive {0}…</value></data>
+  <data name="Leitura_NaoGravouArquivo" xml:space="preserve"><value>Could not save the reading file to Documents.</value></data>
+  <data name="Erro_NaoLeu" xml:space="preserve"><value>Could not read the drives.</value></data>
+  <data name="Lista_Vazia" xml:space="preserve"><value>No drives found. Check that the drive is connected and click Read again.</value></data>
+  <data name="Lista_Falhou" xml:space="preserve"><value>The drives were not read. Click Read again.</value></data>
+  <data name="Reason_Aguarde" xml:space="preserve"><value>Wait for the reading to finish.</value></data>
+  <data name="Reason_SemLeitura" xml:space="preserve"><value>There is no reading to save.</value></data>
+  <data name="Reason_EscolhaUmDisco" xml:space="preserve"><value>Choose a drive from the list.</value></data>
+  <data name="Reason_SemItens" xml:space="preserve"><value>Only drives that were read have items to show.</value></data>
+  <data name="Origem_Lido" xml:space="preserve"><value>Read on {0}</value></data>
+  <data name="Origem_LidoSemData" xml:space="preserve"><value>Read with no recorded date</value></data>
+  <data name="Origem_Arquivo" xml:space="preserve"><value>File: {0} · read on {1}</value></data>
+  <data name="Origem_ArquivoSemData" xml:space="preserve"><value>File: {0} · reading with no date</value></data>
+  <data name="Origem_Relatorio" xml:space="preserve"><value>CrystalDiskInfo report: {0} · read on {1}</value></data>
+  <data name="Origem_RelatorioSemData" xml:space="preserve"><value>CrystalDiskInfo report: {0} · reading with no date</value></data>
+  <data name="Abrir_GrandeDemais" xml:space="preserve"><value>This file is too large to be a reading or a report. Choose another file.</value></data>
+  <data name="Abrir_NaoEhLeitura" xml:space="preserve"><value>This file is not a Drive Verdict reading or a CrystalDiskInfo report. In CrystalDiskInfo, use Edit &gt; Copy and paste it into a text file.</value></data>
+  <data name="Abrir_VendoArquivo" xml:space="preserve"><value>You are looking at a file, not at the drives in this computer. Click Read again to go back.</value></data>
+  <data name="Salvar_NomeSugerido" xml:space="preserve"><value>reading-{0}.json</value></data>
+  <data name="Salvar_Gravado" xml:space="preserve"><value>Reading saved to {0}.</value></data>
+  <data name="Salvar_NaoGravou" xml:space="preserve"><value>Could not save the reading. Choose another folder or another name.</value></data>
+  <data name="Marca_Seagate" xml:space="preserve"><value>Seagate</value></data>
+  <data name="Marca_WesternDigital" xml:space="preserve"><value>WD</value></data>
+  <data name="Marca_Hitachi" xml:space="preserve"><value>Hitachi</value></data>
+  <data name="Marca_Toshiba" xml:space="preserve"><value>Toshiba</value></data>
+  <data name="Capacidade_GB" xml:space="preserve"><value>{0} GB</value></data>
+  <data name="Capacidade_TB" xml:space="preserve"><value>{0} TB</value></data>
+  <data name="Formato_Graus" xml:space="preserve"><value>{0} °C</value></data>
+  <data name="Formato_Percentual" xml:space="preserve"><value>{0}%</value></data>
+  <data name="Disco_NaoInformado" xml:space="preserve"><value>not reported</value></data>
+  <data name="Disco_CanalRelatorio" xml:space="preserve"><value>CrystalDiskInfo report</value></data>
+  <data name="Disco_SemNome" xml:space="preserve"><value>Unnamed drive</value></data>
+  <data name="Ligacao_Usb" xml:space="preserve"><value>USB adapter</value></data>
+  <data name="Ligacao_PlacaMae" xml:space="preserve"><value>connected to the motherboard</value></data>
+  <data name="Ligacao_UsbCurto" xml:space="preserve"><value>USB</value></data>
+  <data name="Motivo_SemDisco" xml:space="preserve"><value>No drive recognized</value></data>
+  <data name="Motivo_ParecePendrive" xml:space="preserve"><value>Looks like a USB flash drive</value></data>
+  <data name="Motivo_NaoFoiPossivelLer" xml:space="preserve"><value>Could not read</value></data>
+  <data name="Disco_NaoLido" xml:space="preserve"><value>Could not read this drive.</value></data>
+  <data name="Disco_NaoLidoArquivo" xml:space="preserve"><value>This file does not include the reading of this drive. Read it again on the computer the drive is connected to.</value></data>
+  <data name="Disco_NaoLidoUsb" xml:space="preserve"><value>Use "Safely Remove Hardware" in Windows, check the USB cable on the adapter and click Read again.</value></data>
+  <data name="Disco_NaoLidoSemPermissao" xml:space="preserve"><value>The program does not have administrator permission, and without it Windows does not allow reading the drives. Close the program, open it again and answer "Yes" when Windows asks.</value></data>
+  <data name="Canal_Ata" xml:space="preserve"><value>ATA (direct reading)</value></data>
+  <data name="Canal_Sat" xml:space="preserve"><value>SAT (reading over USB)</value></data>
+  <data name="Canal_Nvme" xml:space="preserve"><value>NVMe</value></data>
+  <data name="Disco_NaoLidoInterno" xml:space="preserve"><value>Click Read again. If it stays like this, the cable inside the computer may be loose: turn off the computer, unplug it from the wall and ask someone experienced to check it.</value></data>
+  <data name="Selo_PodeUsar" xml:space="preserve"><value>OK to use</value></data>
+  <data name="Selo_ComRessalvas" xml:space="preserve"><value>With caution</value></data>
+  <data name="Selo_NaoUsar" xml:space="preserve"><value>Do not use</value></data>
+  <data name="Selo_SemDados" xml:space="preserve"><value>No data</value></data>
+  <data name="Nivel_NaoUsar" xml:space="preserve"><value>Do not use</value></data>
+  <data name="Nivel_Ressalva" xml:space="preserve"><value>Caution</value></data>
+  <data name="Nivel_Informativo" xml:space="preserve"><value>Good to know</value></data>
+  <data name="Nivel_SemDados" xml:space="preserve"><value>Missing</value></data>
+  <data name="Disco_NenhumProblema" xml:space="preserve"><value>No problem found in the data the drive reports.</value></data>
+  <data name="Disco_FalhaAoAvaliar" xml:space="preserve"><value>Could not assess this drive. Read it again; if it happens again, the reason is in the error log.</value></data>
+  <data name="Disco_NaoAvaliado" xml:space="preserve"><value>Not assessed: {0}</value></data>
+  <data name="Disco_RodapeSemSuperficie" xml:space="preserve"><value>Surface not tested · Rules {0}</value></data>
+  <data name="Disco_RodapeComSuperficie" xml:space="preserve"><value>Surface tested on {1} · Rules {0}</value></data>
+  <data name="Numero_HorasLigado" xml:space="preserve"><value>Power-on hours</value></data>
+  <data name="Numero_VezesLigado" xml:space="preserve"><value>Power cycles</value></data>
+  <data name="Numero_Temperatura" xml:space="preserve"><value>Temperature</value></data>
+  <data name="Numero_Maxima" xml:space="preserve"><value>Maximum</value></data>
+  <data name="Numero_VidaUsada" xml:space="preserve"><value>Life used</value></data>
+  <data name="Item_SemLimite" xml:space="preserve"><value>—</value></data>
+  <data name="Nvme_AvisoCritico" xml:space="preserve"><value>Critical warning</value></data>
+  <data name="Nvme_Temperatura" xml:space="preserve"><value>Temperature</value></data>
+  <data name="Nvme_Reserva" xml:space="preserve"><value>Available spare</value></data>
+  <data name="Nvme_LimiteDaReserva" xml:space="preserve"><value>Available spare threshold</value></data>
+  <data name="Nvme_VidaUsada" xml:space="preserve"><value>Life used</value></data>
+  <data name="Nvme_HorasLigado" xml:space="preserve"><value>Power-on hours</value></data>
+  <data name="Nvme_VezesLigado" xml:space="preserve"><value>Power cycles</value></data>
+  <data name="Nvme_DesligamentosSemAviso" xml:space="preserve"><value>Unsafe shutdowns</value></data>
+  <data name="Nvme_ErrosDeMidia" xml:space="preserve"><value>Media errors</value></data>
+  <data name="Nvme_EntradasNoRegistro" xml:space="preserve"><value>Error log entries</value></data>
+  <data name="Nvme_DadosLidos" xml:space="preserve"><value>Data read</value></data>
+  <data name="Nvme_DadosGravados" xml:space="preserve"><value>Data written</value></data>
+  <data name="Janela_Discos" xml:space="preserve"><value>Drives in this computer</value></data>
+  <data name="Janela_LerDeNovo" xml:space="preserve"><value>Read again</value></data>
+  <data name="Janela_LerDeNovoTip" xml:space="preserve"><value>Looks for the drives in this computer again (F5). The list also updates by itself when a drive is plugged in or removed.</value></data>
+  <data name="Janela_Abrir" xml:space="preserve"><value>Open reading or report</value></data>
+  <data name="Janela_AbrirTip" xml:space="preserve"><value>Opens a saved reading or a CrystalDiskInfo report (Ctrl+O).</value></data>
+  <data name="Janela_Andamento" xml:space="preserve"><value>Reading progress</value></data>
+  <data name="Painel_MotivoPrincipal" xml:space="preserve"><value>Main reason:</value></data>
+  <data name="Painel_TemDefeito" xml:space="preserve"><value>Is it faulty?</value></data>
+  <data name="Painel_QuantoUsado" xml:space="preserve"><value>How much has it been used?</value></data>
+  <data name="Painel_Maltratado" xml:space="preserve"><value>Has it been mishandled?</value></data>
+  <data name="Painel_ALeitura" xml:space="preserve"><value>The reading</value></data>
+  <data name="Painel_NadaAApontar" xml:space="preserve"><value>Nothing to report.</value></data>
+  <data name="Painel_OQueEIsto" xml:space="preserve"><value>What is this?</value></data>
+  <data name="Painel_VerItens" xml:space="preserve"><value>See all items</value></data>
+  <data name="Painel_Salvar" xml:space="preserve"><value>Save reading</value></data>
+  <data name="Painel_SalvarTip" xml:space="preserve"><value>Saves this reading to a file, to look at later or to send to someone (Ctrl+S).</value></data>
+  <data name="Painel_Numeros" xml:space="preserve"><value>Drive numbers</value></data>
+  <data name="Ajuda_OQueE" xml:space="preserve"><value>What it is</value></data>
+  <data name="Ajuda_PorQueImporta" xml:space="preserve"><value>Why it matters</value></data>
+  <data name="Ajuda_NesteDisco" xml:space="preserve"><value>On this drive</value></data>
+  <data name="Dialogo_Fechar" xml:space="preserve"><value>Close</value></data>
+  <data name="Itens_Titulo" xml:space="preserve"><value>All drive items</value></data>
+  <data name="Itens_Modelo" xml:space="preserve"><value>Model</value></data>
+  <data name="Itens_Firmware" xml:space="preserve"><value>Firmware</value></data>
+  <data name="Itens_Serie" xml:space="preserve"><value>Serial number</value></data>
+  <data name="Itens_Capacidade" xml:space="preserve"><value>Capacity</value></data>
+  <data name="Itens_Ligacao" xml:space="preserve"><value>Connection</value></data>
+  <data name="Itens_Canal" xml:space="preserve"><value>Channel used for the reading</value></data>
+  <data name="Itens_ColCodigo" xml:space="preserve"><value>Code</value></data>
+  <data name="Itens_ColNome" xml:space="preserve"><value>Name</value></data>
+  <data name="Itens_ColAtual" xml:space="preserve"><value>Current</value></data>
+  <data name="Itens_ColPior" xml:space="preserve"><value>Worst</value></data>
+  <data name="Itens_ColLimite" xml:space="preserve"><value>Threshold</value></data>
+  <data name="Itens_ColBruto" xml:space="preserve"><value>Raw value</value></data>
+  <data name="Itens_ColValor" xml:space="preserve"><value>Value</value></data>
+  <data name="Itens_Tabela" xml:space="preserve"><value>Items read from the drive</value></data>
+  <data name="Itens_CopiarTudo" xml:space="preserve"><value>Copy all</value></data>
+  <data name="Itens_CopiarTudoTip" xml:space="preserve"><value>Copies the identification and the table, without the serial number, to paste into a spreadsheet or a message.</value></data>
+  <data name="Itens_Copiado" xml:space="preserve"><value>Copied, without the serial number.</value></data>
+  <data name="Itens_NaoCopiou" xml:space="preserve"><value>Could not copy: another program is using the clipboard. Try again.</value></data>
+  <data name="Failure_Title" xml:space="preserve"><value>Something went wrong</value></data>
+  <data name="Failure_What" xml:space="preserve"><value>What happened</value></data>
+  <data name="Failure_Safe" xml:space="preserve"><value>What is safe</value></data>
+  <data name="Failure_Do" xml:space="preserve"><value>What to do</value></data>
+  <data name="Failure_Details" xml:space="preserve"><value>Technical details</value></data>
+  <data name="Failure_Copy" xml:space="preserve"><value>Copy details</value></data>
+  <data name="Failure_Copied" xml:space="preserve"><value>Copied.</value></data>
+  <data name="Failure_CopyFailed" xml:space="preserve"><value>Could not copy. Click the Technical details text, press Ctrl+A and then Ctrl+C.</value></data>
+  <data name="Failure_CopyVersion" xml:space="preserve"><value>Version: {0}</value></data>
+  <data name="Failure_CopyText" xml:space="preserve"><value>What happened: {0}
+What is safe: {1}
+What to do: {2}
+Technical details: {3}</value></data>
+  <data name="Error_OpenLog" xml:space="preserve"><value>Open error log folder</value></data>
+  <data name="Error_Unexpected" xml:space="preserve"><value>An error happened that the program did not expect.</value></data>
+  <data name="Error_Fatal" xml:space="preserve"><value>Drive Verdict hit an error it did not expect and needs to close.
+
+Open the program again and read the drives once more. Nothing was written to the drives. The details are in the error log, in the file {0}.</value></data>
+  <data name="Abrir_Filtro" xml:space="preserve"><value>Readings and reports (*.json;*.txt)|*.json;*.txt|All files (*.*)|*.*</value></data>
+  <data name="Abrir_Dispositivo" xml:space="preserve"><value>This path is not a file: it points to a drive or other hardware, and the program does not open a drive this way. Choose a reading file (.json) or a CrystalDiskInfo report (.txt).</value></data>
+  <data name="Salvar_Filtro" xml:space="preserve"><value>Drive Verdict reading (*.json)|*.json</value></data>
+  <data name="Salvar_Dispositivo" xml:space="preserve"><value>This path is not a file: it points to a drive or other hardware, and the program never writes directly to a drive. Click Save reading again and choose a folder and a file name.</value></data>
+  <data name="Salvar_Pergunta" xml:space="preserve"><value>Hide the serial numbers?</value></data>
+  <data name="Salvar_PerguntaExplicacao" xml:space="preserve"><value>The serial number identifies each drive. Hide it if the file is going to someone else or into a sale listing; the verdict stays the same.</value></data>
+  <data name="Salvar_Esconder" xml:space="preserve"><value>Hide the serial numbers (recommended)</value></data>
+  <data name="Salvar_Manter" xml:space="preserve"><value>Keep the serial numbers</value></data>
+  <data name="Salvar_Continuar" xml:space="preserve"><value>Continue</value></data>
+  <data name="Salvar_Cancelar" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Error_NaoAbriu" xml:space="preserve"><value>The program could not start. Copy the program folder again and try once more.</value></data>
+  <data name="Error_NaoReabriu" xml:space="preserve"><value>The window in the new language did not open. This window stays open, in the language it had before. Close the program and open it again; if the problem continues, copy the program folder again.</value></data>
+  <data name="Motivo_NaoMostrado" xml:space="preserve"><value>Could not show</value></data>
+  <data name="Disco_NaoMostrado" xml:space="preserve"><value>Could not show this drive. The other drives in the list were not affected. Read again or open the file again; if it happens again, the reason is in the error log.</value></data>
+  <data name="Itens_DetalhesDaLeitura" xml:space="preserve"><value>Reading details</value></data>
+  <data name="Itens_ErroRegistrado" xml:space="preserve"><value>Step: {0} · channel: {1} · Windows code: {2}</value></data>
+  <data name="Itens_ErroDetalhe" xml:space="preserve"><value>Detail: {0}</value></data>
+  <data name="Itens_ErroMensagem" xml:space="preserve"><value>Recorded message: {0}</value></data>
+  <data name="Itens_FalhaAoMostrar" xml:space="preserve"><value>Error while preparing this item: {0}</value></data>
+  <data name="Reason_SemDisco" xml:space="preserve"><value>There is no drive to show.</value></data>
+  <data name="Leitura_NaoGuardou" xml:space="preserve"><value>The reading was done, but its file could not be saved. Use Save reading to save it to another folder.</value></data>
+  <data name="Abrir_Vazio" xml:space="preserve"><value>The file is empty. Read the drives again.</value></data>
+  <data name="Abrir_Corrompido" xml:space="preserve"><value>This reading file is damaged or incomplete. Read the drives again or ask the person who sent the file to send it again.</value></data>
+  <data name="Abrir_NaoAbriuArquivo" xml:space="preserve"><value>Could not open this file.</value></data>
+  <data name="Origem_Convertido" xml:space="preserve"><value>File: {0} · converted CrystalDiskInfo report · read on {1}</value></data>
+  <data name="Origem_ConvertidoSemData" xml:space="preserve"><value>File: {0} · converted CrystalDiskInfo report · reading with no date</value></data>
+  <data name="Salvar_NoDiscoAnalisado" xml:space="preserve"><value>This folder is on the drive being checked ({0}), and the program writes nothing to it. Click Save reading again and choose a folder on another drive.</value></data>
+  <data name="Salvar_NaoNoDiscoTestado" xml:space="preserve"><value>Do not save to the drive being tested.</value></data>
+  <data name="Janela_AvisoDeArquivo" xml:space="preserve"><value>Open file notice</value></data>
+  <data name="Error_SafeLeitura" xml:space="preserve"><value>No drive was changed: the program only reads the drives.</value></data>
+  <data name="Error_SafeSalvar" xml:space="preserve"><value>Your drives were not touched; only the file was not saved.</value></data>
+  <data name="Error_SafeAbrir" xml:space="preserve"><value>Your drives were not touched; only the file was not opened.</value></data>
+  <data name="App_JaAberto" xml:space="preserve"><value>Drive Verdict is already open. Look for its window on the taskbar.</value></data>
+  <data name="Painel_Avaliar" xml:space="preserve"><value>Full check</value></data>
+  <data name="Painel_AvaliarTip" xml:space="preserve"><value>Tests the whole drive: the drive's own self-test, a read-only scan of the whole surface and a before-and-after comparison. Nothing is written to the drive.</value></data>
+  <data name="Reason_AguardeAvaliacao" xml:space="preserve"><value>Wait for the check to finish, or cancel it.</value></data>
+  <data name="Reason_AvaliacaoEmAndamento" xml:space="preserve"><value>A full check is already in progress.</value></data>
+  <data name="Reason_ArquivoNaoTesta" xml:space="preserve"><value>Open the program on the drives in this computer: a file cannot be tested.</value></data>
+  <data name="Reason_NaoEhDisco" xml:space="preserve"><value>This is not a drive.</value></data>
+  <data name="Reason_LeituraIncoerente" xml:space="preserve"><value>The reading of this drive came back inconsistent. Click Read again before checking it.</value></data>
+  <data name="Reason_SuperficieTerminou" xml:space="preserve"><value>The surface scan has already finished.</value></data>
+  <data name="Reason_Cancelando" xml:space="preserve"><value>The check is being canceled.</value></data>
+  <data name="Avaliacao_Titulo" xml:space="preserve"><value>Full check in progress</value></data>
+  <data name="Avaliacao_Passo1" xml:space="preserve"><value>1. Reading the drive</value></data>
+  <data name="Avaliacao_Passo2" xml:space="preserve"><value>2. The drive's self-test</value></data>
+  <data name="Avaliacao_Passo3" xml:space="preserve"><value>3. Surface scan (read-only)</value></data>
+  <data name="Avaliacao_Passo4" xml:space="preserve"><value>4. New reading and comparison</value></data>
+  <data name="Avaliacao_Aguardando" xml:space="preserve"><value>waiting</value></data>
+  <data name="Avaliacao_EmAndamento" xml:space="preserve"><value>in progress</value></data>
+  <data name="Avaliacao_EmAndamentoPercentual" xml:space="preserve"><value>in progress ({0}%)</value></data>
+  <data name="Avaliacao_LendoDepois" xml:space="preserve"><value>in progress (if the drive does not respond, the wait is up to 1 minute)</value></data>
+  <data name="Avaliacao_Feito" xml:space="preserve"><value>done</value></data>
+  <data name="Avaliacao_Pulado" xml:space="preserve"><value>skipped</value></data>
+  <data name="Avaliacao_Interrompido" xml:space="preserve"><value>interrupted</value></data>
+  <data name="Avaliacao_AutotestePassou" xml:space="preserve"><value>done (passed)</value></data>
+  <data name="Avaliacao_AutotesteFalhou" xml:space="preserve"><value>done (failed)</value></data>
+  <data name="Avaliacao_AutotesteSemResultado" xml:space="preserve"><value>done (no result)</value></data>
+  <data name="Avaliacao_AutotesteNaoSuportado" xml:space="preserve"><value>skipped (this drive has no self-test)</value></data>
+  <data name="Avaliacao_SuperficiePercentual" xml:space="preserve"><value>{0}%</value></data>
+  <data name="Avaliacao_SuperficiePausada" xml:space="preserve"><value>paused at {0}%</value></data>
+  <data name="Avaliacao_SuperficieEsfriando" xml:space="preserve"><value>cooling down, {0}%</value></data>
+  <data name="Avaliacao_SuperficieParada" xml:space="preserve"><value>stopped at {0}%</value></data>
+  <data name="Avaliacao_Velocidade" xml:space="preserve"><value>{0} MB/s · about {1} left</value></data>
+  <data name="Avaliacao_VelocidadeSemTempo" xml:space="preserve"><value>{0} MB/s · working out the time left</value></data>
+  <data name="Avaliacao_HorasEMinutos" xml:space="preserve"><value>{0} h {1} min</value></data>
+  <data name="Avaliacao_Minutos" xml:space="preserve"><value>{0} min</value></data>
+  <data name="Avaliacao_MenosDeUmMinuto" xml:space="preserve"><value>less than 1 min</value></data>
+  <data name="Avaliacao_Temperatura" xml:space="preserve"><value>Temperature: {0} °C</value></data>
+  <data name="Avaliacao_PausadoQuente" xml:space="preserve"><value>Paused: the drive is at {0} °C. The test resumes by itself when it cools down.</value></data>
+  <data name="Avaliacao_PausadoQuenteSemNumero" xml:space="preserve"><value>Paused: the drive is hot. The test resumes by itself when it cools down.</value></data>
+  <data name="Avaliacao_SemTemperatura" xml:space="preserve"><value>This drive does not report its temperature; the test goes on without watching it.</value></data>
+  <data name="Avaliacao_TituloDoMapa" xml:space="preserve"><value>Drive map (each square is a region of the drive)</value></data>
+  <data name="Legenda_Bom" xml:space="preserve"><value>Good regions: {0}</value></data>
+  <data name="Legenda_Lento" xml:space="preserve"><value>Slow regions: {0}</value></data>
+  <data name="Legenda_ComErro" xml:space="preserve"><value>Regions with errors: {0}</value></data>
+  <data name="Legenda_SemResposta" xml:space="preserve"><value>Regions with no response: {0}</value></data>
+  <data name="Legenda_AindaNaoLido" xml:space="preserve"><value>Regions not read yet: {0}</value></data>
+  <data name="Legenda_NaoLido" xml:space="preserve"><value>Regions not read: {0}</value></data>
+  <data name="Legenda_Separador" xml:space="preserve"><value> · </value></data>
+  <data name="Avaliacao_Pausar" xml:space="preserve"><value>Pause</value></data>
+  <data name="Avaliacao_Continuar" xml:space="preserve"><value>Resume</value></data>
+  <data name="Avaliacao_Cancelar" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Avaliacao_Progresso" xml:space="preserve"><value>Full check progress</value></data>
+  <data name="Avaliacao_Concluida" xml:space="preserve"><value>Check finished.</value></data>
+  <data name="Avaliacao_Cancelada" xml:space="preserve"><value>Check canceled. The surface was partly tested ({0}%).</value></data>
+  <data name="Avaliacao_CanceladaSemSuperficie" xml:space="preserve"><value>Check canceled before the surface scan. The surface was not tested.</value></data>
+  <data name="Avaliacao_DiscoMudou" xml:space="preserve"><value>The drive has changed since the last reading. Click Read again and try once more.</value></data>
+  <data name="Avaliacao_NaoEhDisco" xml:space="preserve"><value>This is not a drive that can be checked. Click Read again and choose a drive from the list.</value></data>
+  <data name="Avaliacao_LeituraIncoerente" xml:space="preserve"><value>The reading of this drive was not complete or consistent, so the check did not start. Click Read again and try once more.</value></data>
+  <data name="Avaliacao_DiscoTrocado" xml:space="preserve"><value>The drive read after the test is not the same one read before, so this check does not count. Keep the drive connected from start to finish and run the check again.</value></data>
+  <data name="Avaliacao_SemContatoComODisco" xml:space="preserve"><value>The check stopped: the program could not talk to the drive. Check that it is still connected, click Read again and try once more.</value></data>
+  <data name="Avaliacao_Erro" xml:space="preserve"><value>Could not finish checking the drive.</value></data>
+  <data name="Avaliacao_NaoGuardouArquivo" xml:space="preserve"><value>Could not save the check file to Documents.</value></data>
+  <data name="Avaliacao_ConfirmarTitulo" xml:space="preserve"><value>Full check</value></data>
+  <data name="Avaliacao_Confirmar" xml:space="preserve"><value>Run a full check on {0}?
+
+The program will read the drive again, ask the drive itself for its short self-test, read the whole surface, section by section, and read the drive once more to compare.
+
+On a large drive this can take hours. You can pause or cancel at any time. Meanwhile, the computer will not go to sleep by itself. On a laptop, do not close the lid: closing the lid puts the computer to sleep anyway and interrupts the check.
+
+While the check runs, do not remove the drive and do not close the program. If the drive is removed, the check stops and has to be done again.
+
+Nothing is written to the drive.</value></data>
+  <data name="Avaliacao_FecharTitulo" xml:space="preserve"><value>Check in progress</value></data>
+  <data name="Avaliacao_Fechar" xml:space="preserve"><value>A check is in progress. Closing the program cancels the check, and the surface does not count as tested.
+
+Close anyway?</value></data>
+  <data name="Superficie_Titulo" xml:space="preserve"><value>Surface scan</value></data>
+  <data name="Superficie_Completa" xml:space="preserve"><value>Read in full on {0}.</value></data>
+  <data name="Superficie_EmParte" xml:space="preserve"><value>Partly read ({0}%) on {1}. {2} The rest was not tested.</value></data>
+  <data name="Superficie_FimCancelada" xml:space="preserve"><value>You canceled the test.</value></data>
+  <data name="Superficie_FimExcessoDeFalhas" xml:space="preserve"><value>The test stopped by itself because the drive could not read {0} sections, and going on would take hours.</value></data>
+  <data name="Superficie_FimParouDeResponder" xml:space="preserve"><value>The drive stopped responding during the test.</value></data>
+  <data name="Superficie_FimComPulos" xml:space="preserve"><value>The test went to the end, but skipped some sections after repeated failures.</value></data>
+  <data name="Superficie_SemLeituraDeDepois" xml:space="preserve"><value>The drive stopped responding before the final reading, so the test does not count as complete.</value></data>
+  <data name="Superficie_TambemSemLeituraDeDepois" xml:space="preserve"><value>The drive did not answer the final reading either.</value></data>
+  <data name="Superficie_SemTemperatura" xml:space="preserve"><value>The test ran without watching the temperature, because the drive did not report it.</value></data>
+  <data name="Disco_RodapeSemLeituraFinal" xml:space="preserve"><value>Surface read in full, without the final reading · Rules {0}</value></data>
+  <data name="Avaliacao_TesteOResto" xml:space="preserve"><value>To test the rest, click Read again and run the full check again.</value></data>
+  <data name="Avaliacao_EmOutroDisco" xml:space="preserve"><value>The full check of {0} is still in progress. Select that drive in the list to follow it.</value></data>
+  <data name="Disco_RodapeEmParte" xml:space="preserve"><value>Surface partly tested ({1}%) · Rules {0}</value></data>
+  <data name="Avaliacao_NaoGuardou" xml:space="preserve"><value>Could not save the check file to Documents. Use Save reading to save it to another folder.</value></data>
+  <data name="Avaliacao_ConcluidaSemArquivo" xml:space="preserve"><value>The check finished, but its file could not be saved to Documents. Use Save reading to save it to another folder.</value></data>
+  <data name="Avaliacao_ErroInterno" xml:space="preserve"><value>The check finished without the surface scan because of an error in the program itself. The details went to the error log. Run the check again.</value></data>
+  <data name="Avaliacao_SemLeituraDeDepois" xml:space="preserve"><value>The drive stopped responding before the final reading, so it could not be compared with the reading from before. The cause may be the adapter or the cable, not the drive itself. If the drive is in a USB adapter, use "Safely Remove Hardware" in Windows, unplug the USB cable and plug it back in; if the drive is internal, turn off the computer and unplug it from the wall before touching the cable (if you have never done this, ask someone experienced for help). Then click Read again and run the check again.</value></data>
+  <data name="Avaliacao_ConcluidaEmParte" xml:space="preserve"><value>The check finished, but the surface was only partly tested ({0}%). {1}</value></data>
+  <data name="Avaliacao_ConcluidaSemSuperficie" xml:space="preserve"><value>The check finished without the surface scan: the program could not start reading the drive. Check that it is still connected, click Read again and run the check again.</value></data>
+  <data name="Avaliacao_DeixeRodar" xml:space="preserve"><value>Do not remove the drive or close the program while the check runs. To stop, click Cancel.</value></data>
+  <data name="Cartao_EmAvaliacao" xml:space="preserve"><value>Full check in progress</value></data>
+  <data name="Cartao_EmAvaliacaoPercentual" xml:space="preserve"><value>Full check in progress · {0}%</value></data>
+  <data name="Leitura_DiscosMudaram" xml:space="preserve"><value>A drive was plugged in or removed. Updating the list…</value></data>
+  <data name="Lista_NaoAtualizou" xml:space="preserve"><value>A drive was plugged in or removed, but the list could not update by itself. Click Read again.</value></data>
+  <data name="Idioma_Rotulo" xml:space="preserve"><value>Idioma / Language</value></data>
+  <data name="Idioma_NomePortugues" xml:space="preserve"><value>Português</value></data>
+  <data name="Idioma_NomeIngles" xml:space="preserve"><value>English</value></data>
+  <data name="Idioma_Titulo" xml:space="preserve"><value>Language</value></data>
+  <data name="Idioma_Reabrir" xml:space="preserve"><value>Reopen the window in English now?
+
+The window closes and opens again in English, and the drives are read again.</value></data>
+  <data name="Idioma_ReabrirComResultado" xml:space="preserve"><value>Reopen the window in English now?
+
+The window closes and opens again in English, and the drives are read again. What is on the screen now goes away: the result of the full check or the open file. A full check saves its file in Documents\LaudoDisco\capturas, and you can open it again with Open reading or report.</value></data>
+  <data name="Idioma_ReabrirComResultadoNaoGuardado" xml:space="preserve"><value>Reopen the window in English now?
+
+The window closes and opens again in English, and the drives are read again. The result of the full check on the screen was not saved to a file and will be lost when the window reopens. To keep it, do not reopen now: use Save reading first and change the language afterwards.</value></data>
+  <data name="Idioma_InglesIndisponivel" xml:space="preserve"><value>English is not available: the en folder, which comes with the program and sits next to it, is missing. Extract the whole program folder again, with the en folder, and open the program from there. Until then, the program stays in Portuguese.</value></data>
+  <data name="Idioma_NaoGuardado" xml:space="preserve"><value>Could not save the language choice: Windows did not allow writing the file idioma.txt in the program folder or in %LOCALAPPDATA%\LaudoDisco. The choice applies only this time; next time, the program opens in the previous language. To save the choice, copy the program folder to a folder of your own, such as Documents, open the program from there and choose the language again.</value></data>
+  <data name="Idioma_DepoisGuardado" xml:space="preserve"><value>If you do not reopen it now, the window stays as it is until you close the program, and the next time you open the program, it opens in English.</value></data>
+  <data name="Idioma_DepoisNaoGuardado" xml:space="preserve"><value>If you do not reopen it now, the window stays as it is and the language does not change, because the choice could not be saved.</value></data>
+</root>

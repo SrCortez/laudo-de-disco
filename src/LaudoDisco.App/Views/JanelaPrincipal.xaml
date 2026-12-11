@@ -1,0 +1,165 @@
+<Window x:Class="LaudoDisco.App.Views.JanelaPrincipal"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:app="clr-namespace:LaudoDisco.App"
+        xmlns:views="clr-namespace:LaudoDisco.App.Views"
+        xmlns:vm="clr-namespace:LaudoDisco.App.ViewModels"
+        Title="{x:Static app:Strings.App_Title}" Width="1100" Height="720" MinWidth="900" MinHeight="600"
+        WindowStartupLocation="CenterScreen" views:WorkAreaFit.Mode="Center"
+        FontFamily="Segoe UI" FontSize="{StaticResource FontSizeBody}" Foreground="{DynamicResource BrushText}"
+        xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+        Background="{DynamicResource BrushBackground}" Closing="AoFechar">
+    <!-- O andamento da avaliacao tambem no icone da barra de tarefas: verde andando, amarelo pausado, nada sem avaliacao. -->
+    <Window.TaskbarItemInfo>
+        <TaskbarItemInfo ProgressState="{Binding Avaliacao.EstadoNaBarra, FallbackValue={x:Static shell:TaskbarItemProgressState.None}, TargetNullValue={x:Static shell:TaskbarItemProgressState.None}}"
+                         ProgressValue="{Binding Avaliacao.FracaoNaBarra, FallbackValue=0}" />
+    </Window.TaskbarItemInfo>
+    <Window.InputBindings>
+        <KeyBinding Key="F5" Command="{Binding LerDeNovoCommand}" />
+        <KeyBinding Key="O" Modifiers="Control" Command="{Binding AbrirCommand}" />
+        <KeyBinding Key="S" Modifiers="Control" Command="{Binding SalvarCommand}" />
+    </Window.InputBindings>
+
+    <Grid x:Name="Raiz" Margin="{StaticResource SpaceL}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="260" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Topo: o nome do programa, de onde vem o que esta na tela e, a direita, o seletor de idioma. -->
+        <DockPanel Grid.ColumnSpan="2" Margin="0,0,0,12">
+            <TextBlock DockPanel.Dock="Left" Text="{x:Static app:Strings.App_Title}" Style="{StaticResource PageTitle}"
+                       VerticalAlignment="Center" AutomationProperties.HeadingLevel="Level1" />
+            <ComboBox x:Name="SeletorDeIdioma" DockPanel.Dock="Right" VerticalAlignment="Center" MinWidth="120" Margin="16,0,0,0"
+                      ItemsSource="{Binding Idiomas}" DisplayMemberPath="Nome" SelectedItem="{Binding IdiomaEscolhido, Mode=TwoWay}"
+                      IsEnabled="{Binding IdiomaLigado}" AutomationProperties.Name="{x:Static app:Strings.Idioma_Rotulo}"
+                      views:DisabledReason.Text="{Binding IdiomaDisabledReason}" />
+            <TextBlock Text="{Binding TextoDaOrigem}" Style="{StaticResource Muted}" TextAlignment="Right" VerticalAlignment="Center"
+                       Margin="16,0,0,0" />
+        </DockPanel>
+
+        <!-- Esquerda: a lista rola sozinha; os dois botoes ficam sempre embaixo, a vista. -->
+        <DockPanel Grid.Row="1">
+            <TextBlock DockPanel.Dock="Top" Text="{x:Static app:Strings.Janela_Discos}" Style="{StaticResource SectionTitle}"
+                       AutomationProperties.HeadingLevel="Level2" />
+            <StackPanel DockPanel.Dock="Bottom" Margin="0,8,0,0">
+                <Button x:Name="BotaoLerDeNovo" Content="{x:Static app:Strings.Janela_LerDeNovo}" Style="{StaticResource PrimaryButton}"
+                        Command="{Binding LerDeNovoCommand}" ToolTip="{x:Static app:Strings.Janela_LerDeNovoTip}"
+                        views:DisabledReason.Text="{Binding LerDeNovoDisabledReason}" Margin="0,0,0,8" />
+                <Button x:Name="BotaoAbrir" Content="{x:Static app:Strings.Janela_Abrir}" Command="{Binding AbrirCommand}"
+                        ToolTip="{x:Static app:Strings.Janela_AbrirTip}" views:DisabledReason.Text="{Binding AbrirDisabledReason}" />
+            </StackPanel>
+            <Grid>
+                <ListBox x:Name="ListaDeDiscos" ItemsSource="{Binding Discos}" SelectedItem="{Binding DiscoEscolhido, Mode=TwoWay}"
+                         ScrollViewer.HorizontalScrollBarVisibility="Disabled" AutomationProperties.Name="{x:Static app:Strings.Janela_Discos}">
+                    <ListBox.ItemContainerStyle>
+                        <Style TargetType="ListBoxItem" BasedOn="{StaticResource CardListItem}">
+                            <Setter Property="AutomationProperties.Name" Value="{Binding TextoParaLeitorDeTela}" />
+                        </Style>
+                    </ListBox.ItemContainerStyle>
+                    <ListBox.ItemTemplate>
+                        <DataTemplate DataType="{x:Type vm:DiscoViewModel}">
+                            <StackPanel>
+                                <TextBlock Text="{Binding NomeCurto}" FontWeight="SemiBold" TextWrapping="Wrap">
+                                    <TextBlock.Style>
+                                        <Style TargetType="TextBlock">
+                                            <Style.Triggers>
+                                                <!-- Aparelho que nao e disco fica na lista, apagado, com o motivo curto. -->
+                                                <DataTrigger Binding="{Binding EhDisco}" Value="False">
+                                                    <Setter Property="Foreground" Value="{DynamicResource BrushTextMuted}" />
+                                                </DataTrigger>
+                                            </Style.Triggers>
+                                        </Style>
+                                    </TextBlock.Style>
+                                </TextBlock>
+                                <TextBlock Text="{Binding TipoELigacao}" Style="{StaticResource Muted}"
+                                           Visibility="{Binding TipoELigacao, Converter={StaticResource NuloParaRecolhido}}" />
+                                <TextBlock Text="{Binding MotivoCurto}" Style="{StaticResource Muted}"
+                                           Visibility="{Binding MotivoCurto, Converter={StaticResource NuloParaRecolhido}}" />
+                                <Border Style="{StaticResource SeloDoVeredito}" HorizontalAlignment="Left" Margin="0,4,0,0"
+                                        Visibility="{Binding MostrarSelo, Converter={StaticResource VerdadeiroParaVisivel}}">
+                                    <TextBlock Text="{Binding TextoDoSelo}" />
+                                </Border>
+                                <!-- Enquanto a avaliacao completa deste disco roda, a marca fica no lugar do selo. -->
+                                <Border Style="{StaticResource SeloDeAndamento}" HorizontalAlignment="Left" Margin="0,4,0,0"
+                                        Visibility="{Binding EmAvaliacao, Converter={StaticResource VerdadeiroParaVisivel}}">
+                                    <TextBlock Text="{Binding MarcaDaAvaliacao}" TextWrapping="Wrap" />
+                                </Border>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+                <TextBlock Text="{Binding TextoDaListaVazia}" Style="{StaticResource Muted}" Margin="{StaticResource SpaceM}"
+                           Visibility="{Binding TextoDaListaVazia, Converter={StaticResource NuloParaRecolhido}}" IsHitTestVisible="False" />
+            </Grid>
+        </DockPanel>
+
+        <!-- Direita: as faixas acima do painel do disco escolhido. -->
+        <DockPanel Grid.Row="1" Grid.Column="1" Margin="16,0,0,0">
+            <Border x:Name="FaixaDeAndamento" DockPanel.Dock="Top" Style="{StaticResource InfoBanner}" Margin="0,0,0,8"
+                    Visibility="{Binding Ocupado, Converter={StaticResource VerdadeiroParaVisivel}}">
+                <StackPanel>
+                    <TextBlock Text="{Binding Andamento, NotifyOnTargetUpdated=True}" TextWrapping="Wrap"
+                               Binding.TargetUpdated="OnSpoken" AutomationProperties.LiveSetting="Polite" />
+                    <ProgressBar IsIndeterminate="{Binding Ocupado}" Height="6" Margin="0,4,0,0"
+                                 AutomationProperties.Name="{x:Static app:Strings.Janela_Andamento}" />
+                </StackPanel>
+            </Border>
+            <!-- O aviso fixo de arquivo: fica enquanto a lista e de um arquivo, aconteca o que acontecer nas outras faixas. -->
+            <Border x:Name="FaixaDeArquivo" DockPanel.Dock="Top" Style="{StaticResource InfoBanner}" Margin="0,0,0,8"
+                    Visibility="{Binding VendoArquivo, Converter={StaticResource VerdadeiroParaVisivel}}"
+                    AutomationProperties.Name="{x:Static app:Strings.Janela_AvisoDeArquivo}">
+                <TextBlock Text="{Binding TextoDoAvisoDeArquivo, NotifyOnTargetUpdated=True}" TextWrapping="Wrap"
+                           Binding.TargetUpdated="OnSpoken" AutomationProperties.LiveSetting="Polite" />
+            </Border>
+            <!-- A faixa do momento, embaixo do aviso de arquivo, conforme TipoDaFaixa: aviso, erro com o que fazer, ou sucesso. -->
+            <Border x:Name="FaixaDeAviso" DockPanel.Dock="Top" Margin="0,0,0,8">
+                <Border.Style>
+                    <Style TargetType="Border" BasedOn="{StaticResource WarningBanner}">
+                        <Setter Property="Visibility" Value="Collapsed" />
+                        <Style.Triggers>
+                            <DataTrigger Binding="{Binding TipoDaFaixa}" Value="{x:Static vm:TipoDeFaixa.Aviso}">
+                                <Setter Property="Visibility" Value="Visible" />
+                            </DataTrigger>
+                        </Style.Triggers>
+                    </Style>
+                </Border.Style>
+                <TextBlock Text="{Binding Faixa, NotifyOnTargetUpdated=True}" TextWrapping="Wrap"
+                           Binding.TargetUpdated="OnSpoken" AutomationProperties.LiveSetting="Polite" />
+            </Border>
+            <Border x:Name="FaixaDeErro" DockPanel.Dock="Top" Margin="0,0,0,8">
+                <Border.Style>
+                    <Style TargetType="Border" BasedOn="{StaticResource ErrorBanner}">
+                        <Setter Property="Visibility" Value="Collapsed" />
+                        <Style.Triggers>
+                            <DataTrigger Binding="{Binding TipoDaFaixa}" Value="{x:Static vm:TipoDeFaixa.Erro}">
+                                <Setter Property="Visibility" Value="Visible" />
+                            </DataTrigger>
+                        </Style.Triggers>
+                    </Style>
+                </Border.Style>
+                <TextBlock Text="{Binding Faixa, NotifyOnTargetUpdated=True}" TextWrapping="Wrap"
+                           Binding.TargetUpdated="OnSpoken" AutomationProperties.LiveSetting="Assertive" />
+            </Border>
+            <Border x:Name="FaixaDeSucesso" DockPanel.Dock="Top" Margin="0,0,0,8">
+                <Border.Style>
+                    <Style TargetType="Border" BasedOn="{StaticResource SuccessBanner}">
+                        <Setter Property="Visibility" Value="Collapsed" />
+                        <Style.Triggers>
+                            <DataTrigger Binding="{Binding TipoDaFaixa}" Value="{x:Static vm:TipoDeFaixa.Sucesso}">
+                                <Setter Property="Visibility" Value="Visible" />
+                            </DataTrigger>
+                        </Style.Triggers>
+                    </Style>
+                </Border.Style>
+                <TextBlock Text="{Binding Faixa, NotifyOnTargetUpdated=True}" TextWrapping="Wrap"
+                           Binding.TargetUpdated="OnSpoken" AutomationProperties.LiveSetting="Polite" />
+            </Border>
+            <views:PainelDoDisco x:Name="Painel" />
+        </DockPanel>
+    </Grid>
+</Window>

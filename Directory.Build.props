@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- Uma versao so para todos os projetos: a leitura gravada (LaudoDisco.Core) diz a mesma do pacote. -->
+    <Version>0.4.0</Version>
+  </PropertyGroup>
+</Project>

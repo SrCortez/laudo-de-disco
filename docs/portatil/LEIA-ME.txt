@@ -1,0 +1,81 @@
+LAUDO DE DISCO - versão em pasta solta
+
+O QUE O PROGRAMA FAZ
+  Lê o que HDs, SSDs e discos NVMe informam sobre a própria saúde e diz se vale a pena usar cada um, com os
+  motivos em palavras simples. O programa nunca escreve no disco que está analisando: ele só lê.
+  Nada é enviado para a internet.
+
+COMO ABRIR
+  Dois cliques em "LaudoDisco.exe". Não precisa instalar nada.
+  O Windows pede permissão de administrador, porque só assim se consegue ler os discos. Responda Sim.
+  O Windows também pode mostrar "Editor desconhecido": é porque o programa ainda não tem assinatura digital.
+  Mova a PASTA INTEIRA se quiser mudar de lugar; não leve só o .exe, ele usa os outros arquivos da pasta.
+  Não rode o programa de dentro do disco que vai testar.
+
+IDIOMA
+  O programa também existe em inglês: troque no seletor "Idioma / Language", no alto da janela (as instruções em
+  inglês estão em README.txt). O programa pergunta se reabre agora no idioma novo; se você escolher depois, a
+  troca vale na próxima vez que abrir.
+  A escolha fica guardada no arquivo idioma.txt ao lado do programa, e por isso vai junto com a pasta, a não ser
+  que aquele computador já tenha uma escolha mais nova guardada para o programa. Se a pasta do programa não
+  aceitar gravação, a escolha fica em %LOCALAPPDATA%\LaudoDisco.
+  Sem escolha guardada, o programa usa português se o Windows estiver em português, e inglês nos outros casos.
+  Para voltar a isso, apague o idioma.txt ao lado do programa e também o de %LOCALAPPDATA%\LaudoDisco, se
+  houver um lá: enquanto um deles existir, vale a escolha guardada nele.
+  A pasta en guarda os textos em inglês e faz parte do programa: vai junto com a pasta inteira. Sem ela, o
+  programa mostra tudo em português.
+
+OS QUATRO VEREDITOS
+  Pode usar      - nada de errado foi encontrado no que o disco informa sobre si mesmo (e, se você fez a
+                   "Avaliação completa", na leitura da superfície).
+  Com ressalvas  - o programa não recomenda descartar, mas há pontos que pedem atenção e cópia dos arquivos
+                   importantes; leia os motivos.
+  Não usar       - o disco mostra sinais de defeito ou desgaste além do limite; não guarde nada importante nele.
+  Sem dados      - não foi possível avaliar; o disco não informou o suficiente. Isso não é aprovação.
+  "Pode usar" NÃO é garantia. Sem a "Avaliação completa", a superfície do disco não é testada; mesmo com ela,
+  nenhum programa consegue garantir um disco. Para guardar coisas importantes, tenha sempre uma cópia em
+  outro lugar.
+
+AVALIAÇÃO COMPLETA
+  É o botão que olha o disco com mais cuidado do que a leitura rápida. Ele faz, nesta ordem:
+  1. lê o que o disco informa sobre si mesmo;
+  2. nos discos SATA, manda o disco fazer o próprio autoteste curto (o teste que o disco já traz de fábrica);
+  3. lê a superfície inteira, do começo ao fim, e mostra um mapa do que leu bem, do que leu devagar e do que
+     não conseguiu ler;
+  4. lê de novo o que o disco informa e compara com o começo, para ver se algo piorou durante o teste.
+  Nada é gravado no disco que está sendo testado: o programa só lê. O autoteste é um teste do próprio disco e
+  não altera os arquivos dele.
+  Quanto demora: depende do tamanho e da velocidade do disco. Em um HD saudável de 2 TB, medimos cerca de
+  160 MB por segundo, o que dá umas três horas e meia só para ler a superfície. Em um SSD leva alguns
+  minutos. Em um disco com defeito pode levar muito mais, porque cada trecho que ele não consegue ler custa
+  vários segundos de espera. Por isso o teste para sozinho depois de 30 trechos que o disco não conseguiu
+  ler: a essa altura o disco já está reprovado, e continuar só gastaria horas.
+  Você pode pausar e continuar o teste, ou cancelar quando quiser. O teste também pausa sozinho se o disco
+  esquentar demais e volta quando ele esfria. O computador não entra em suspensão enquanto o teste roda, mas
+  deixe-o ligado na tomada e não o feche nem o leve embora no meio.
+  Se o teste for cancelado ou interrompido antes do fim, a superfície fica como "testada em parte": isso não
+  conta como aprovação, e o veredito não vira "Pode usar" por causa de um teste que não terminou.
+
+ONDE FICAM AS LEITURAS
+  Cada leitura é guardada sozinha em Documentos\LaudoDisco\capturas, na pasta Documentos da conta que aprovou
+  o pedido de administrador (se outra pessoa digitou a senha de administrador, é a pasta dela).
+  Atenção: esses arquivos automáticos INCLUEM os números de série dos discos.
+  Para mandar uma leitura a alguém (ou para um anúncio), use o botão "Salvar leitura": ele esconde os números
+  de série por padrão, e o veredito continua o mesmo.
+  Para ver de novo uma leitura guardada, ou um relatório do CrystalDiskInfo que alguém mandou, use o botão
+  "Abrir leitura ou relatório".
+
+ONDE FICA O REGISTRO DE ERROS
+  Em log\erros.log, ao lado do programa. Se a pasta do programa não puder ser gravada, o registro vai para
+  %LOCALAPPDATA%\LaudoDisco\log\erros.log. Se algo der errado, guarde esse arquivo e mostre a quem for ajudar.
+
+CUIDADOS AO MEXER NOS DISCOS
+  Só ligue ou desligue um disco na placa-mãe com o computador desligado e desconectado da tomada.
+  Se você não tem experiência com isso, peça ajuda a alguém que tenha.
+  Para um disco ligado por cabo USB, use "Remover com segurança" do Windows antes de puxar o cabo.
+
+PROGRAMA DE LINHA DE COMANDO (opcional)
+  Na mesma pasta há o "sonda.exe", para quem prefere o terminal. Abra o terminal como administrador e rode
+  "sonda ler --julgar" para ler os discos e ver o veredito de cada um. "sonda julgar <arquivo>" mostra o
+  veredito de uma leitura já guardada (não precisa de administrador). Acrescente "--idioma pt" ou "--idioma en"
+  a qualquer comando para escolher o idioma daquela execução.

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <!-- Textos da sonda (sonda.exe). Os do julgamento (veredito, perguntas, motivos, rodape) vem do catalogo do nucleo. -->
+  <!-- Uso: {0} e a quebra de linha do sistema. Os nomes de comando e de opcao sao os do idioma do texto. -->
+  <data name="Uso" xml:space="preserve"><value>Use: sonda ler [--saida &lt;pasta&gt;] [--sem-serie] [--julgar]{0}     sonda julgar &lt;arquivo da sonda ou relatório do CrystalDiskInfo&gt;{0}     sonda sem-serie &lt;entrada.json&gt; &lt;saida.json&gt;{0}     sonda avaliar &lt;número do disco&gt; [--so-superficie] [--ate &lt;percentual&gt;] [--saida &lt;pasta&gt;] [--sem-serie]{0}     sonda &lt;comando&gt; ... --idioma pt|en   (escolhe o idioma desta execução; sem a opção, vale o idioma guardado ou o do Windows){0}Abra o Terminal como administrador antes; se abrir a sonda com dois cliques, a janela fecha sozinha no fim.</value></data>
+  <data name="Uso_Julgar" xml:space="preserve"><value>Use: sonda julgar &lt;arquivo da sonda ou relatório do CrystalDiskInfo&gt;</value></data>
+  <data name="Uso_SemSerie" xml:space="preserve"><value>Use: sonda sem-serie &lt;entrada.json&gt; &lt;saida.json&gt;</value></data>
+  <data name="Uso_Avaliar" xml:space="preserve"><value>Use: sonda avaliar &lt;número do disco&gt; [--so-superficie] [--ate &lt;percentual&gt;] [--saida &lt;pasta&gt;] [--sem-serie]</value></data>
+  <data name="Idioma_Invalido" xml:space="preserve"><value>Depois de {0} vem pt ou en. {1}</value></data>
+  <!-- Comum aos comandos. -->
+  <data name="PrecisaDeAdministrador" xml:space="preserve"><value>A sonda precisa ser aberta como administrador. Clique com o botão direito no Terminal, escolha "Executar como administrador" e rode o comando de novo.</value></data>
+  <data name="ErroInesperado" xml:space="preserve"><value>A sonda parou por um erro inesperado. Rode de novo; se repetir, anote o que você fez e este código: {0}.</value></data>
+  <data name="NaoGravouNaPasta" xml:space="preserve"><value>Não foi possível gravar em {0} ({1}). Escolha outra pasta com --saida.</value></data>
+  <data name="NaoListouOsDiscos" xml:space="preserve"><value>Não foi possível listar os discos ({0}). Feche outros programas de disco e tente de novo.</value></data>
+  <data name="FaltouAPasta" xml:space="preserve"><value>Faltou a pasta depois de {0}. {1}</value></data>
+  <data name="PastaQueEDispositivo" xml:space="preserve"><value>A pasta de saída não pode ser um dispositivo. Escolha uma pasta comum, por exemplo em Documentos, com --saida.</value></data>
+  <data name="OpcaoDesconhecida" xml:space="preserve"><value>Opção desconhecida: {0}. {1}</value></data>
+  <data name="EntradaQueEDispositivo" xml:space="preserve"><value>O arquivo de entrada não pode ser um dispositivo. Escolha um arquivo de leitura da sonda.</value></data>
+  <data name="NaoELeituraDaSonda" xml:space="preserve"><value>O arquivo não é uma leitura válida da sonda.</value></data>
+  <data name="LeituraCorrompida" xml:space="preserve"><value>O arquivo de leitura está corrompido ou incompleto. Faça a leitura de novo.</value></data>
+  <data name="FalhaDeArquivo" xml:space="preserve"><value>Não foi possível ler ou gravar o arquivo ({0}). Confira se ele existe e se você tem permissão.</value></data>
+  <!-- sonda ler -->
+  <data name="Ler_SeraGravada" xml:space="preserve"><value>A leitura será gravada em {0}</value></data>
+  <data name="Ler_RegrasIlegiveis" xml:space="preserve"><value>Não foi possível carregar as regras de julgamento ({0}). A leitura continua, sem veredito.</value></data>
+  <data name="Ler_Lendo" xml:space="preserve"><value>Lendo disco [{0}] {1}</value></data>
+  <data name="Ler_AvisoDaRegravacao" xml:space="preserve"><value>Aviso: não foi possível atualizar o arquivo da leitura ({0}). A leitura continua.</value></data>
+  <data name="Ler_NenhumDisco" xml:space="preserve"><value>Nenhum disco encontrado. Confira se o disco está conectado e tente de novo.</value></data>
+  <data name="Ler_NenhumDiscoComUmCodigo" xml:space="preserve"><value>Nenhum disco encontrado (código do Windows: {0}). Confira se o disco está conectado e tente de novo.</value></data>
+  <data name="Ler_NenhumDiscoComCodigos" xml:space="preserve"><value>Nenhum disco encontrado (códigos do Windows: {0}). Confira se o disco está conectado e tente de novo.</value></data>
+  <data name="Ler_Gravada" xml:space="preserve"><value>Leitura gravada em {0}</value></data>
+  <!-- Resumo de cada disco no "ler". -->
+  <data name="Resumo_NaoEhDisco" xml:space="preserve"><value>{0} -  {1}  {2}</value></data>
+  <data name="Resumo_Ata" xml:space="preserve"><value>{0} {1}  {2}{3}  {4}  estado geral: {5}  {6}</value></data>
+  <data name="Resumo_SemAtributos" xml:space="preserve"><value>sem atributos SMART</value></data>
+  <data name="Resumo_UmItem" xml:space="preserve"><value>{0} item</value></data>
+  <data name="Resumo_Itens" xml:space="preserve"><value>{0} itens</value></data>
+  <data name="Resumo_AtributosIlegiveis" xml:space="preserve"><value>atributos SMART ilegíveis</value></data>
+  <data name="Resumo_Coerente" xml:space="preserve"><value>coerente</value></data>
+  <data name="Resumo_Incoerente" xml:space="preserve"><value>INCOERENTE</value></data>
+  <data name="Resumo_Nvme" xml:space="preserve"><value>{0} {1}  {2}{3}  {4}</value></data>
+  <data name="Resumo_SemDadosDeSaude" xml:space="preserve"><value>sem dados de saúde</value></data>
+  <data name="Resumo_VidaUsada" xml:space="preserve"><value>vida usada {0}%  {1} °C</value></data>
+  <data name="Resumo_NaoRespondeu" xml:space="preserve"><value>o disco não respondeu. {0}</value></data>
+  <data name="Resumo_NaoLido" xml:space="preserve"><value>{0} -  {1}  não foi possível ler: {2}</value></data>
+  <data name="Estado_Bom" xml:space="preserve"><value>Bom</value></data>
+  <data name="Estado_VaiFalhar" xml:space="preserve"><value>VAI FALHAR</value></data>
+  <data name="Estado_Desconhecido" xml:space="preserve"><value>desconhecido</value></data>
+  <data name="Barramento_Outro" xml:space="preserve"><value>Outro</value></data>
+  <!-- sonda sem-serie -->
+  <data name="SemSerie_SaidaQueEDispositivo" xml:space="preserve"><value>O arquivo de saída não pode ser um dispositivo. Escolha um arquivo comum.</value></data>
+  <data name="SemSerie_JaExiste" xml:space="preserve"><value>O arquivo {0} já existe. Escolha outro nome.</value></data>
+  <data name="SemSerie_ConfiraOArquivo" xml:space="preserve"><value>{0} Confira se é um arquivo de leitura da sonda.</value></data>
+  <data name="SemSerie_Gravada" xml:space="preserve"><value>Leitura sem séries gravada em {0}</value></data>
+  <!-- sonda julgar (e o laudo de cada disco no "ler" com julgamento) -->
+  <data name="Julgar_NaoEncontrei" xml:space="preserve"><value>Não encontrei o arquivo {0}. Confira o nome e tente de novo.</value></data>
+  <data name="Julgar_GrandeDemais" xml:space="preserve"><value>Este arquivo é grande demais para ser uma leitura da sonda ou um relatório.</value></data>
+  <data name="Julgar_NaoConseguiLer" xml:space="preserve"><value>Não consegui ler {0} como leitura da sonda nem como relatório do CrystalDiskInfo. {1}</value></data>
+  <data name="Julgar_RelatorioSemDisco" xml:space="preserve"><value>Este relatório do CrystalDiskInfo não traz nenhum disco. Gere o relatório de novo com os discos conectados.</value></data>
+  <data name="Julgar_LeituraSemDisco" xml:space="preserve"><value>Este arquivo de leitura não traz nenhum disco.</value></data>
+  <data name="Julgar_RegrasIlegiveis" xml:space="preserve"><value>Não foi possível carregar as regras de julgamento ({0}). Reinstale o programa.</value></data>
+  <data name="Julgar_NenhumDiscoParaAvaliar" xml:space="preserve"><value>Nenhum disco para avaliar neste arquivo.</value></data>
+  <data name="Julgar_LeituraDe" xml:space="preserve"><value>Leitura de {0}{1}</value></data>
+  <data name="Julgar_LeituraSemData" xml:space="preserve"><value>Leitura sem data{0}</value></data>
+  <data name="Laudo_NaoLido" xml:space="preserve"><value>{0} · não foi possível ler este disco: {1}</value></data>
+  <data name="Laudo_FalhaAoJulgar" xml:space="preserve"><value>Não foi possível avaliar este disco ({0}). A leitura dele continua no arquivo.</value></data>
+  <data name="Laudo_IdentificacaoIlegivel" xml:space="preserve"><value>a identificação veio ilegível</value></data>
+  <data name="Laudo_RelatorioSemSaude" xml:space="preserve"><value>o relatório não traz os dados de saúde deste disco, ou veio cortado</value></data>
+  <data name="Laudo_RelatorioSemIdentificacao" xml:space="preserve"><value>o relatório não traz a identificação deste disco, ou veio cortado</value></data>
+  <data name="Laudo_SemResposta" xml:space="preserve"><value>sem resposta</value></data>
+  <data name="Laudo_DiscoSemNome" xml:space="preserve"><value>Disco sem nome</value></data>
+  <!-- sonda avaliar -->
+  <data name="Avaliar_FaltouONumero" xml:space="preserve"><value>Faltou o número do disco. {0}</value></data>
+  <data name="Avaliar_ComoVerONumero" xml:space="preserve"><value>Rode "sonda ler" para ver o número de cada disco.</value></data>
+  <data name="Avaliar_NumeroInvalido" xml:space="preserve"><value>O número do disco não é válido: {0}. {1}</value></data>
+  <data name="Avaliar_PercentualInvalido" xml:space="preserve"><value>Depois de {0} vem um percentual de 1 a 99. {1}</value></data>
+  <data name="Avaliar_NaoEncontrei" xml:space="preserve"><value>Não encontrei o disco {0}. Rode "sonda ler" para ver o número de cada disco e tente de novo.</value></data>
+  <data name="Avaliar_Avaliando" xml:space="preserve"><value>Avaliando o disco [{0}] {1}</value></data>
+  <data name="Avaliar_AvaliandoComTamanho" xml:space="preserve"><value>Avaliando o disco [{0}] {1}  {2}</value></data>
+  <data name="Avaliar_SemAutoteste" xml:space="preserve"><value>O autoteste do próprio disco fica de fora, como pedido com --so-superficie.</value></data>
+  <data name="Avaliar_ComAutoteste" xml:space="preserve"><value>Primeiro o próprio disco faz o autoteste curto (alguns minutos); depois ele é lido do começo ao fim.</value></data>
+  <data name="Avaliar_NadaEGravado" xml:space="preserve"><value>Nada é gravado no disco. Ctrl+C interrompe e mostra o que já foi feito.</value></data>
+  <data name="Avaliar_SeraGravada" xml:space="preserve"><value>A avaliação será gravada em {0}</value></data>
+  <data name="Avaliar_DiscoTrocado" xml:space="preserve"><value>O disco lido depois do teste não é o mesmo lido antes, então esta avaliação não vale. Deixe o disco conectado do começo ao fim e rode de novo.</value></data>
+  <data name="Avaliar_SemLeituraDeDepois" xml:space="preserve"><value>O disco parou de responder antes da leitura final, então não deu para comparar com a leitura de antes. A causa pode ser o adaptador ou o cabo, e não o próprio disco. {0} Depois, rode a avaliação de novo.</value></data>
+  <data name="Avaliar_Gravada" xml:space="preserve"><value>Avaliação gravada em {0}</value></data>
+  <data name="Avaliar_NaoAbriuParaOTeste" xml:space="preserve"><value>Não foi possível abrir o disco {0} para o teste ({1}). Feche outros programas de disco e tente de novo.</value></data>
+  <data name="SemSuperficie_TamanhoInvalido" xml:space="preserve"><value>Teste de superfície: não foi feito, porque o disco {0} informou um tamanho que não dá para testar. Confira se ele ainda está conectado e rode a avaliação de novo.</value></data>
+  <data name="SemSuperficie_ErroDoPrograma" xml:space="preserve"><value>A avaliação terminou sem o teste de superfície por causa de um erro do próprio programa ({0}). O resto da avaliação vale. Rode a avaliação de novo; se repetir, guarde este texto para análise.</value></data>
+  <data name="SemSuperficie_NaoAbriu" xml:space="preserve"><value>Teste de superfície: não foi feito. {0}</value></data>
+  <data name="SemSuperficie_Interrompida" xml:space="preserve"><value>Teste de superfície: não foi feito, porque a avaliação foi interrompida antes dele. Rode de novo para ler o disco todo.</value></data>
+  <data name="SemSuperficie_NaoComecou" xml:space="preserve"><value>Teste de superfície: não foi feito, porque não foi possível começar a leitura do disco. Confira se ele continua conectado e rode a avaliação de novo.</value></data>
+  <data name="Recusa_DiscoSumiu" xml:space="preserve"><value>O disco {0} não aparece mais. Confira se ele está conectado e rode "sonda ler" para ver o número de cada disco.</value></data>
+  <data name="Recusa_DiscoMudou" xml:space="preserve"><value>O número {0} agora é de outro disco (os números mudam quando um disco é conectado ou desconectado). Rode "sonda ler" para ver o número certo e tente de novo.</value></data>
+  <data name="Recusa_NaoEhDisco" xml:space="preserve"><value>O aparelho {0} não é um disco que dê para avaliar (pendrive, cartão de memória ou adaptador sem disco). Rode "sonda ler" e escolha o número de um disco.</value></data>
+  <data name="Recusa_LeituraIncoerente" xml:space="preserve"><value>A leitura do disco {0} não veio completa nem coerente, então a avaliação não começou. {1}</value></data>
+  <data name="Autoteste_Pulado" xml:space="preserve"><value>Autoteste do disco: pulado, como pedido com --so-superficie.</value></data>
+  <data name="Autoteste_NaoSuportado" xml:space="preserve"><value>Autoteste do disco: este disco não tem autoteste, ou não o aceita por este caminho.</value></data>
+  <data name="Autoteste_Passou" xml:space="preserve"><value>Autoteste do disco: passou.</value></data>
+  <data name="Autoteste_Falhou" xml:space="preserve"><value>Autoteste do disco: FALHOU. O próprio disco achou defeito.</value></data>
+  <data name="Autoteste_Interrompido" xml:space="preserve"><value>Autoteste do disco: interrompido antes do fim. Rode a avaliação de novo para ter o resultado.</value></data>
+  <data name="Autoteste_NaoTerminou" xml:space="preserve"><value>Autoteste do disco: não terminou (o disco recusou o teste ou não deu o resultado a tempo). Rode a avaliação de novo; se repetir, o laudo segue sem o autoteste.</value></data>
+  <data name="Avaliar_LaudoNaoEhDisco" xml:space="preserve"><value>O aparelho lido depois do teste não é um disco, então não há laudo. Confira se o disco está conectado e rode a avaliação de novo.</value></data>
+  <data name="Avaliar_LaudoFalhou" xml:space="preserve"><value>Não foi possível dar o laudo ({0}). A avaliação fica no arquivo; rode de novo e, se repetir, guarde o arquivo para análise.</value></data>
+  <!-- Resumo do teste de superficie. -->
+  <data name="Superficie_LidaPorInteiro" xml:space="preserve"><value>Superfície lida por inteiro.</value></data>
+  <data name="Superficie_PulouTrechos" xml:space="preserve"><value>O teste chegou ao fim, mas pulou trechos com falha ({0} não lidos): a superfície não foi lida por inteiro.</value></data>
+  <data name="Superficie_ParadoNoLimite" xml:space="preserve"><value>Teste parado em {0}, como pedido com --ate {1}: a superfície não foi lida por inteiro.</value></data>
+  <data name="Superficie_Interrompido" xml:space="preserve"><value>Teste interrompido em {0}: a superfície não foi lida por inteiro. Rode de novo para ler o disco todo.</value></data>
+  <data name="Superficie_FalhasDemais" xml:space="preserve"><value>O teste parou em {0} porque o disco não conseguiu ler trechos demais. {1}</value></data>
+  <data name="Superficie_ParouDeResponder" xml:space="preserve"><value>O teste parou em {0} porque o disco parou de responder. {1}</value></data>
+  <data name="Superficie_Blocos" xml:space="preserve"><value>Blocos lentos: {0} · com erro: {1} · sem resposta: {2}</value></data>
+  <data name="Superficie_Lido" xml:space="preserve"><value>Lido: {0} de {1} em {2}; velocidade média {3:0.0} MB/s.</value></data>
+  <data name="Superficie_NenhumBloco" xml:space="preserve"><value>Tempo por bloco: nenhum bloco lido.</value></data>
+  <data name="Superficie_TempoDeUmBloco" xml:space="preserve"><value>Tempo por bloco: mediano {0}, pior {1} ({2} bloco); primeira leitura (o disco pode estar parado) {3}.</value></data>
+  <data name="Superficie_TempoDosBlocos" xml:space="preserve"><value>Tempo por bloco: mediano {0}, pior {1} ({2} blocos); primeira leitura (o disco pode estar parado) {3}.</value></data>
+  <data name="Superficie_Temperatura" xml:space="preserve"><value>Temperatura: a maior durante o teste foi {0} °C.</value></data>
+  <data name="Superficie_TemperaturaComPausa" xml:space="preserve"><value>Temperatura: a maior durante o teste foi {0} °C. O teste pausou {1} para o disco esfriar.</value></data>
+  <data name="Superficie_SemTemperatura" xml:space="preserve"><value>Temperatura: não foi possível ler a temperatura durante o teste; ele rodou sem pausar por calor. Acompanhe se o disco esquenta demais.</value></data>
+  <data name="Superficie_ParouDepoisDoCtrlC" xml:space="preserve"><value>O teste parou {0:0.0} s depois do Ctrl+C.</value></data>
+  <!-- Andamento da avaliacao na tela. -->
+  <data name="Passo_LeituraDeAntes" xml:space="preserve"><value>Conferindo se o disco ainda é o mesmo...</value></data>
+  <data name="Passo_Autoteste" xml:space="preserve"><value>Autoteste do próprio disco (o disco testa a si mesmo, sem gravar nada)...</value></data>
+  <data name="Passo_Superficie" xml:space="preserve"><value>Teste de superfície: o disco é lido do começo ao fim...</value></data>
+  <data name="Passo_LeituraDeDepois" xml:space="preserve"><value>Lendo o disco de novo para comparar com a leitura de antes...</value></data>
+  <data name="Andamento_Autoteste" xml:space="preserve"><value>Autoteste do disco: {0}%</value></data>
+  <data name="Andamento_LidoDoTotal" xml:space="preserve"><value>{0} de {1}</value></data>
+  <data name="Andamento_Faltam" xml:space="preserve"><value>faltam {0}</value></data>
+  <data name="Andamento_Blocos" xml:space="preserve"><value>lentos {0} · com erro {1} · sem resposta {2}</value></data>
+  <data name="Andamento_Pausado" xml:space="preserve"><value>pausado para o disco esfriar</value></data>
+</root>

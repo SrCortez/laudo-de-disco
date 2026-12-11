@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="App_Title" xml:space="preserve"><value>Laudo de Disco</value></data>
+  <data name="Error_DoUnknown" xml:space="preserve"><value>Tente de novo. Se repetir, use Copiar detalhes na janela do erro e peça ajuda a quem lhe passou o programa.</value></data>
+  <data name="Error_DoDiskFull" xml:space="preserve"><value>O disco ficou sem espaço. Libere espaço e tente de novo.</value></data>
+  <data name="Error_DoInUse" xml:space="preserve"><value>Feche o programa que está usando o arquivo e tente de novo.</value></data>
+  <data name="Error_DoDeviceGone" xml:space="preserve"><value>O Windows perdeu o contato com o disco ou o pendrive. Se ele estiver ligado por USB, use a opção "Remover com segurança" do Windows, confira o cabo e tente de novo. Se for um disco interno, desligue o computador e tire-o da tomada antes de mexer no cabo; se nunca fez isso, peça ajuda a quem entende.</value></data>
+  <data name="Error_DoFileGone" xml:space="preserve"><value>Não encontrei o arquivo. Confira se ele ainda está na pasta e tente de novo.</value></data>
+  <data name="Error_DoNoPermission" xml:space="preserve"><value>O Windows não deixou usar este arquivo ou esta pasta. Escolha outro arquivo ou outra pasta e tente de novo.</value></data>
+  <data name="Error_DoPathTooLong" xml:space="preserve"><value>O caminho do arquivo é comprido demais para o Windows. Use uma pasta com nome mais curto e tente de novo.</value></data>
+  <data name="Leitura_Procurando" xml:space="preserve"><value>Procurando os discos…</value></data>
+  <data name="Leitura_Lendo" xml:space="preserve"><value>Lendo {0}…</value></data>
+  <data name="Leitura_LendoSemNome" xml:space="preserve"><value>Lendo o disco {0}…</value></data>
+  <data name="Leitura_NaoGravouArquivo" xml:space="preserve"><value>Não foi possível gravar o arquivo da leitura em Documentos.</value></data>
+  <data name="Erro_NaoLeu" xml:space="preserve"><value>Não foi possível ler os discos.</value></data>
+  <data name="Lista_Vazia" xml:space="preserve"><value>Nenhum disco encontrado. Confira se o disco está conectado e clique em Atualizar lista.</value></data>
+  <data name="Lista_Falhou" xml:space="preserve"><value>Os discos não foram lidos. Clique em Atualizar lista.</value></data>
+  <data name="Reason_Aguarde" xml:space="preserve"><value>Aguarde a leitura terminar.</value></data>
+  <data name="Reason_SemLeitura" xml:space="preserve"><value>Não há leitura para salvar.</value></data>
+  <data name="Reason_EscolhaUmDisco" xml:space="preserve"><value>Escolha um disco na lista.</value></data>
+  <data name="Reason_SemItens" xml:space="preserve"><value>Só os discos que foram lidos têm itens para mostrar.</value></data>
+  <data name="Origem_Lido" xml:space="preserve"><value>Lido em {0}</value></data>
+  <data name="Origem_LidoSemData" xml:space="preserve"><value>Lido sem data registrada</value></data>
+  <data name="Origem_Arquivo" xml:space="preserve"><value>Arquivo: {0} · leitura de {1}</value></data>
+  <data name="Origem_ArquivoSemData" xml:space="preserve"><value>Arquivo: {0} · leitura sem data</value></data>
+  <data name="Origem_Relatorio" xml:space="preserve"><value>Relatório do CrystalDiskInfo: {0} · leitura de {1}</value></data>
+  <data name="Origem_RelatorioSemData" xml:space="preserve"><value>Relatório do CrystalDiskInfo: {0} · leitura sem data</value></data>
+  <data name="Abrir_GrandeDemais" xml:space="preserve"><value>Este arquivo é grande demais para ser uma leitura ou um relatório. Escolha outro arquivo.</value></data>
+  <data name="Abrir_NaoEhLeitura" xml:space="preserve"><value>Este arquivo não é uma leitura do Laudo de Disco nem um relatório do CrystalDiskInfo. No CrystalDiskInfo, use Editar &gt; Copiar e cole num arquivo de texto.</value></data>
+  <data name="Abrir_VendoArquivo" xml:space="preserve"><value>Você está vendo um arquivo, não os discos deste computador. Clique em Atualizar lista para voltar.</value></data>
+  <data name="Salvar_NomeSugerido" xml:space="preserve"><value>leitura-{0}.json</value></data>
+  <data name="Salvar_Gravado" xml:space="preserve"><value>Leitura salva em {0}.</value></data>
+  <data name="Salvar_NaoGravou" xml:space="preserve"><value>Não foi possível salvar a leitura. Escolha outra pasta ou outro nome.</value></data>
+  <data name="Marca_Seagate" xml:space="preserve"><value>Seagate</value></data>
+  <data name="Marca_WesternDigital" xml:space="preserve"><value>WD</value></data>
+  <data name="Marca_Hitachi" xml:space="preserve"><value>Hitachi</value></data>
+  <data name="Marca_Toshiba" xml:space="preserve"><value>Toshiba</value></data>
+  <data name="Capacidade_GB" xml:space="preserve"><value>{0} GB</value></data>
+  <data name="Capacidade_TB" xml:space="preserve"><value>{0} TB</value></data>
+  <data name="Formato_Graus" xml:space="preserve"><value>{0} °C</value></data>
+  <data name="Formato_Percentual" xml:space="preserve"><value>{0}%</value></data>
+  <data name="Disco_NaoInformado" xml:space="preserve"><value>não informado</value></data>
+  <data name="Disco_CanalRelatorio" xml:space="preserve"><value>relatório do CrystalDiskInfo</value></data>
+  <data name="Disco_SemNome" xml:space="preserve"><value>Disco sem nome</value></data>
+  <data name="Ligacao_Usb" xml:space="preserve"><value>adaptador USB</value></data>
+  <data name="Ligacao_PlacaMae" xml:space="preserve"><value>ligado na placa-mãe</value></data>
+  <data name="Ligacao_UsbCurto" xml:space="preserve"><value>USB</value></data>
+  <data name="Motivo_SemDisco" xml:space="preserve"><value>Sem disco reconhecido</value></data>
+  <data name="Motivo_ParecePendrive" xml:space="preserve"><value>Parece pendrive</value></data>
+  <data name="Motivo_NaoFoiPossivelLer" xml:space="preserve"><value>Não foi possível ler</value></data>
+  <data name="Disco_NaoLido" xml:space="preserve"><value>Não foi possível ler este disco.</value></data>
+  <data name="Disco_NaoLidoArquivo" xml:space="preserve"><value>Este arquivo não traz a leitura deste disco. Faça a leitura de novo no computador onde o disco está ligado.</value></data>
+  <data name="Disco_NaoLidoUsb" xml:space="preserve"><value>Use a opção "Remover com segurança" do Windows, confira o cabo USB do adaptador e clique em Atualizar lista.</value></data>
+  <data name="Disco_NaoLidoSemPermissao" xml:space="preserve"><value>O programa está sem a permissão de administrador, e sem ela o Windows não deixa ler os discos. Feche o programa, abra de novo e responda "Sim" ao pedido do Windows.</value></data>
+  <data name="Canal_Ata" xml:space="preserve"><value>ATA (leitura direta)</value></data>
+  <data name="Canal_Sat" xml:space="preserve"><value>SAT (leitura por USB)</value></data>
+  <data name="Canal_Nvme" xml:space="preserve"><value>NVMe</value></data>
+  <data name="Disco_NaoLidoInterno" xml:space="preserve"><value>Clique em Atualizar lista. Se continuar assim, o cabo de dentro do computador pode estar solto: desligue o computador, tire da tomada e peça ajuda a quem entende para conferir.</value></data>
+  <data name="Selo_PodeUsar" xml:space="preserve"><value>Pode usar</value></data>
+  <data name="Selo_ComRessalvas" xml:space="preserve"><value>Com ressalvas</value></data>
+  <data name="Selo_NaoUsar" xml:space="preserve"><value>Não usar</value></data>
+  <data name="Selo_SemDados" xml:space="preserve"><value>Sem dados</value></data>
+  <data name="Nivel_NaoUsar" xml:space="preserve"><value>Não usar</value></data>
+  <data name="Nivel_Ressalva" xml:space="preserve"><value>Ressalva</value></data>
+  <data name="Nivel_Informativo" xml:space="preserve"><value>Para saber</value></data>
+  <data name="Nivel_SemDados" xml:space="preserve"><value>Faltou</value></data>
+  <data name="Disco_NenhumProblema" xml:space="preserve"><value>Nenhum problema encontrado nos dados que o disco informa.</value></data>
+  <data name="Disco_FalhaAoAvaliar" xml:space="preserve"><value>Não foi possível avaliar este disco. Leia de novo; se repetir, o motivo está no registro de erros.</value></data>
+  <data name="Disco_NaoAvaliado" xml:space="preserve"><value>Não avaliado: {0}</value></data>
+  <data name="Disco_RodapeSemSuperficie" xml:space="preserve"><value>Superfície não testada · Regras {0}</value></data>
+  <data name="Disco_RodapeComSuperficie" xml:space="preserve"><value>Superfície testada em {1} · Regras {0}</value></data>
+  <data name="Numero_HorasLigado" xml:space="preserve"><value>Horas ligado</value></data>
+  <data name="Numero_VezesLigado" xml:space="preserve"><value>Vezes ligado</value></data>
+  <data name="Numero_Temperatura" xml:space="preserve"><value>Temperatura</value></data>
+  <data name="Numero_Maxima" xml:space="preserve"><value>Máxima</value></data>
+  <data name="Numero_VidaUsada" xml:space="preserve"><value>Vida usada</value></data>
+  <data name="Item_SemLimite" xml:space="preserve"><value>—</value></data>
+  <data name="Nvme_AvisoCritico" xml:space="preserve"><value>Aviso crítico</value></data>
+  <data name="Nvme_Temperatura" xml:space="preserve"><value>Temperatura</value></data>
+  <data name="Nvme_Reserva" xml:space="preserve"><value>Reserva de blocos</value></data>
+  <data name="Nvme_LimiteDaReserva" xml:space="preserve"><value>Limite da reserva</value></data>
+  <data name="Nvme_VidaUsada" xml:space="preserve"><value>Vida usada</value></data>
+  <data name="Nvme_HorasLigado" xml:space="preserve"><value>Horas ligado</value></data>
+  <data name="Nvme_VezesLigado" xml:space="preserve"><value>Vezes ligado</value></data>
+  <data name="Nvme_DesligamentosSemAviso" xml:space="preserve"><value>Desligamentos sem aviso</value></data>
+  <data name="Nvme_ErrosDeMidia" xml:space="preserve"><value>Erros de mídia</value></data>
+  <data name="Nvme_EntradasNoRegistro" xml:space="preserve"><value>Entradas no registro de erros</value></data>
+  <data name="Nvme_DadosLidos" xml:space="preserve"><value>Dados lidos</value></data>
+  <data name="Nvme_DadosGravados" xml:space="preserve"><value>Dados gravados</value></data>
+  <data name="Janela_Discos" xml:space="preserve"><value>Discos deste computador</value></data>
+  <data name="Janela_LerDeNovo" xml:space="preserve"><value>Atualizar lista</value></data>
+  <data name="Janela_LerDeNovoTip" xml:space="preserve"><value>Procura de novo os discos deste computador (F5). A lista também se atualiza sozinha quando um disco é conectado ou removido.</value></data>
+  <data name="Janela_Abrir" xml:space="preserve"><value>Abrir leitura ou relatório</value></data>
+  <data name="Janela_AbrirTip" xml:space="preserve"><value>Abre uma leitura salva ou um relatório do CrystalDiskInfo (Ctrl+O).</value></data>
+  <data name="Janela_Andamento" xml:space="preserve"><value>Andamento da leitura</value></data>
+  <data name="Painel_MotivoPrincipal" xml:space="preserve"><value>Motivo principal:</value></data>
+  <data name="Painel_TemDefeito" xml:space="preserve"><value>Tem defeito?</value></data>
+  <data name="Painel_QuantoUsado" xml:space="preserve"><value>Quanto já foi usado?</value></data>
+  <data name="Painel_Maltratado" xml:space="preserve"><value>Foi maltratado?</value></data>
+  <data name="Painel_ALeitura" xml:space="preserve"><value>A leitura</value></data>
+  <data name="Painel_NadaAApontar" xml:space="preserve"><value>Nada a apontar.</value></data>
+  <data name="Painel_OQueEIsto" xml:space="preserve"><value>O que é isto?</value></data>
+  <data name="Painel_VerItens" xml:space="preserve"><value>Ver todos os itens</value></data>
+  <data name="Painel_Salvar" xml:space="preserve"><value>Salvar leitura</value></data>
+  <data name="Painel_SalvarTip" xml:space="preserve"><value>Grava esta leitura num arquivo para ver depois ou mandar para alguém (Ctrl+S).</value></data>
+  <data name="Painel_Numeros" xml:space="preserve"><value>Números do disco</value></data>
+  <data name="Ajuda_OQueE" xml:space="preserve"><value>O que é</value></data>
+  <data name="Ajuda_PorQueImporta" xml:space="preserve"><value>Por que importa</value></data>
+  <data name="Ajuda_NesteDisco" xml:space="preserve"><value>Neste disco</value></data>
+  <data name="Dialogo_Fechar" xml:space="preserve"><value>Fechar</value></data>
+  <data name="Itens_Titulo" xml:space="preserve"><value>Todos os itens do disco</value></data>
+  <data name="Itens_Modelo" xml:space="preserve"><value>Modelo</value></data>
+  <data name="Itens_Firmware" xml:space="preserve"><value>Firmware</value></data>
+  <data name="Itens_Serie" xml:space="preserve"><value>Número de série</value></data>
+  <data name="Itens_Capacidade" xml:space="preserve"><value>Capacidade</value></data>
+  <data name="Itens_Ligacao" xml:space="preserve"><value>Ligação</value></data>
+  <data name="Itens_Canal" xml:space="preserve"><value>Canal usado na leitura</value></data>
+  <data name="Itens_ColCodigo" xml:space="preserve"><value>Código</value></data>
+  <data name="Itens_ColNome" xml:space="preserve"><value>Nome</value></data>
+  <data name="Itens_ColAtual" xml:space="preserve"><value>Atual</value></data>
+  <data name="Itens_ColPior" xml:space="preserve"><value>Pior</value></data>
+  <data name="Itens_ColLimite" xml:space="preserve"><value>Limite</value></data>
+  <data name="Itens_ColBruto" xml:space="preserve"><value>Valor bruto</value></data>
+  <data name="Itens_ColValor" xml:space="preserve"><value>Valor</value></data>
+  <data name="Itens_Tabela" xml:space="preserve"><value>Itens lidos do disco</value></data>
+  <data name="Itens_CopiarTudo" xml:space="preserve"><value>Copiar tudo</value></data>
+  <data name="Itens_CopiarTudoTip" xml:space="preserve"><value>Copia a identificação e a tabela, sem o número de série, para colar numa planilha ou mensagem.</value></data>
+  <data name="Itens_Copiado" xml:space="preserve"><value>Copiado, sem o número de série.</value></data>
+  <data name="Itens_NaoCopiou" xml:space="preserve"><value>Não consegui copiar: outro programa está usando a área de transferência. Tente de novo.</value></data>
+  <data name="Failure_Title" xml:space="preserve"><value>Não deu certo</value></data>
+  <data name="Failure_What" xml:space="preserve"><value>O que houve</value></data>
+  <data name="Failure_Safe" xml:space="preserve"><value>O que está a salvo</value></data>
+  <data name="Failure_Do" xml:space="preserve"><value>O que fazer</value></data>
+  <data name="Failure_Details" xml:space="preserve"><value>Detalhes técnicos</value></data>
+  <data name="Failure_Copy" xml:space="preserve"><value>Copiar detalhes</value></data>
+  <data name="Failure_Copied" xml:space="preserve"><value>Copiado.</value></data>
+  <data name="Failure_CopyFailed" xml:space="preserve"><value>Não consegui copiar. Clique no texto de Detalhes técnicos, use Ctrl+A e depois Ctrl+C.</value></data>
+  <data name="Failure_CopyVersion" xml:space="preserve"><value>Versão: {0}</value></data>
+  <data name="Failure_CopyText" xml:space="preserve"><value>O que houve: {0}
+O que está a salvo: {1}
+O que fazer: {2}
+Detalhes técnicos: {3}</value></data>
+  <data name="Error_OpenLog" xml:space="preserve"><value>Abrir pasta do registro</value></data>
+  <data name="Error_Unexpected" xml:space="preserve"><value>Aconteceu um erro que o programa não esperava.</value></data>
+  <data name="Error_Fatal" xml:space="preserve"><value>O Laudo de Disco teve um erro que não esperava e precisa fechar.
+
+Abra o programa de novo e leia os discos outra vez. Nada foi gravado nos discos. Os detalhes ficaram no registro, no arquivo {0}.</value></data>
+  <data name="Abrir_Filtro" xml:space="preserve"><value>Leituras e relatórios (*.json;*.txt)|*.json;*.txt|Todos os arquivos (*.*)|*.*</value></data>
+  <data name="Abrir_Dispositivo" xml:space="preserve"><value>Este caminho não é de um arquivo: é de um disco ou aparelho, e o programa não abre um disco por aqui. Escolha um arquivo de leitura (.json) ou um relatório do CrystalDiskInfo (.txt).</value></data>
+  <data name="Salvar_Filtro" xml:space="preserve"><value>Leitura do Laudo de Disco (*.json)|*.json</value></data>
+  <data name="Salvar_Dispositivo" xml:space="preserve"><value>Este caminho não é de um arquivo: é de um disco ou aparelho, e o programa nunca grava direto num disco. Clique em Salvar leitura de novo e escolha uma pasta e um nome de arquivo.</value></data>
+  <data name="Salvar_Pergunta" xml:space="preserve"><value>Esconder os números de série?</value></data>
+  <data name="Salvar_PerguntaExplicacao" xml:space="preserve"><value>O número de série identifica cada disco. Esconda se o arquivo for para outra pessoa ou para um anúncio; o veredito continua o mesmo.</value></data>
+  <data name="Salvar_Esconder" xml:space="preserve"><value>Esconder os números de série (recomendado)</value></data>
+  <data name="Salvar_Manter" xml:space="preserve"><value>Manter os números de série</value></data>
+  <data name="Salvar_Continuar" xml:space="preserve"><value>Continuar</value></data>
+  <data name="Salvar_Cancelar" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="Error_NaoAbriu" xml:space="preserve"><value>O programa não conseguiu abrir. Copie a pasta do programa de novo e tente outra vez.</value></data>
+  <data name="Error_NaoReabriu" xml:space="preserve"><value>A janela no idioma novo não abriu. Esta janela continua aberta, no idioma de antes. Feche o programa e abra de novo; se o problema continuar, copie a pasta do programa de novo.</value></data>
+  <data name="Motivo_NaoMostrado" xml:space="preserve"><value>Não foi possível mostrar</value></data>
+  <data name="Disco_NaoMostrado" xml:space="preserve"><value>Não foi possível mostrar este disco. Os outros discos da lista não foram afetados. Leia de novo ou abra o arquivo de novo; se repetir, o motivo ficou no registro de erros.</value></data>
+  <data name="Itens_DetalhesDaLeitura" xml:space="preserve"><value>Detalhes da leitura</value></data>
+  <data name="Itens_ErroRegistrado" xml:space="preserve"><value>Etapa: {0} · canal: {1} · código do Windows: {2}</value></data>
+  <data name="Itens_ErroDetalhe" xml:space="preserve"><value>Detalhe: {0}</value></data>
+  <data name="Itens_ErroMensagem" xml:space="preserve"><value>Mensagem gravada: {0}</value></data>
+  <data name="Itens_FalhaAoMostrar" xml:space="preserve"><value>Erro ao montar este item: {0}</value></data>
+  <data name="Reason_SemDisco" xml:space="preserve"><value>Não há disco para mostrar.</value></data>
+  <data name="Leitura_NaoGuardou" xml:space="preserve"><value>A leitura foi feita, mas não foi possível guardar o arquivo dela. Use Salvar leitura para guardar em outra pasta.</value></data>
+  <data name="Abrir_Vazio" xml:space="preserve"><value>O arquivo está vazio. Faça a leitura de novo.</value></data>
+  <data name="Abrir_Corrompido" xml:space="preserve"><value>Este arquivo de leitura está corrompido ou incompleto. Faça a leitura de novo ou peça o arquivo de novo a quem mandou.</value></data>
+  <data name="Abrir_NaoAbriuArquivo" xml:space="preserve"><value>Não foi possível abrir este arquivo.</value></data>
+  <data name="Origem_Convertido" xml:space="preserve"><value>Arquivo: {0} · relatório do CrystalDiskInfo convertido · leitura de {1}</value></data>
+  <data name="Origem_ConvertidoSemData" xml:space="preserve"><value>Arquivo: {0} · relatório do CrystalDiskInfo convertido · leitura sem data</value></data>
+  <data name="Salvar_NoDiscoAnalisado" xml:space="preserve"><value>Esta pasta fica no próprio disco analisado ({0}), e o programa não grava nada nele. Clique em Salvar leitura de novo e escolha uma pasta em outro disco.</value></data>
+  <data name="Salvar_NaoNoDiscoTestado" xml:space="preserve"><value>Não salve no disco que está sendo testado.</value></data>
+  <data name="Janela_AvisoDeArquivo" xml:space="preserve"><value>Aviso de arquivo aberto</value></data>
+  <data name="Error_SafeLeitura" xml:space="preserve"><value>Nenhum disco foi alterado: o programa só lê os discos.</value></data>
+  <data name="Error_SafeSalvar" xml:space="preserve"><value>Seus discos não foram tocados; só o arquivo não foi gravado.</value></data>
+  <data name="Error_SafeAbrir" xml:space="preserve"><value>Seus discos não foram tocados; só o arquivo não foi aberto.</value></data>
+  <data name="App_JaAberto" xml:space="preserve"><value>O Laudo de Disco já está aberto. Procure a janela na barra de tarefas.</value></data>
+  <data name="Painel_Avaliar" xml:space="preserve"><value>Avaliação completa</value></data>
+  <data name="Painel_AvaliarTip" xml:space="preserve"><value>Testa o disco por inteiro: autoteste do próprio disco, leitura de toda a superfície e comparação antes e depois. Nada é gravado no disco.</value></data>
+  <data name="Reason_AguardeAvaliacao" xml:space="preserve"><value>Aguarde a avaliação terminar ou cancele.</value></data>
+  <data name="Reason_AvaliacaoEmAndamento" xml:space="preserve"><value>Já há uma avaliação em andamento.</value></data>
+  <data name="Reason_ArquivoNaoTesta" xml:space="preserve"><value>Abra o programa nos discos deste computador: um arquivo não pode ser testado.</value></data>
+  <data name="Reason_NaoEhDisco" xml:space="preserve"><value>Este aparelho não é um disco.</value></data>
+  <data name="Reason_LeituraIncoerente" xml:space="preserve"><value>A leitura deste disco veio incoerente. Clique em Atualizar lista antes de avaliar.</value></data>
+  <data name="Reason_SuperficieTerminou" xml:space="preserve"><value>O teste da superfície já terminou.</value></data>
+  <data name="Reason_Cancelando" xml:space="preserve"><value>A avaliação está sendo cancelada.</value></data>
+  <data name="Avaliacao_Titulo" xml:space="preserve"><value>Avaliação completa em andamento</value></data>
+  <data name="Avaliacao_Passo1" xml:space="preserve"><value>1. Leitura do disco</value></data>
+  <data name="Avaliacao_Passo2" xml:space="preserve"><value>2. Autoteste do disco</value></data>
+  <data name="Avaliacao_Passo3" xml:space="preserve"><value>3. Leitura da superfície</value></data>
+  <data name="Avaliacao_Passo4" xml:space="preserve"><value>4. Nova leitura e comparação</value></data>
+  <data name="Avaliacao_Aguardando" xml:space="preserve"><value>aguardando</value></data>
+  <data name="Avaliacao_EmAndamento" xml:space="preserve"><value>em andamento</value></data>
+  <data name="Avaliacao_EmAndamentoPercentual" xml:space="preserve"><value>em andamento ({0}%)</value></data>
+  <data name="Avaliacao_LendoDepois" xml:space="preserve"><value>em andamento (se o disco não responder, a espera é de até 1 minuto)</value></data>
+  <data name="Avaliacao_Feito" xml:space="preserve"><value>feito</value></data>
+  <data name="Avaliacao_Pulado" xml:space="preserve"><value>pulado</value></data>
+  <data name="Avaliacao_Interrompido" xml:space="preserve"><value>interrompido</value></data>
+  <data name="Avaliacao_AutotestePassou" xml:space="preserve"><value>feito (passou)</value></data>
+  <data name="Avaliacao_AutotesteFalhou" xml:space="preserve"><value>feito (falhou)</value></data>
+  <data name="Avaliacao_AutotesteSemResultado" xml:space="preserve"><value>feito (sem resultado)</value></data>
+  <data name="Avaliacao_AutotesteNaoSuportado" xml:space="preserve"><value>pulado (este disco não tem autoteste)</value></data>
+  <data name="Avaliacao_SuperficiePercentual" xml:space="preserve"><value>{0}%</value></data>
+  <data name="Avaliacao_SuperficiePausada" xml:space="preserve"><value>pausado em {0}%</value></data>
+  <data name="Avaliacao_SuperficieEsfriando" xml:space="preserve"><value>esfriando, {0}%</value></data>
+  <data name="Avaliacao_SuperficieParada" xml:space="preserve"><value>parado em {0}%</value></data>
+  <data name="Avaliacao_Velocidade" xml:space="preserve"><value>{0} MB/s · falta cerca de {1}</value></data>
+  <data name="Avaliacao_VelocidadeSemTempo" xml:space="preserve"><value>{0} MB/s · calculando quanto falta</value></data>
+  <data name="Avaliacao_HorasEMinutos" xml:space="preserve"><value>{0} h {1} min</value></data>
+  <data name="Avaliacao_Minutos" xml:space="preserve"><value>{0} min</value></data>
+  <data name="Avaliacao_MenosDeUmMinuto" xml:space="preserve"><value>menos de 1 min</value></data>
+  <data name="Avaliacao_Temperatura" xml:space="preserve"><value>Temperatura: {0} °C</value></data>
+  <data name="Avaliacao_PausadoQuente" xml:space="preserve"><value>Pausado: o disco está a {0} °C. O teste volta sozinho quando esfriar.</value></data>
+  <data name="Avaliacao_PausadoQuenteSemNumero" xml:space="preserve"><value>Pausado: o disco está quente. O teste volta sozinho quando esfriar.</value></data>
+  <data name="Avaliacao_SemTemperatura" xml:space="preserve"><value>Este disco não informa a temperatura; o teste segue sem essa vigia.</value></data>
+  <data name="Avaliacao_TituloDoMapa" xml:space="preserve"><value>Mapa do disco (cada quadrado é uma região do disco)</value></data>
+  <data name="Legenda_Bom" xml:space="preserve"><value>Regiões boas: {0}</value></data>
+  <data name="Legenda_Lento" xml:space="preserve"><value>Regiões lentas: {0}</value></data>
+  <data name="Legenda_ComErro" xml:space="preserve"><value>Regiões com erro: {0}</value></data>
+  <data name="Legenda_SemResposta" xml:space="preserve"><value>Regiões sem resposta: {0}</value></data>
+  <data name="Legenda_AindaNaoLido" xml:space="preserve"><value>Regiões ainda não lidas: {0}</value></data>
+  <data name="Legenda_NaoLido" xml:space="preserve"><value>Regiões não lidas: {0}</value></data>
+  <data name="Legenda_Separador" xml:space="preserve"><value> · </value></data>
+  <data name="Avaliacao_Pausar" xml:space="preserve"><value>Pausar</value></data>
+  <data name="Avaliacao_Continuar" xml:space="preserve"><value>Continuar</value></data>
+  <data name="Avaliacao_Cancelar" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="Avaliacao_Progresso" xml:space="preserve"><value>Andamento da avaliação</value></data>
+  <data name="Avaliacao_Concluida" xml:space="preserve"><value>Avaliação concluída.</value></data>
+  <data name="Avaliacao_Cancelada" xml:space="preserve"><value>Avaliação cancelada. A superfície foi testada em parte ({0}%).</value></data>
+  <data name="Avaliacao_CanceladaSemSuperficie" xml:space="preserve"><value>Avaliação cancelada antes do teste de superfície. A superfície não foi testada.</value></data>
+  <data name="Avaliacao_DiscoMudou" xml:space="preserve"><value>O disco mudou desde a última leitura. Clique em Atualizar lista e tente outra vez.</value></data>
+  <data name="Avaliacao_NaoEhDisco" xml:space="preserve"><value>Este aparelho não é um disco que dê para avaliar. Clique em Atualizar lista e escolha um disco na lista.</value></data>
+  <data name="Avaliacao_LeituraIncoerente" xml:space="preserve"><value>A leitura deste disco não veio completa nem coerente, então a avaliação não começou. Clique em Atualizar lista e tente outra vez.</value></data>
+  <data name="Avaliacao_DiscoTrocado" xml:space="preserve"><value>O disco lido depois do teste não é o mesmo lido antes, então a avaliação não vale. Deixe o disco conectado do começo ao fim e faça a avaliação de novo.</value></data>
+  <data name="Avaliacao_SemContatoComODisco" xml:space="preserve"><value>A avaliação parou: não foi possível falar com o disco. Confira se ele continua conectado, clique em Atualizar lista e tente outra vez.</value></data>
+  <data name="Avaliacao_Erro" xml:space="preserve"><value>Não foi possível terminar a avaliação do disco.</value></data>
+  <data name="Avaliacao_NaoGuardouArquivo" xml:space="preserve"><value>Não foi possível guardar o arquivo da avaliação em Documentos.</value></data>
+  <data name="Avaliacao_ConfirmarTitulo" xml:space="preserve"><value>Avaliação completa</value></data>
+  <data name="Avaliacao_Confirmar" xml:space="preserve"><value>Avaliar {0} por completo?
+
+O programa vai ler o disco de novo, pedir ao próprio disco o autoteste curto, ler a superfície inteira, pedaço por pedaço, e ler o disco mais uma vez para comparar.
+
+Num disco grande isso pode levar horas. Dá para pausar e cancelar a qualquer momento. Enquanto isso, o computador não entra em suspensão sozinho. Num notebook, não feche a tampa: fechar a tampa suspende o computador mesmo assim e interrompe a avaliação.
+
+Enquanto a avaliação roda, não retire o disco e não feche o programa. Se o disco for retirado, a avaliação para e precisa ser feita de novo.
+
+Nada é gravado no disco.</value></data>
+  <data name="Avaliacao_FecharTitulo" xml:space="preserve"><value>Avaliação em andamento</value></data>
+  <data name="Avaliacao_Fechar" xml:space="preserve"><value>Há uma avaliação em andamento. Fechar o programa cancela a avaliação, e a superfície não conta como testada.
+
+Fechar mesmo assim?</value></data>
+  <data name="Superficie_Titulo" xml:space="preserve"><value>Teste de superfície</value></data>
+  <data name="Superficie_Completa" xml:space="preserve"><value>Lida por inteiro em {0}.</value></data>
+  <data name="Superficie_EmParte" xml:space="preserve"><value>Lida em parte ({0}%) em {1}. {2} O resto ficou sem teste.</value></data>
+  <data name="Superficie_FimCancelada" xml:space="preserve"><value>O teste foi cancelado por você.</value></data>
+  <data name="Superficie_FimExcessoDeFalhas" xml:space="preserve"><value>O teste parou sozinho porque o disco não conseguiu ler {0} trechos, e continuar levaria horas.</value></data>
+  <data name="Superficie_FimParouDeResponder" xml:space="preserve"><value>O disco parou de responder no meio do teste.</value></data>
+  <data name="Superficie_FimComPulos" xml:space="preserve"><value>O teste foi até o fim, mas pulou alguns trechos depois de falhas seguidas.</value></data>
+  <data name="Superficie_SemLeituraDeDepois" xml:space="preserve"><value>O disco parou de responder antes da leitura final, então o teste não conta como completo.</value></data>
+  <data name="Superficie_TambemSemLeituraDeDepois" xml:space="preserve"><value>O disco também não respondeu à leitura final.</value></data>
+  <data name="Superficie_SemTemperatura" xml:space="preserve"><value>O teste rodou sem vigiar a temperatura, porque o disco não a informou.</value></data>
+  <data name="Disco_RodapeSemLeituraFinal" xml:space="preserve"><value>Superfície lida por inteiro, sem a leitura final · Regras {0}</value></data>
+  <data name="Avaliacao_TesteOResto" xml:space="preserve"><value>Para testar o resto, clique em Atualizar lista e faça a avaliação completa outra vez.</value></data>
+  <data name="Avaliacao_EmOutroDisco" xml:space="preserve"><value>A avaliação completa de {0} continua em andamento. Escolha esse disco na lista para acompanhar.</value></data>
+  <data name="Disco_RodapeEmParte" xml:space="preserve"><value>Superfície testada em parte ({1}%) · Regras {0}</value></data>
+  <data name="Avaliacao_NaoGuardou" xml:space="preserve"><value>Não foi possível guardar o arquivo da avaliação em Documentos. Use Salvar leitura para guardar em outra pasta.</value></data>
+  <data name="Avaliacao_ConcluidaSemArquivo" xml:space="preserve"><value>A avaliação terminou, mas não foi possível guardar o arquivo dela em Documentos. Use Salvar leitura para guardar em outra pasta.</value></data>
+  <data name="Avaliacao_ErroInterno" xml:space="preserve"><value>A avaliação terminou sem o teste de superfície por causa de um erro do próprio programa. Os detalhes foram para o registro de erros. Faça a avaliação de novo.</value></data>
+  <data name="Avaliacao_SemLeituraDeDepois" xml:space="preserve"><value>O disco parou de responder antes da leitura final, então não deu para comparar com a leitura de antes. A causa pode ser o adaptador ou o cabo, e não o próprio disco. Se o disco estiver num adaptador USB, use a opção "Remover com segurança" do Windows, desconecte o cabo USB e conecte de novo; se o disco for interno, desligue o computador e tire-o da tomada antes de mexer no cabo (se nunca fez isso, peça ajuda a quem entende). Depois clique em Atualizar lista e faça a avaliação outra vez.</value></data>
+  <data name="Avaliacao_ConcluidaEmParte" xml:space="preserve"><value>A avaliação terminou, mas a superfície foi testada só em parte ({0}%). {1}</value></data>
+  <data name="Avaliacao_ConcluidaSemSuperficie" xml:space="preserve"><value>A avaliação terminou sem o teste de superfície: não foi possível começar a ler o disco. Confira se ele continua conectado, clique em Atualizar lista e faça a avaliação outra vez.</value></data>
+  <data name="Avaliacao_DeixeRodar" xml:space="preserve"><value>Não retire o disco nem feche o programa enquanto a avaliação roda. Para parar, clique em Cancelar.</value></data>
+  <data name="Cartao_EmAvaliacao" xml:space="preserve"><value>Avaliação completa em andamento</value></data>
+  <data name="Cartao_EmAvaliacaoPercentual" xml:space="preserve"><value>Avaliação completa em andamento · {0}%</value></data>
+  <data name="Leitura_DiscosMudaram" xml:space="preserve"><value>Um disco foi conectado ou removido. Atualizando a lista…</value></data>
+  <data name="Lista_NaoAtualizou" xml:space="preserve"><value>Um disco foi conectado ou removido, mas a lista não pôde ser atualizada sozinha. Clique em Atualizar lista.</value></data>
+  <data name="Idioma_Rotulo" xml:space="preserve"><value>Idioma / Language</value></data>
+  <data name="Idioma_NomePortugues" xml:space="preserve"><value>Português</value></data>
+  <data name="Idioma_NomeIngles" xml:space="preserve"><value>English</value></data>
+  <data name="Idioma_Titulo" xml:space="preserve"><value>Idioma</value></data>
+  <data name="Idioma_Reabrir" xml:space="preserve"><value>Reabrir a janela em português agora?
+
+A janela fecha e abre de novo em português, e os discos são lidos outra vez.</value></data>
+  <data name="Idioma_ReabrirComResultado" xml:space="preserve"><value>Reabrir a janela em português agora?
+
+A janela fecha e abre de novo em português, e os discos são lidos outra vez. O que está na tela sai dela: o resultado da avaliação completa ou o arquivo aberto. A avaliação completa guarda o arquivo dela em Documentos\LaudoDisco\capturas, e ele pode ser aberto de novo com Abrir leitura ou relatório.</value></data>
+  <data name="Idioma_ReabrirComResultadoNaoGuardado" xml:space="preserve"><value>Reabrir a janela em português agora?
+
+A janela fecha e abre de novo em português, e os discos são lidos outra vez. O resultado da avaliação completa que está na tela não foi guardado em arquivo e se perde ao reabrir. Para não perder, não reabra agora: use Salvar leitura antes e troque o idioma depois.</value></data>
+  <data name="Idioma_InglesIndisponivel" xml:space="preserve"><value>O inglês não está disponível: falta a pasta en, que vem junto com o programa e fica ao lado dele. Extraia de novo a pasta inteira do programa, com a pasta en, e abra o programa por ela. Até lá, o programa continua em português.</value></data>
+  <data name="Idioma_NaoGuardado" xml:space="preserve"><value>Não foi possível guardar a escolha de idioma: o Windows não deixou gravar o arquivo idioma.txt na pasta do programa nem em %LOCALAPPDATA%\LaudoDisco. A escolha vale só desta vez; da próxima vez, o programa abre no idioma de antes. Para guardar a escolha, copie a pasta do programa para uma pasta sua, como Documentos, abra o programa de lá e escolha o idioma de novo.</value></data>
+  <data name="Idioma_DepoisGuardado" xml:space="preserve"><value>Se não reabrir agora, a janela fica como está até você fechar o programa, e da próxima vez que você abrir o programa, ele abre em português.</value></data>
+  <data name="Idioma_DepoisNaoGuardado" xml:space="preserve"><value>Se não reabrir agora, a janela fica como está e o idioma não muda, porque a escolha não pôde ser guardada.</value></data>
+</root>

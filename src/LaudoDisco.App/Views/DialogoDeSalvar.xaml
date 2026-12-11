@@ -1,0 +1,25 @@
+<Window x:Class="LaudoDisco.App.Views.DialogoDeSalvar"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:app="clr-namespace:LaudoDisco.App"
+        xmlns:views="clr-namespace:LaudoDisco.App.Views"
+        Title="{x:Static app:Strings.Painel_Salvar}" Width="460" MinWidth="380" SizeToContent="Height"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False" ResizeMode="NoResize" views:WorkAreaFit.Mode="Contain"
+        FontFamily="Segoe UI" FontSize="{StaticResource FontSizeBody}" Foreground="{DynamicResource BrushText}"
+        Background="{DynamicResource BrushBackground}" FocusManager.FocusedElement="{Binding ElementName=OpcaoEsconder}">
+    <!-- Perguntado antes do dialogo de salvar do Windows. Esconder vem marcado: o arquivo costuma ir para outra pessoa. -->
+    <StackPanel Margin="{StaticResource SpaceL}">
+        <TextBlock Text="{x:Static app:Strings.Salvar_Pergunta}" Style="{StaticResource SectionTitle}" TextWrapping="Wrap"
+                   AutomationProperties.HeadingLevel="Level1" />
+        <TextBlock Text="{x:Static app:Strings.Salvar_PerguntaExplicacao}" Style="{StaticResource Muted}" Margin="0,0,0,8" />
+        <TextBlock Text="{x:Static app:Strings.Salvar_NaoNoDiscoTestado}" TextWrapping="Wrap" FontWeight="SemiBold" Margin="0,0,0,12" />
+        <RadioButton x:Name="OpcaoEsconder" Content="{x:Static app:Strings.Salvar_Esconder}" GroupName="Serie" IsChecked="True"
+                     Margin="0,0,0,8" />
+        <RadioButton x:Name="OpcaoManter" Content="{x:Static app:Strings.Salvar_Manter}" GroupName="Serie" />
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
+            <Button Content="{x:Static app:Strings.Salvar_Continuar}" Style="{StaticResource PrimaryButton}" IsDefault="True"
+                    Click="AoContinuar" Margin="0,0,8,0" />
+            <Button Content="{x:Static app:Strings.Salvar_Cancelar}" IsCancel="True" />
+        </StackPanel>
+    </StackPanel>
+</Window>

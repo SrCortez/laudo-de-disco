@@ -1,0 +1,149 @@
+<!-- Desenho de origem do icone do Laudo de Disco, numa area de 160x160: uma unidade de 2,5" (HD ou SSD SATA) com a
+     linha de exame de saude na etiqueta e, ao lado, um pente M.2. Desenho proprio, nas cores do tema (Colors.Light.xaml).
+     O laudodisco.ico e gerado a partir daqui pela ferramenta tools/IconMaker (o comando esta no README).
+     AppIconDrawing vale de 32 px para cima; AppIconDrawingSmall (sem parafusos, conector e chips, traco mais grosso)
+     vale para 16, 20 e 24 px. Mudou o desenho? Rode a ferramenta e grave o .ico novo junto. -->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <DrawingImage x:Key="AppIconDrawing">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <!-- caixa da unidade -->
+                <GeometryDrawing Brush="#C9CEDA">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#1E2230" Thickness="7" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="8,14,92,132" RadiusX="12" RadiusY="12" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+
+                <!-- parafusos -->
+                <GeometryDrawing Brush="#5F6675">
+                    <GeometryDrawing.Geometry>
+                        <GeometryGroup>
+                            <EllipseGeometry Center="20,26" RadiusX="3.5" RadiusY="3.5" />
+                            <EllipseGeometry Center="88,26" RadiusX="3.5" RadiusY="3.5" />
+                        </GeometryGroup>
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+
+                <!-- etiqueta -->
+                <GeometryDrawing Brush="#F5F6F8">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="20,36,68,66" RadiusX="6" RadiusY="6" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+
+                <!-- linha do exame de saude -->
+                <GeometryDrawing>
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#2F6FEB" Thickness="8" LineJoin="Round" StartLineCap="Round" EndLineCap="Round" />
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <PathGeometry Figures="M27 70 H38 L45 49 L54 90 L62 59 L67 70 H81" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+
+                <!-- conector SATA (dados e energia) -->
+                <GeometryDrawing Brush="#1E2230">
+                    <GeometryDrawing.Geometry>
+                        <GeometryGroup>
+                            <RectangleGeometry Rect="22,120,40,12" RadiusX="2" RadiusY="2" />
+                            <RectangleGeometry Rect="68,120,18,12" RadiusX="2" RadiusY="2" />
+                        </GeometryGroup>
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+
+                <!-- pente M.2: placa -->
+                <GeometryDrawing Brush="#2F6FEB">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#1E2230" Thickness="6" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="112,10,38,126" RadiusX="5" RadiusY="5" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+
+                <!-- pente M.2: contatos -->
+                <GeometryDrawing Brush="#D99A00">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#1E2230" Thickness="6" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="112,130,38,20" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+
+                <!-- pente M.2: chips -->
+                <GeometryDrawing Brush="#1E2230">
+                    <GeometryDrawing.Geometry>
+                        <GeometryGroup>
+                            <RectangleGeometry Rect="121,32,20,30" RadiusX="2" RadiusY="2" />
+                            <RectangleGeometry Rect="121,72,20,30" RadiusX="2" RadiusY="2" />
+                        </GeometryGroup>
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+
+                <!-- pente M.2: furo do parafuso -->
+                <GeometryDrawing Brush="#F5F6F8">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="131,20" RadiusX="4" RadiusY="4" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+
+    <!-- Coordenadas em multiplos de 10 (com traco de 10): em 16 px cada 10 unidades e um ponto da tela, e as bordas saem nitidas. -->
+    <DrawingImage x:Key="AppIconDrawingSmall">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <!-- caixa da unidade -->
+                <GeometryDrawing Brush="#C9CEDA">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#1E2230" Thickness="10" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="5,15,90,130" RadiusX="8" RadiusY="8" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+
+                <!-- etiqueta -->
+                <GeometryDrawing Brush="#F5F6F8">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="10,20,80,90" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+
+                <!-- linha do exame de saude -->
+                <GeometryDrawing>
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#2F6FEB" Thickness="12" LineJoin="Round" StartLineCap="Round" EndLineCap="Round" />
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <PathGeometry Figures="M20 65 H34 L43 42 L54 92 L63 55 L68 65 H80" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+
+                <!-- pente M.2: placa -->
+                <GeometryDrawing Brush="#2F6FEB">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="#1E2230" Thickness="10" LineJoin="Round" />
+                    </GeometryDrawing.Pen>
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="115,15,40,130" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+
+                <!-- pente M.2: contatos -->
+                <GeometryDrawing Brush="#D99A00">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="120,120,30,20" />
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+</ResourceDictionary>

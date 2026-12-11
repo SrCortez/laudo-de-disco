@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <!-- Referencia LaudoDisco.Leitura, que e so x64. -->
+    <PlatformTarget>x64</PlatformTarget>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\LaudoDisco.Core\LaudoDisco.Core.csproj" />
+    <ProjectReference Include="..\..\src\LaudoDisco.Leitura\LaudoDisco.Leitura.csproj" />
+    <ProjectReference Include="..\..\src\LaudoDisco.Sonda\LaudoDisco.Sonda.csproj" />
+    <None Update="Dados\*.hex" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Dados\capturas\*.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Dados\relatorios\*.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
