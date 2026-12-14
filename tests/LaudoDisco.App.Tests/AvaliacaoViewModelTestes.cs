@@ -264,7 +264,7 @@ public sealed partial class AvaliacaoViewModelTestes
         Assert.True(depois.TemSuperficie);
         Assert.Equal(1000, depois.MapaDaSuperficie.Count);
         Assert.Equal("Regiões boas: 1000 · Regiões lentas: 0 · Regiões com erro: 0 · Regiões sem resposta: 0 · Regiões não lidas: 0", depois.LegendaDaSuperficie);
-        Assert.Equal("Lida por inteiro em 09/12/2026.", depois.TextoDaSuperficie);
+        Assert.Equal("Lida por inteiro em 09/12/2026 10:30.", depois.TextoDaSuperficie);
         Assert.True(c.Vm.AvaliarCommand.CanExecute(null));
         Assert.Equal("", c.Vm.AvaliarDisabledReason);
     }
@@ -341,7 +341,7 @@ public sealed partial class AvaliacaoViewModelTestes
         var d = c.Vm.DiscoEscolhido!;
         Assert.Equal("PODE USAR (só 37% da superfície testada)", d.TextoDoVeredito);
         Assert.Equal("Superfície testada em parte (37%) · Regras " + Versao, d.Rodape);
-        Assert.Equal("Lida em parte (37%) em 09/12/2026. O teste foi cancelado por você. O resto ficou sem teste.", d.TextoDaSuperficie);
+        Assert.Equal("Lida em parte (37%) em 09/12/2026 10:30. O teste foi cancelado por você. O resto ficou sem teste.", d.TextoDaSuperficie);
         Assert.Equal("Regiões boas: 370 · Regiões lentas: 0 · Regiões com erro: 0 · Regiões sem resposta: 0 · Regiões não lidas: 630", d.LegendaDaSuperficie);
     }
 
@@ -358,21 +358,21 @@ public sealed partial class AvaliacaoViewModelTestes
         var casos = new (ResultadoDaSuperficie Superficie, string Texto, string Faixa, TipoDeFaixa Tipo)[]
         {
             (Terminou(FimDaSuperficie.ParadaPorExcessoDeFalhas, 12, comErro: 25, semResposta: 5),
-                "Lida em parte (12%) em 09/12/2026. O teste parou sozinho porque o disco não conseguiu ler 30 trechos, e "
+                "Lida em parte (12%) em 09/12/2026 10:30. O teste parou sozinho porque o disco não conseguiu ler 30 trechos, e "
                 + "continuar levaria horas. O resto ficou sem teste.",
                 "A avaliação terminou, mas a superfície foi testada só em parte (12%). O teste parou sozinho porque o disco "
                 + "não conseguiu ler 30 trechos, e continuar levaria horas.", TipoDeFaixa.Aviso),
             (Terminou(FimDaSuperficie.DiscoParouDeResponder, 42),
-                "Lida em parte (42%) em 09/12/2026. O disco parou de responder no meio do teste. O resto ficou sem teste.",
+                "Lida em parte (42%) em 09/12/2026 10:30. O disco parou de responder no meio do teste. O resto ficou sem teste.",
                 "A avaliação terminou, mas a superfície foi testada só em parte (42%). O disco parou de responder no meio "
                 + "do teste. Para testar o resto, clique em Atualizar lista e faça a avaliação completa outra vez.", TipoDeFaixa.Aviso),
             (Terminou(FimDaSuperficie.Completa, 99, puladoPercentual: 1),
-                "Lida em parte (99%) em 09/12/2026. O teste foi até o fim, mas pulou alguns trechos depois de falhas "
+                "Lida em parte (99%) em 09/12/2026 10:30. O teste foi até o fim, mas pulou alguns trechos depois de falhas "
                 + "seguidas. O resto ficou sem teste.",
                 "A avaliação terminou, mas a superfície foi testada só em parte (99%). O teste foi até o fim, mas pulou "
                 + "alguns trechos depois de falhas seguidas. Para testar o resto, clique em Atualizar lista e faça a avaliação completa outra vez.", TipoDeFaixa.Aviso),
             (Terminou(FimDaSuperficie.Completa, 100, vigiada: false),
-                "Lida por inteiro em 09/12/2026. O teste rodou sem vigiar a temperatura, porque o disco não a informou.",
+                "Lida por inteiro em 09/12/2026 10:30. O teste rodou sem vigiar a temperatura, porque o disco não a informou.",
                 "Avaliação concluída.", TipoDeFaixa.Sucesso),
         };
         foreach (var (superficie, texto, faixa, tipo) in casos)
@@ -403,7 +403,7 @@ public sealed partial class AvaliacaoViewModelTestes
         }));
         await clique;
 
-        Assert.Equal("Lida em parte (42%) em 09/12/2026. O disco parou de responder no meio do teste. O resto ficou sem "
+        Assert.Equal("Lida em parte (42%) em 09/12/2026 10:30. O disco parou de responder no meio do teste. O resto ficou sem "
             + "teste. O disco também não respondeu à leitura final.", c.Vm.DiscoEscolhido!.TextoDaSuperficie);
     }
 
@@ -421,7 +421,7 @@ public sealed partial class AvaliacaoViewModelTestes
 
         var d = c.Vm.DiscoEscolhido!;
         Assert.Equal("Superfície lida por inteiro, sem a leitura final · Regras " + Versao, d.Rodape);
-        Assert.Equal("Lida por inteiro em 09/12/2026. O disco parou de responder antes da leitura final, então o teste não "
+        Assert.Equal("Lida por inteiro em 09/12/2026 10:30. O disco parou de responder antes da leitura final, então o teste não "
             + "conta como completo.", d.TextoDaSuperficie);
     }
 

@@ -114,6 +114,8 @@ public sealed partial class DiscoViewModel : ObservableObject
             : null;
         // A superficie so aparece quando o julgador a levou em conta (disco trocado ou leitura incoerente: nao conta).
         var data = disco.Avaliacao is { } feita ? DataLocal(feita.TerminouEm, fuso ?? TimeZoneInfo.Local) : "";
+        // Junto do resultado vai tambem a hora: a avaliacao termina horas depois da leitura que o topo da janela cita.
+        var dataEHora = disco.Avaliacao is { } terminada ? DataLocal(terminada.TerminouEm, fuso ?? TimeZoneInfo.Local, comHora: true) : "";
         // Lida por inteiro, mas sem a leitura final: "em parte (100%)" diria o contrario do que aconteceu.
         var semLeituraFinal = disco.Avaliacao is { SemLeituraDeDepois: true, Superficie.Completa: true };
         Rodape =
@@ -130,8 +132,8 @@ public sealed partial class DiscoViewModel : ObservableObject
             var frases = new List<string>
             {
                 MotivoDoFim(superficie) is { } motivo
-                    ? string.Format(IdiomaDoPrograma.Cultura, Strings.Superficie_EmParte, lido, data, motivo)
-                    : string.Format(IdiomaDoPrograma.Cultura, Strings.Superficie_Completa, data),
+                    ? string.Format(IdiomaDoPrograma.Cultura, Strings.Superficie_EmParte, lido, dataEHora, motivo)
+                    : string.Format(IdiomaDoPrograma.Cultura, Strings.Superficie_Completa, dataEHora),
             };
             // Quando o motivo do fim ja disse que o disco parou de responder, a segunda frase nao repete.
             if (disco.Avaliacao.SemLeituraDeDepois)
@@ -190,7 +192,8 @@ public sealed partial class DiscoViewModel : ObservableObject
     public IReadOnlyList<ParteDaLegenda> PartesDaLegendaDaSuperficie { get; } = [];
 
     /// <summary>
-    /// "Lida por inteiro em 08/12/2026." ou "Lida em parte (37%) em ...", com uma frase de como o teste terminou, e, quando
+    /// "Lida por inteiro em 08/12/2026 14:30." ou "Lida em parte (37%) em ...", com a data e a hora em que a avaliacao
+    /// terminou e uma frase de como o teste terminou, e, quando
     /// for o caso, que o disco nao respondeu a leitura final e que o teste rodou sem vigiar a temperatura; vazio quando
     /// nao ha.
     /// </summary>
@@ -360,12 +363,16 @@ public sealed partial class DiscoViewModel : ObservableObject
         _ => s.Completa ? null : Strings.Superficie_FimComPulos,
     };
 
-    /// <summary>A data no formato do idioma (pt "08/12/2026", en "8 Dec 2026") no fuso dado; vazio quando a data nao cabe no fuso.</summary>
-    private static string DataLocal(DateTimeOffset quando, TimeZoneInfo fuso)
+    /// <summary>
+    /// A data no formato do idioma (pt "08/12/2026", en "8 Dec 2026") no fuso dado, com a hora ("08/12/2026 14:30") se
+    /// pedido; vazio quando a data nao cabe no fuso.
+    /// </summary>
+    private static string DataLocal(DateTimeOffset quando, TimeZoneInfo fuso, bool comHora = false)
     {
         try
         {
-            return IdiomaDoPrograma.Data(TimeZoneInfo.ConvertTime(quando, fuso));
+            var local = TimeZoneInfo.ConvertTime(quando, fuso);
+            return comHora ? IdiomaDoPrograma.DataEHora(local) : IdiomaDoPrograma.Data(local);
         }
         catch (ArgumentOutOfRangeException)
         {

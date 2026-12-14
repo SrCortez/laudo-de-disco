@@ -26,6 +26,9 @@ public interface IDialogos
 
     void MostrarErro(ErrorInfo info);
 
+    /// <summary>O historico das avaliacoes completas: a lista, ou o texto de que nenhuma foi feita ainda.</summary>
+    void MostrarHistorico(HistoricoViewModel historico);
+
     /// <summary>
     /// "Avaliar este disco por completo?", com o que sera feito, que pode levar horas, que da para pausar e cancelar e que
     /// nada e gravado no disco. Verdadeiro para comecar.

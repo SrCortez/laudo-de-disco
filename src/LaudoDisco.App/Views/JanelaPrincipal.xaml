@@ -18,6 +18,7 @@
         <KeyBinding Key="F5" Command="{Binding LerDeNovoCommand}" />
         <KeyBinding Key="O" Modifiers="Control" Command="{Binding AbrirCommand}" />
         <KeyBinding Key="S" Modifiers="Control" Command="{Binding SalvarCommand}" />
+        <KeyBinding Key="H" Modifiers="Control" Command="{Binding HistoricoCommand}" />
     </Window.InputBindings>
 
     <Grid x:Name="Raiz" Margin="{StaticResource SpaceL}">
@@ -42,7 +43,7 @@
                        Margin="16,0,0,0" />
         </DockPanel>
 
-        <!-- Esquerda: a lista rola sozinha; os dois botoes ficam sempre embaixo, a vista. -->
+        <!-- Esquerda: a lista rola sozinha; os tres botoes ficam sempre embaixo, a vista. -->
         <DockPanel Grid.Row="1">
             <TextBlock DockPanel.Dock="Top" Text="{x:Static app:Strings.Janela_Discos}" Style="{StaticResource SectionTitle}"
                        AutomationProperties.HeadingLevel="Level2" />
@@ -51,7 +52,11 @@
                         Command="{Binding LerDeNovoCommand}" ToolTip="{x:Static app:Strings.Janela_LerDeNovoTip}"
                         views:DisabledReason.Text="{Binding LerDeNovoDisabledReason}" Margin="0,0,0,8" />
                 <Button x:Name="BotaoAbrir" Content="{x:Static app:Strings.Janela_Abrir}" Command="{Binding AbrirCommand}"
-                        ToolTip="{x:Static app:Strings.Janela_AbrirTip}" views:DisabledReason.Text="{Binding AbrirDisabledReason}" />
+                        ToolTip="{x:Static app:Strings.Janela_AbrirTip}" views:DisabledReason.Text="{Binding AbrirDisabledReason}"
+                        Margin="0,0,0,8" />
+                <!-- O historico abre em qualquer momento, tambem durante a leitura e a avaliacao: so mostra. -->
+                <Button x:Name="BotaoHistorico" Content="{x:Static app:Strings.Janela_Historico}" Command="{Binding HistoricoCommand}"
+                        ToolTip="{x:Static app:Strings.Janela_HistoricoTip}" />
             </StackPanel>
             <Grid>
                 <ListBox x:Name="ListaDeDiscos" ItemsSource="{Binding Discos}" SelectedItem="{Binding DiscoEscolhido, Mode=TwoWay}"

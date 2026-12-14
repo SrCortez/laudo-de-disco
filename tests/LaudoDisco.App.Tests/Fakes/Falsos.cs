@@ -111,6 +111,11 @@ public sealed class DialogosFalsos : IDialogos
     public void MostrarItens(DiscoViewModel disco) => Itens.Add(disco);
     public void MostrarErro(ErrorInfo info) => Erros.Add(info);
 
+    /// <summary>Os historicos mostrados, na ordem.</summary>
+    public List<HistoricoViewModel> Historicos { get; } = [];
+
+    public void MostrarHistorico(HistoricoViewModel historico) => Historicos.Add(historico);
+
     /// <summary>A resposta a "Avaliar este disco por completo?" (padrao: sim).</summary>
     public bool ConfirmaAvaliacao { get; set; } = true;
 
@@ -220,6 +225,9 @@ public sealed class ServicoDeAvaliacaoFalso : IServicoDeAvaliacao
 
     /// <summary>O arquivo da avaliacao ficou guardado em Documentos (padrao: sim).</summary>
     public bool UltimaFoiGuardada { get; set; } = true;
+
+    /// <summary>Onde o arquivo da avaliacao ficou guardado; nulo quando nao foi (o padrao dos testes).</summary>
+    public string? ArquivoDaUltima { get; set; }
 
     public void Relatar(AndamentoDaAvaliacao a) => Andamento!.Report(a);
 }

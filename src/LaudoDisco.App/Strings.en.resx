@@ -249,7 +249,7 @@ The program will read the drive again, ask the drive itself for its short self-t
 
 On a large drive this can take hours. You can pause or cancel at any time. Meanwhile, the computer will not go to sleep by itself. On a laptop, do not close the lid: closing the lid puts the computer to sleep anyway and interrupts the check.
 
-While the check runs, do not remove the drive and do not close the program. If the drive is removed, the check stops and has to be done again.
+While the check runs, do not remove the drive and do not close the program. If the drive is removed, the check stops and has to be done again. If Windows restarts (to update itself, for example) or the computer shuts down, the check also stops, and Check history shows where it stopped.
 
 Nothing is written to the drive.</value></data>
   <data name="Avaliacao_FecharTitulo" xml:space="preserve"><value>Check in progress</value></data>
@@ -298,4 +298,29 @@ The window closes and opens again in English, and the drives are read again. The
   <data name="Idioma_NaoGuardado" xml:space="preserve"><value>Could not save the language choice: Windows did not allow writing the file idioma.txt in the program folder or in %LOCALAPPDATA%\LaudoDisco. The choice applies only this time; next time, the program opens in the previous language. To save the choice, copy the program folder to a folder of your own, such as Documents, open the program from there and choose the language again.</value></data>
   <data name="Idioma_DepoisGuardado" xml:space="preserve"><value>If you do not reopen it now, the window stays as it is until you close the program, and the next time you open the program, it opens in English.</value></data>
   <data name="Idioma_DepoisNaoGuardado" xml:space="preserve"><value>If you do not reopen it now, the window stays as it is and the language does not change, because the choice could not be saved.</value></data>
+  <data name="Janela_Historico" xml:space="preserve"><value>Check history</value></data>
+  <data name="Janela_HistoricoTip" xml:space="preserve"><value>Shows the full checks already run on this computer and how each one ended (Ctrl+H).</value></data>
+  <data name="Historico_Titulo" xml:space="preserve"><value>Full check history</value></data>
+  <data name="Historico_Vazio" xml:space="preserve"><value>No full check has been run yet. To run one, choose a drive in the list and click Full check.</value></data>
+  <data name="Historico_Tabela" xml:space="preserve"><value>Full checks already run</value></data>
+  <data name="Historico_ColInicio" xml:space="preserve"><value>Started</value></data>
+  <data name="Historico_ColDisco" xml:space="preserve"><value>Drive</value></data>
+  <data name="Historico_ColResultado" xml:space="preserve"><value>Result</value></data>
+  <data name="Historico_ColDuracao" xml:space="preserve"><value>Duration</value></data>
+  <data name="Historico_ColArquivo" xml:space="preserve"><value>Reading file</value></data>
+  <data name="Historico_Concluida" xml:space="preserve"><value>Finished: {0}</value></data>
+  <data name="Historico_ConcluidaSemVeredito" xml:space="preserve"><value>Finished</value></data>
+  <data name="Historico_EmParte" xml:space="preserve"><value>Partly finished ({0}% read)</value></data>
+  <data name="Historico_EmParteSemSuperficie" xml:space="preserve"><value>Finished without the surface reading</value></data>
+  <data name="Historico_Cancelada" xml:space="preserve"><value>Canceled at {0}%</value></data>
+  <data name="Historico_CanceladaAntes" xml:space="preserve"><value>Canceled before the surface reading</value></data>
+  <data name="Historico_Interrompida" xml:space="preserve"><value>Interrupted at {0}%</value></data>
+  <data name="Historico_InterrompidaAntes" xml:space="preserve"><value>Interrupted before the surface reading</value></data>
+  <data name="Historico_Erro" xml:space="preserve"><value>Error</value></data>
+  <data name="Historico_EmAndamento" xml:space="preserve"><value>In progress</value></data>
+  <data name="Historico_OndeFicam" xml:space="preserve"><value>Reading files are kept in Documents\LaudoDisco\capturas. To see the result of a check, click Open reading or report and choose its file.</value></data>
+  <data name="Historico_NaoTerminouNaSuperficie" xml:space="preserve"><value>The full check on {0}, started on {1}, did not finish: it stopped at {2}% of the surface reading. The computer shut down or the program was closed before the end. To get the result, run the full check on the drive again. Check history keeps where it stopped.</value></data>
+  <data name="Historico_NaoTerminouAntesDaSuperficie" xml:space="preserve"><value>The full check on {0}, started on {1}, did not finish: it stopped before the surface reading. The computer shut down or the program was closed before the end. To get the result, run the full check on the drive again. Check history keeps where it stopped.</value></data>
+  <data name="Historico_NaoGravou" xml:space="preserve"><value>Could not save the check history to Documents.</value></data>
+  <data name="Avaliacao_GuardadaNoMesmoDisco" xml:space="preserve"><value>The reading with this result was saved on this same drive. It is worth keeping a copy somewhere else: click Save reading and choose a USB stick or another drive.</value></data>
 </root>

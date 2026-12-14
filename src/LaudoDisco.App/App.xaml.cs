@@ -5,6 +5,7 @@ using LaudoDisco.App.Errors;
 using LaudoDisco.App.Services;
 using LaudoDisco.App.ViewModels;
 using LaudoDisco.App.Views;
+using LaudoDisco.Core.Avaliacao;
 using LaudoDisco.Core.Idiomas;
 
 namespace LaudoDisco.App;
@@ -89,7 +90,7 @@ public partial class App : Application
         {
             // As regras e os textos do "?" vem embutidos no programa: se nao abrirem, o programa nao tem como julgar.
             principal = new JanelaPrincipalViewModel(new ServicoDeLeitura(), new Dialogos(), new ArquivosDoWindows(), TimeProvider.System,
-                new ServicoDeAvaliacao(), new IdiomaDaJanela(Reabrir));
+                new ServicoDeAvaliacao(), new IdiomaDaJanela(Reabrir), new DiarioDeAvaliacoes(ServicoDeAvaliacao.PastaDoHistorico()));
             janela = new JanelaPrincipal { DataContext = principal };
             janela.Show();
         }

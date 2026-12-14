@@ -52,6 +52,9 @@ public sealed class Dialogos : IDialogos
     public void MostrarItens(DiscoViewModel disco) =>
         new DialogoDeItens { DataContext = disco, Owner = Dono }.ShowDialog();
 
+    public void MostrarHistorico(HistoricoViewModel historico) =>
+        new DialogoDeHistorico { DataContext = historico, Owner = Dono }.ShowDialog();
+
     public void MostrarErro(ErrorInfo info) =>
         new ErrorDialog { DataContext = new ErrorViewModel(info, ErrorLog.Default.Folder, new ShellService(), Clipboard.SetText), Owner = Dono }
             .ShowDialog();

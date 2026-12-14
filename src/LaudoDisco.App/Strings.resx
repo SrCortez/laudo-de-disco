@@ -249,7 +249,7 @@ O programa vai ler o disco de novo, pedir ao próprio disco o autoteste curto, l
 
 Num disco grande isso pode levar horas. Dá para pausar e cancelar a qualquer momento. Enquanto isso, o computador não entra em suspensão sozinho. Num notebook, não feche a tampa: fechar a tampa suspende o computador mesmo assim e interrompe a avaliação.
 
-Enquanto a avaliação roda, não retire o disco e não feche o programa. Se o disco for retirado, a avaliação para e precisa ser feita de novo.
+Enquanto a avaliação roda, não retire o disco e não feche o programa. Se o disco for retirado, a avaliação para e precisa ser feita de novo. Se o Windows reiniciar (para se atualizar, por exemplo) ou o computador desligar, a avaliação também para, e o Histórico de avaliações mostra onde ela parou.
 
 Nada é gravado no disco.</value></data>
   <data name="Avaliacao_FecharTitulo" xml:space="preserve"><value>Avaliação em andamento</value></data>
@@ -298,4 +298,29 @@ A janela fecha e abre de novo em português, e os discos são lidos outra vez. O
   <data name="Idioma_NaoGuardado" xml:space="preserve"><value>Não foi possível guardar a escolha de idioma: o Windows não deixou gravar o arquivo idioma.txt na pasta do programa nem em %LOCALAPPDATA%\LaudoDisco. A escolha vale só desta vez; da próxima vez, o programa abre no idioma de antes. Para guardar a escolha, copie a pasta do programa para uma pasta sua, como Documentos, abra o programa de lá e escolha o idioma de novo.</value></data>
   <data name="Idioma_DepoisGuardado" xml:space="preserve"><value>Se não reabrir agora, a janela fica como está até você fechar o programa, e da próxima vez que você abrir o programa, ele abre em português.</value></data>
   <data name="Idioma_DepoisNaoGuardado" xml:space="preserve"><value>Se não reabrir agora, a janela fica como está e o idioma não muda, porque a escolha não pôde ser guardada.</value></data>
+  <data name="Janela_Historico" xml:space="preserve"><value>Histórico de avaliações</value></data>
+  <data name="Janela_HistoricoTip" xml:space="preserve"><value>Mostra as avaliações completas já feitas neste computador e como cada uma terminou (Ctrl+H).</value></data>
+  <data name="Historico_Titulo" xml:space="preserve"><value>Histórico das avaliações completas</value></data>
+  <data name="Historico_Vazio" xml:space="preserve"><value>Nenhuma avaliação completa foi feita ainda. Para fazer uma, escolha um disco na lista e clique em Avaliação completa.</value></data>
+  <data name="Historico_Tabela" xml:space="preserve"><value>Avaliações completas já feitas</value></data>
+  <data name="Historico_ColInicio" xml:space="preserve"><value>Início</value></data>
+  <data name="Historico_ColDisco" xml:space="preserve"><value>Disco</value></data>
+  <data name="Historico_ColResultado" xml:space="preserve"><value>Resultado</value></data>
+  <data name="Historico_ColDuracao" xml:space="preserve"><value>Duração</value></data>
+  <data name="Historico_ColArquivo" xml:space="preserve"><value>Arquivo da leitura</value></data>
+  <data name="Historico_Concluida" xml:space="preserve"><value>Concluída: {0}</value></data>
+  <data name="Historico_ConcluidaSemVeredito" xml:space="preserve"><value>Concluída</value></data>
+  <data name="Historico_EmParte" xml:space="preserve"><value>Concluída em parte ({0}% lido)</value></data>
+  <data name="Historico_EmParteSemSuperficie" xml:space="preserve"><value>Concluída sem a leitura da superfície</value></data>
+  <data name="Historico_Cancelada" xml:space="preserve"><value>Cancelada em {0}%</value></data>
+  <data name="Historico_CanceladaAntes" xml:space="preserve"><value>Cancelada antes da leitura da superfície</value></data>
+  <data name="Historico_Interrompida" xml:space="preserve"><value>Interrompida em {0}%</value></data>
+  <data name="Historico_InterrompidaAntes" xml:space="preserve"><value>Interrompida antes da leitura da superfície</value></data>
+  <data name="Historico_Erro" xml:space="preserve"><value>Erro</value></data>
+  <data name="Historico_EmAndamento" xml:space="preserve"><value>Em andamento</value></data>
+  <data name="Historico_OndeFicam" xml:space="preserve"><value>Os arquivos de leitura ficam em Documentos\LaudoDisco\capturas. Para ver o resultado de uma avaliação, clique em Abrir leitura ou relatório e escolha o arquivo dela.</value></data>
+  <data name="Historico_NaoTerminouNaSuperficie" xml:space="preserve"><value>A avaliação completa de {0}, iniciada em {1}, não terminou: parou em {2}% da leitura da superfície. O computador desligou ou o programa foi fechado antes do fim. Para ter o resultado, avalie o disco de novo. O Histórico de avaliações guarda onde ela parou.</value></data>
+  <data name="Historico_NaoTerminouAntesDaSuperficie" xml:space="preserve"><value>A avaliação completa de {0}, iniciada em {1}, não terminou: parou antes da leitura da superfície. O computador desligou ou o programa foi fechado antes do fim. Para ter o resultado, avalie o disco de novo. O Histórico de avaliações guarda onde ela parou.</value></data>
+  <data name="Historico_NaoGravou" xml:space="preserve"><value>Não foi possível gravar o histórico da avaliação em Documentos.</value></data>
+  <data name="Avaliacao_GuardadaNoMesmoDisco" xml:space="preserve"><value>A leitura com este resultado ficou guardada neste mesmo disco. Vale ter uma cópia em outro lugar: clique em Salvar leitura e escolha um pendrive ou outro disco.</value></data>
 </root>

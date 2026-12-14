@@ -328,6 +328,7 @@ public sealed class JanelaPrincipalTelaTestes
         public string? EscolherArquivoParaSalvar(string nomeSugerido) => null;
         public void MostrarAjuda(LaudoDisco.Core.Ajuda.Explicacao explicacao) { }
         public void MostrarItens(DiscoViewModel disco) { }
+        public void MostrarHistorico(HistoricoViewModel historico) { }
         public bool ConfirmarAvaliacao(string nomeDoDisco) => false;
         public bool ConfirmarFecharDuranteAvaliacao() => false;
         public bool ConfirmarReabrirNoIdioma(LaudoDisco.Core.Idiomas.Idioma novo, LaudoDisco.App.Services.ResultadoNaTela resultado, bool escolhaGuardada) => false;

@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Security.Principal;
 using System.Text;
 using LaudoDisco.Core.Ata;
+using LaudoDisco.Core.Avaliacao;
 using LaudoDisco.Core.Capturas;
 using LaudoDisco.Core.Idiomas;
 using LaudoDisco.Core.Importacao;
@@ -472,12 +473,16 @@ public static class Programa
     /// </summary>
     sealed record Resultado(string Texto, bool Julgado, bool Aceitavel, bool NaoLido = false, bool FalhouAoJulgar = false);
 
-    /// <summary>As regras carregadas e o jeito de julgar; guarda se algum disco chegou a ser julgado (para o rodape).</summary>
+    /// <summary>
+    /// As regras carregadas e o jeito de julgar; guarda se algum disco chegou a ser julgado (para o rodape). O disco que
+    /// traz uma avaliacao completa gravada e julgado com ela (autoteste, superficie, antes e depois), como na janela e
+    /// no "avaliar".
+    /// </summary>
     sealed class Juizo
     {
-        readonly Func<LeituraDeDisco, Laudo> _julgar;
+        readonly Func<LeituraDeDisco, ResultadoDaAvaliacao?, Laudo> _julgar;
 
-        Juizo(ArquivoDeRegras regras, Func<LeituraDeDisco, Laudo> julgar)
+        Juizo(ArquivoDeRegras regras, Func<LeituraDeDisco, ResultadoDaAvaliacao?, Laudo> julgar)
         {
             Regras = regras;
             _julgar = julgar;
@@ -491,7 +496,7 @@ public static class Programa
         {
             var regras = ArquivoDeRegras.Padrao();
             var julgador = new Julgador(regras);
-            return new Juizo(regras, julgarDisco ?? (leitura => julgador.Julgar(leitura)));
+            return new Juizo(regras, julgarDisco is null ? julgador.Julgar : (leitura, _) => julgarDisco(leitura));
         }
 
         /// <summary>Nunca lanca: falha em julgar um disco vira uma linha de aviso para ele e os outros seguem.</summary>
@@ -514,7 +519,7 @@ public static class Programa
             }
             try
             {
-                var laudo = _julgar(leitura);
+                var laudo = _julgar(leitura, disco.Avaliacao);
                 JulgouAlgum = true;
                 return new Resultado(
                     TextoDoLaudo.Escrever(leitura, laudo, Regras), Julgado: true,

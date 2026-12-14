@@ -1,0 +1,40 @@
+<Window x:Class="LaudoDisco.App.Views.DialogoDeHistorico"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:app="clr-namespace:LaudoDisco.App"
+        xmlns:views="clr-namespace:LaudoDisco.App.Views"
+        Title="{x:Static app:Strings.Historico_Titulo}" Width="900" Height="520" MinWidth="640" MinHeight="360"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False" views:WorkAreaFit.Mode="Contain"
+        FontFamily="Segoe UI" FontSize="{StaticResource FontSizeBody}" Foreground="{DynamicResource BrushText}"
+        Background="{DynamicResource BrushBackground}" FocusManager.FocusedElement="{Binding ElementName=BotaoFechar}">
+    <!-- Contexto: o HistoricoViewModel. O dialogo nao rola: quem rola e a tabela. So mostra; nada se apaga aqui. -->
+    <DockPanel Margin="{StaticResource SpaceL}">
+        <TextBlock DockPanel.Dock="Top" Text="{x:Static app:Strings.Historico_Titulo}" Style="{StaticResource SectionTitle}"
+                   TextWrapping="Wrap" AutomationProperties.HeadingLevel="Level1" />
+
+        <DockPanel DockPanel.Dock="Bottom" Margin="0,12,0,0" LastChildFill="True">
+            <Button x:Name="BotaoFechar" DockPanel.Dock="Right" Content="{x:Static app:Strings.Dialogo_Fechar}" Style="{StaticResource PrimaryButton}"
+                    VerticalAlignment="Bottom" Margin="16,0,0,0" IsDefault="True" IsCancel="True" Click="AoFechar" />
+            <TextBlock x:Name="OndeFicam" Text="{x:Static app:Strings.Historico_OndeFicam}" Style="{StaticResource Muted}" TextWrapping="Wrap"
+                       VerticalAlignment="Center" Visibility="{Binding TemItens, Converter={StaticResource VerdadeiroParaVisivel}}" />
+        </DockPanel>
+
+        <Grid>
+            <DataGrid x:Name="Tabela" ItemsSource="{Binding Itens}" AutoGenerateColumns="False" IsReadOnly="True"
+                      CanUserSortColumns="False" CanUserAddRows="False" CanUserDeleteRows="False" CanUserReorderColumns="False"
+                      HeadersVisibility="Column" SelectionMode="Single" SelectionUnit="FullRow"
+                      AutomationProperties.Name="{x:Static app:Strings.Historico_Tabela}"
+                      Visibility="{Binding TemItens, Converter={StaticResource VerdadeiroParaVisivel}}">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="{x:Static app:Strings.Historico_ColInicio}" Binding="{Binding Inicio}" Width="Auto" MinWidth="120" />
+                    <DataGridTextColumn Header="{x:Static app:Strings.Historico_ColDisco}" Binding="{Binding Disco}" Width="*" MinWidth="160" />
+                    <DataGridTextColumn Header="{x:Static app:Strings.Historico_ColResultado}" Binding="{Binding Resultado}" Width="*" MinWidth="180" />
+                    <DataGridTextColumn Header="{x:Static app:Strings.Historico_ColDuracao}" Binding="{Binding Duracao}" Width="Auto" MinWidth="80" />
+                    <DataGridTextColumn Header="{x:Static app:Strings.Historico_ColArquivo}" Binding="{Binding Arquivo}" Width="Auto" MinWidth="140" />
+                </DataGrid.Columns>
+            </DataGrid>
+            <TextBlock x:Name="TextoVazio" Text="{x:Static app:Strings.Historico_Vazio}" Style="{StaticResource Muted}" TextWrapping="Wrap"
+                       Visibility="{Binding Vazio, Converter={StaticResource VerdadeiroParaVisivel}}" />
+        </Grid>
+    </DockPanel>
+</Window>

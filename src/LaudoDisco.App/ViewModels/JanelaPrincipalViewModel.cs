@@ -30,6 +30,7 @@ public sealed partial class JanelaPrincipalViewModel : ObservableObject
     private readonly IArquivos _arquivos;
     private readonly TimeProvider _relogio;
     private readonly IIdiomaDaJanela _idioma;
+    private readonly DiarioDeAvaliacoes? _historico;
     private OpcaoDeIdioma _idiomaEscolhido;
     private readonly ArquivoDeRegras _regras = ArquivoDeRegras.Padrao();
     private readonly TextosDeAjuda _textos = TextosDeAjuda.Padrao();
@@ -72,10 +73,15 @@ public sealed partial class JanelaPrincipalViewModel : ObservableObject
 
     /// <param name="avaliador">A avaliacao completa; nulo para a de verdade.</param>
     /// <param name="idioma">O idioma em que a janela esta, guardar a escolha e reabrir em outro idioma.</param>
+    /// <param name="historico">
+    /// O diario das avaliacoes completas (o mesmo em que o servico de avaliacao anota), para o aviso de avaliacao que nao
+    /// terminou e para a tela de historico; nulo para uma janela sem historico.
+    /// </param>
     public JanelaPrincipalViewModel(
         IServicoDeLeitura leitura, IDialogos dialogos, IArquivos arquivos, TimeProvider relogio, IServicoDeAvaliacao? avaliador,
-        IIdiomaDaJanela idioma)
+        IIdiomaDaJanela idioma, DiarioDeAvaliacoes? historico = null)
     {
+        _historico = historico;
         _leitura = leitura;
         _avaliador = avaliador ?? new ServicoDeAvaliacao();
         _dialogos = dialogos;
@@ -91,6 +97,7 @@ public sealed partial class JanelaPrincipalViewModel : ObservableObject
         SalvarCommand = new RelayCommand(Salvar, () => !Ocupado && TemLeituraParaSalvar);
         MostrarAjudaCommand = new RelayCommand<Explicacao>(e => _dialogos.MostrarAjuda(e!), e => e is not null);
         MostrarItensCommand = new RelayCommand(() => _dialogos.MostrarItens(DiscoEscolhido!), () => DiscoTemItens);
+        HistoricoCommand = new RelayCommand(MostrarHistorico, () => !_fechada);
     }
 
     /// <summary>Como cada aparelho vira item da lista; os testes trocam para provar que um item que falha nao derruba os outros.</summary>
@@ -188,6 +195,12 @@ public sealed partial class JanelaPrincipalViewModel : ObservableObject
     public IRelayCommand<Explicacao> MostrarAjudaCommand { get; }
 
     public IRelayCommand MostrarItensCommand { get; }
+
+    /// <summary>
+    /// A tela de historico das avaliacoes completas. Funciona a qualquer momento (tambem durante a leitura e a
+    /// avaliacao): so mostra o que o diario guarda.
+    /// </summary>
+    public IRelayCommand HistoricoCommand { get; }
 
     /// <summary>A avaliacao completa do disco escolhido: confirmacao, andamento e o resultado no lugar dele na lista.</summary>
     public IAsyncRelayCommand AvaliarCommand { get; }
@@ -334,6 +347,7 @@ public sealed partial class JanelaPrincipalViewModel : ObservableObject
         LerDeNovoCommand.NotifyCanExecuteChanged();
         AbrirCommand.NotifyCanExecuteChanged();
         SalvarCommand.NotifyCanExecuteChanged();
+        HistoricoCommand.NotifyCanExecuteChanged();
         OnPropertyChanged(nameof(LerDeNovoDisabledReason));
         OnPropertyChanged(nameof(AbrirDisabledReason));
         OnPropertyChanged(nameof(SalvarDisabledReason));
@@ -342,8 +356,48 @@ public sealed partial class JanelaPrincipalViewModel : ObservableObject
         AtualizarAvaliar();
     }
 
-    /// <summary>A primeira leitura, quando a janela abre.</summary>
-    public Task InicializarAsync() => LerAsync();
+    /// <summary>
+    /// A primeira leitura, quando a janela abre. Antes dela, o diario e conferido: a avaliacao completa que ficou "em
+    /// andamento" (o computador desligou ou o programa foi fechado a forca) vira "interrompida", e a faixa de aviso conta
+    /// qual foi e onde parou, depois da leitura. Nao ha como continuar de onde parou: o disco pode ter mudado e um
+    /// resultado parcial antigo nao e confiavel; so fazendo a avaliacao de novo.
+    /// </summary>
+    public async Task InicializarAsync()
+    {
+        var aviso = AvisoDeAvaliacaoQueNaoTerminou();
+        await LerAsync();
+        if (aviso is null || _fechada) return;
+        // Uma faixa que a leitura deixou (o arquivo dela nao foi guardado) continua valendo, depois do aviso.
+        DefinirFaixa(Faixa is { Length: > 0 } outra ? aviso + " " + outra : aviso, TipoDeFaixa.Aviso);
+    }
+
+    /// <summary>
+    /// Fecha no diario as avaliacoes que nao terminaram e devolve o aviso sobre a mais recente; nulo quando nao ha
+    /// nenhuma (ou nao ha diario). Nunca lanca: o diario nao pode impedir a janela de abrir.
+    /// </summary>
+    private string? AvisoDeAvaliacaoQueNaoTerminou()
+    {
+        if (_historico is null) return null;
+        try
+        {
+            var interrompidas = _historico.FecharInterrompidas(falha => ErrorReporter.Record(falha, Strings.Historico_NaoGravou));
+            if (interrompidas.Count == 0) return null;
+            var ultima = interrompidas[0];
+            var nome = ItemDoHistorico.NomeDoDisco(ultima);
+            var inicio = ItemDoHistorico.DataEHora(ultima.IniciadaEm, _relogio.LocalTimeZone);
+            return ultima.PercentualDaSuperficie is { } lido
+                ? string.Format(IdiomaDoPrograma.Cultura, Strings.Historico_NaoTerminouNaSuperficie, nome, inicio, lido)
+                : string.Format(IdiomaDoPrograma.Cultura, Strings.Historico_NaoTerminouAntesDaSuperficie, nome, inicio);
+        }
+        catch (Exception e)
+        {
+            ErrorReporter.Record(e, Strings.Historico_NaoGravou);
+            return null;
+        }
+    }
+
+    private void MostrarHistorico() =>
+        _dialogos.MostrarHistorico(new HistoricoViewModel(_historico?.Listar() ?? [], _relogio.LocalTimeZone));
 
     /// <summary>A janela vai fechar: nao comeca outro disco. O disco que ja esta sendo lido termina sozinho.</summary>
     public void CancelarLeitura() => _cancelamento?.Cancel();
@@ -665,7 +719,10 @@ public sealed partial class JanelaPrincipalViewModel : ObservableObject
         // O veredito vale mesmo sem o arquivo em Documentos; a faixa avisa e ensina a guardar com Salvar leitura.
         var guardada = _avaliador.UltimaFoiGuardada;
         if (!guardada && depois.Avaliacao is not null) _avaliacaoNaoGuardada = true;
-        var naoGuardou = guardada ? "" : " " + Strings.Avaliacao_NaoGuardou;
+        // Guardada no proprio disco avaliado (o disco do Windows, com a pasta Documentos nele): vale uma copia fora dele.
+        var naoGuardou = !guardada ? " " + Strings.Avaliacao_NaoGuardou
+            : GuardadaNoDiscoAvaliado(antigo) ? " " + Strings.Avaliacao_GuardadaNoMesmoDisco
+            : "";
         var superficie = depois.Avaliacao?.Superficie;
         if (depois.Avaliacao is { DiscoTrocado: true })
             DefinirFaixa(Strings.Avaliacao_DiscoTrocado + naoGuardou, TipoDeFaixa.Aviso);
@@ -689,7 +746,24 @@ public sealed partial class JanelaPrincipalViewModel : ObservableObject
         else if (!guardada)
             DefinirFaixa(Strings.Avaliacao_ConcluidaSemArquivo, TipoDeFaixa.Aviso);
         else
-            DefinirFaixa(Strings.Avaliacao_Concluida, TipoDeFaixa.Sucesso);
+            DefinirFaixa(Strings.Avaliacao_Concluida + naoGuardou, TipoDeFaixa.Sucesso);
+    }
+
+    /// <summary>
+    /// O arquivo que o servico guardou com a avaliacao ficou no proprio disco avaliado. Quando nao da para saber em que
+    /// disco a pasta fica, falso.
+    /// </summary>
+    private bool GuardadaNoDiscoAvaliado(DiscoViewModel avaliado)
+    {
+        if (avaliado.Indice < 0 || _avaliador.ArquivoDaUltima is not { Length: > 0 } caminho) return false;
+        try
+        {
+            return _arquivos.DiscosDoCaminho(caminho).Contains(avaliado.Indice);
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException or ArgumentException or NotSupportedException)
+        {
+            return false;
+        }
     }
 
     /// <summary>O disco avaliado da lista (e da leitura que Salvar grava) e trocado pela leitura de depois; os outros ficam.</summary>

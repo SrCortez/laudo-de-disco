@@ -169,7 +169,7 @@ public sealed partial class JanelaEmInglesTestes
             Avaliacao = new ResultadoDaAvaliacao(Cenas.Agora, ResultadoDoAutoteste.Passou, superficie, [], false),
         }, OrigemDaLeitura.Direta, ArquivoDeRegras.Padrao(), LaudoDisco.Core.Ajuda.TextosDeAjuda.Padrao(), fuso: TimeZoneInfo.Utc);
         Assert.StartsWith("Surface partly tested (37%)", avaliado.Rodape);
-        Assert.StartsWith("Partly read (37%) on 9 Dec 2026.", avaliado.TextoDaSuperficie);
+        Assert.StartsWith("Partly read (37%) on 9 Dec 2026 10:30.", avaliado.TextoDaSuperficie);
         Assert.Contains("1,500", avaliado.TextoDaSuperficie);
         SemPortugues([avaliado.Rodape!, avaliado.TextoDaSuperficie, avaliado.LegendaDaSuperficie]);
     });

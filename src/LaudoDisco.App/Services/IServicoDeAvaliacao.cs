@@ -23,4 +23,10 @@ public interface IServicoDeAvaliacao
     /// avaliacao vale do mesmo jeito, mas a janela avisa e sugere Salvar leitura. Lido depois de <see cref="AvaliarAsync"/>.
     /// </summary>
     bool UltimaFoiGuardada { get; }
+
+    /// <summary>
+    /// O caminho do arquivo em que a ultima avaliacao feita ficou guardada; nulo quando nada foi guardado (recusa, erro
+    /// ou falha ao gravar). Lido depois de <see cref="AvaliarAsync"/>.
+    /// </summary>
+    string? ArquivoDaUltima { get; }
 }

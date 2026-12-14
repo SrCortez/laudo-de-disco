@@ -87,7 +87,8 @@ public sealed record Captura(
     public static Captura Nova(string programa, DateTimeOffset lidoEm, IReadOnlyList<DiscoCapturado> discos) =>
         new(FormatoAtual, programa, VersaoDoPrograma(), Environment.OSVersion.VersionString, lidoEm, discos);
 
-    static string VersaoDoPrograma() =>
+    /// <summary>A versao do programa (LaudoDisco.Core), a mesma em tudo o que ele grava.</summary>
+    internal static string VersaoDoPrograma() =>
         typeof(Captura).Assembly.GetCustomAttribute<AssemblyInformationalVersionAttribute>()?.InformationalVersion
         ?? typeof(Captura).Assembly.GetName().Version?.ToString()
         ?? "desconhecida";

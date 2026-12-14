@@ -1,0 +1,30 @@
+name: Veredito que parece errado
+description: O programa disse "pode usar" ou "não usar" e você acha que errou
+labels: [veredito]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        O veredito vem de regras escritas, e elas podem estar erradas para o seu disco. Conte o caso.
+        Se for juntar uma leitura salva, salve-a com a opção de esconder os números de série.
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Laudo de Disco
+      placeholder: "0.4.0"
+    validations:
+      required: true
+  - type: input
+    id: disco
+    attributes:
+      label: Disco
+      description: Marca, modelo e tamanho. Não informe o número de série.
+    validations:
+      required: true
+  - type: textarea
+    id: veredito
+    attributes:
+      label: O que o programa disse e por que parece errado
+      description: O veredito, o motivo principal mostrado e o que você sabe do disco (outro programa disse outra coisa, o disco falhou depois, etc.).
+    validations:
+      required: true

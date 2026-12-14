@@ -6,7 +6,13 @@ O número da versão fica num lugar só: `Directory.Build.props`.
 
 ## [Ainda não lançado]
 
-- Nada ainda.
+- Histórico de avaliações: o programa anota cada avaliação completa enquanto ela roda. Se o computador desligar ou
+  reiniciar no meio, ao abrir de novo ele avisa onde ela parou, e o botão Histórico de avaliações mostra todas.
+- A linha de comando `sonda julgar` passa a considerar a avaliação completa gravada no arquivo (autoteste e
+  superfície), como a janela.
+- O resultado da superfície mostra a hora, além da data, em que a avaliação terminou.
+- Quando a leitura fica guardada no próprio disco avaliado, a janela sugere copiar para outro lugar.
+- Modelos para relatar erro, veredito que parece errado e ideia.
 
 ## [0.4.0] — versão de testes
 
