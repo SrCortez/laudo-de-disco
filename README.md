@@ -1,6 +1,6 @@
 # Laudo de Disco (Drive Verdict)
 
-> **Versão de testes (0.4.0).** A leitura dos discos e o veredito foram conferidos em HDs e NVMe de verdade. A
+> **Versão de testes (0.5.0).** A leitura dos discos e o veredito foram conferidos em HDs e NVMe de verdade. A
 > "Avaliação completa" (que lê a superfície inteira) ainda não foi conferida até o fim num disco ligado direto na
 > placa-mãe. Não use o resultado como única base para confiar dados importantes a um disco.
 

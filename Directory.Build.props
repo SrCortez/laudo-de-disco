@@ -5,6 +5,6 @@
     <LangVersion>latest</LangVersion>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <!-- Uma versao so para todos os projetos: a leitura gravada (LaudoDisco.Core) diz a mesma do pacote. -->
-    <Version>0.4.0</Version>
+    <Version>0.5.0</Version>
   </PropertyGroup>
 </Project>

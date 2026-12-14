@@ -4,7 +4,7 @@ Todas as mudanças de cada versão, a mais nova primeiro.
 
 O número da versão fica num lugar só: `Directory.Build.props`.
 
-## [Ainda não lançado]
+## [0.5.0] — versão de testes (14/12/2026)
 
 - Histórico de avaliações: o programa anota cada avaliação completa enquanto ela roda. Se o computador desligar ou
   reiniciar no meio, ao abrir de novo ele avisa onde ela parou, e o botão Histórico de avaliações mostra todas.
