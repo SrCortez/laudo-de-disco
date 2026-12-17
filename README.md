@@ -57,6 +57,10 @@ Página de versões: <https://github.com/SrCortez/laudo-de-disco/releases>.
 - As regras do veredito e de onde cada limite veio estão em [docs/regras/fontes.md](docs/regras/fontes.md). Vários
   limites são escolha do projeto, e o documento diz quais.
 
+## Apoie o projeto
+
+O programa é grátis e continua grátis. Se ele ajudou você, um Pix a partir de R$ 2 ajuda a manter o desenvolvimento: [apoiar com Pix](https://livepix.gg/srcortez). Doar não libera nada a mais.
+
 ## Para quem programa
 
 C# / .NET 10 + WPF. Com o SDK do .NET 10 instalado:
